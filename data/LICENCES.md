@@ -13,7 +13,7 @@ La licence MIT du dépôt couvre le code. Les fichiers de ce dossier ont chacun 
 
 ## Citer les fiches
 
-Écrire « Données exposées, Carlos RGL, CC BY 4.0 », avec un lien vers https://donneesexposees.fr ou vers la fiche. Si vous modifiez une fiche, dites-le.
+Citez « Données exposées » avec un lien vers la fiche ou vers https://donneesexposees.fr, donnez le lien de la licence et signalez vos modifications.
 
 La licence porte sur la rédaction et la sélection des fiches. Les articles et les communiqués cités dans `urls` appartiennent à leurs auteurs.
 

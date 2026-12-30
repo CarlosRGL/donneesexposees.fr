@@ -17,6 +17,7 @@ import {
 import { help, link, list } from "../public/fiche.js";
 import { DAYS, form } from "./contact.js";
 import { PATH as REVIEW, YEAR } from "./bilan.js";
+import { SOURCE } from "./pied.js";
 
 // Une page de thème n'existe qu'à partir de trois fiches.
 const MIN = 3;
@@ -199,13 +200,14 @@ const registries = [
 export const legal = {
   title: "Mentions légales",
   description:
-    "Éditeur et hébergeur du site, contact pour une correction ou un droit de réponse, données personnelles et crédits.",
+    "Éditeur et hébergeur du site, contact pour une correction ou un droit de réponse, données personnelles, licences et crédits.",
   content: `<article><h1>Mentions légales</h1>
 <h2>Éditeur</h2><p>Site édité à titre personnel par <a href="${editor.url}">${editor.name}</a>, directeur de la publication. Il est gratuit et sans publicité.</p>
 <h2>Hébergeur</h2><p>OVH SAS, 2 rue Kellermann, 59100 Roubaix, France. <a href="https://www.ovhcloud.com/fr/">ovhcloud.com</a></p>
 <h2>Corrections et droit de réponse</h2><p>Pour signaler une erreur ou demander un droit de réponse, utilisez le <a href="/contact/">formulaire de contact</a>.</p>
 <h2 id="donnees">Données personnelles</h2><p>Le site n’a ni compte ni cookie. La liste Mes services, le choix du thème et la page affichée sans connexion restent dans votre navigateur. Le détail figure dans <a href="/methode/#vie-privee">Sources et méthode</a>.</p><p>Le formulaire de contact enregistre votre message et, si vous la donnez, votre adresse e-mail. Pour limiter les envois répétés, il garde votre adresse IP en mémoire une heure au plus, sans l’enregistrer. Carlos RGL, responsable du traitement, utilise votre message et votre adresse e-mail pour traiter votre demande. La base légale est son intérêt légitime à tenir un registre exact. Le message est stocké chez l’hébergeur et effacé du site au bout de ${DAYS} jours. L’éditeur en reçoit une copie par e-mail, avec votre adresse si vous l’avez donnée, et la supprime une fois votre demande traitée. Cette copie part de la messagerie d’OVHcloud, l’hébergeur du site.</p><p>Vous pouvez demander à consulter, corriger ou effacer ces données, ou vous opposer à leur utilisation, par le même formulaire. En cas de désaccord, vous pouvez <a href="https://www.cnil.fr/fr/adresser-une-plainte">saisir la CNIL</a>.</p>
 <h2 id="audience">Mesure d’audience</h2><p>Le site compte ses visites avec <a href="https://umami.is/">Umami</a>, un logiciel libre installé sur le même serveur, chez l’hébergeur. À chaque visite, il enregistre l’adresse de la page ouverte, le site d’où vous venez, votre navigateur, votre système, votre type d’appareil et une localisation approximative (pays, région, ville). Vos recherches et votre liste Mes services ne sont jamais envoyées.</p><p>Le site efface la fin de votre adresse IP avant de la transmettre à Umami, qui ne l’enregistre pas. Umami s’en sert, avec votre navigateur, pour calculer un identifiant propre à ce site et renouvelé chaque mois. Carlos RGL utilise ces statistiques pour connaître la fréquentation du site, ce qui constitue son intérêt légitime. Il ne les transmet à personne. Elles sont effacées au bout de 25 mois.</p><p>Vous pouvez refuser cette mesure dans ce navigateur. Elle est aussi désactivée si votre navigateur envoie le signal « Do Not Track » ou « Global Privacy Control ».</p><p><button data-visites hidden></button></p>
+<h2 id="licences">Code source et licences</h2><p>Le <a href="${SOURCE}">code source du site</a> est public, sous licence MIT. Vous pouvez le reprendre et le modifier.</p><p>Les fiches sont sous licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a>. Vous pouvez les copier, les modifier et les publier, même à des fins commerciales, si vous citez « Données exposées » avec un lien vers la fiche ou vers le site, donnez le lien de la licence et signalez vos modifications. Cette licence ne couvre ni les articles cités, ni les noms et les logos des organismes.</p>
 <h2>Crédits</h2><p>Site inspiré de <a href="https://brechas.es/">brechas.es</a>, de Miguel Ángel Durán (midudev). Le menu, l’application à installer, les listes, la recherche, la présentation des fiches, la page des failles de sécurité, les graphiques, les pictogrammes, le pied de page et l’empreinte du logo sont adaptés de son code, sous <a href="/LICENSE-midudev.txt">licence MIT</a>.</p><p>Des registres d’autres pays viennent aussi de brechas.es ou de son idée&nbsp;: ${registries
     .map(([name, country, url]) => `${link(url, name)} (${country})`)
     .join(

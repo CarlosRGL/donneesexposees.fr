@@ -15,6 +15,7 @@ import {
   split,
   tabs,
 } from "../public/shared.js";
+import { SOURCE } from "./pied.js";
 const rows = JSON.parse(fs.readFileSync("dist/data/incidents.json"));
 for (const x of rows)
   assert.ok(fs.existsSync("dist/fuites/" + slug(x) + "/index.html"));
@@ -48,6 +49,12 @@ for (const path of pages) {
   assert.equal(
     /href="https:\/\/brechas/.test(html),
     path === "/mentions-legales/",
+    path,
+  );
+  // Le code source : dans le menu et le pied de page, et une fois de plus dans les mentions légales.
+  assert.equal(
+    html.split(`href="${SOURCE}"`).length - 1,
+    path === "/mentions-legales/" ? 3 : 2,
     path,
   );
   const title = html.match(/<title>(.*?)<\/title>/)[1].replaceAll("&amp;", "&");

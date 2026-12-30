@@ -4,6 +4,9 @@ import { esc } from "../public/shared.js";
 import { PATH as REVIEW, YEAR } from "./bilan.js";
 import { PATH as FLAWS } from "./failles.js";
 
+// Le dépôt public. Le menu (public/index.html) porte la même adresse.
+export const SOURCE = "https://github.com/CarlosRGL/donneesexposees.fr";
+
 const sections = [
   [
     "Registre",
@@ -39,6 +42,7 @@ const sections = [
     [
       ["Signaler une fuite", "/contact/?sujet=fuite"],
       ["Contact", "/contact/"],
+      ["Code source ↗", SOURCE],
     ],
   ],
 ];

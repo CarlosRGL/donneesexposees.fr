@@ -82,7 +82,7 @@ Passez par le [formulaire de contact](https://donneesexposees.fr/contact/), pas 
 
 ## Mettre en ligne votre version
 
-Avant d'ouvrir votre site, remplacez l'éditeur (`editor`), les mentions légales et la méthode dans `scripts/pages.js`, puis le nom et le logo. Les textes actuels nomment Carlos RGL comme responsable du site et des données personnelles.
+Avant d'ouvrir votre site, remplacez l'éditeur (`editor`), les mentions légales et la méthode dans `scripts/pages.js`, puis le nom, le logo et le lien vers le code source (`scripts/pied.js` et `public/index.html`). Les textes actuels nomment Carlos RGL comme responsable du site et des données personnelles.
 
 Le bilan annuel et `data/organismes.json` citent des fiches précises. Si vous les retirez, le build s'arrête et dit lesquelles manquent : corrigez alors `scripts/bilan.js` et ce fichier.
 
