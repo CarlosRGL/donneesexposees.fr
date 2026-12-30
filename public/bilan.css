@@ -273,13 +273,16 @@ path[pathLength] {
   opacity: 0.12;
 }
 .niveaux {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 9px;
   max-width: 440px;
   margin-top: 24px;
 }
+.niveaux ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
 .bilan .niveaux button {
+  width: 100%;
   justify-content: start;
   padding: 0 16px;
   border: 1px solid var(--line);
@@ -307,6 +310,10 @@ path[pathLength] {
 .pentes ol,
 .consignes ol,
 .orbite ul,
+.niveaux ul,
+.choix ul,
+.rang ol,
+.cartes ol,
 .bilan dialog :is(ol, ul) {
   margin: 0;
   padding: 0;
@@ -360,7 +367,7 @@ path[pathLength] {
     no-repeat var(--voile);
 }
 
-.rang > :not(h3) {
+.rang li > * {
   display: grid;
   grid-template-columns: 1fr auto;
   gap: 6px;
@@ -387,7 +394,7 @@ path[pathLength] {
   letter-spacing: 0;
   color: var(--discret);
 }
-.longs > :not(h3) {
+.longs li > * {
   font-size: clamp(17px, 1.6vw, 23px);
   letter-spacing: -0.02em;
 }
@@ -400,10 +407,12 @@ path[pathLength] {
 }
 
 .choix {
+  margin-top: 22px;
+}
+.choix ul {
   display: flex;
   flex-wrap: wrap;
   gap: 7px;
-  margin-top: 22px;
 }
 .bilan .choix button {
   min-height: 42px;
@@ -417,7 +426,7 @@ path[pathLength] {
 .cartes h3 {
   margin-bottom: 12px;
 }
-.cartes > :not(h3) {
+.cartes li > * {
   display: grid;
   grid-template-columns: 2.6em 1fr auto;
   align-items: center;
@@ -430,15 +439,12 @@ path[pathLength] {
   background: var(--nuit);
   color: var(--ivoire);
 }
-.cartes > :nth-child(odd):not(h3) {
+.cartes li:nth-child(even) > * {
   background: color-mix(in srgb, var(--ivoire) 62%, var(--fond));
   color: var(--nuit);
 }
-.cartes > * + :not(h3) {
+.cartes li + li {
   margin-top: 6px;
-}
-.cartes h3 + * {
-  margin-top: 0;
 }
 .cartes strong {
   font-size: 1.4em;
@@ -720,7 +726,7 @@ path[pathLength] {
   min-width: 10px;
   height: 10px;
   border-radius: 5px;
-  background: color-mix(in srgb, var(--encre) 45%, var(--fond));
+  background: color-mix(in srgb, var(--encre) 55%, var(--fond));
 }
 .ligne em {
   top: calc(50% - 8px);
@@ -770,7 +776,7 @@ path[pathLength] {
   flex: 1;
   height: var(--part);
   border-radius: 2px 2px 0 0;
-  background: color-mix(in srgb, var(--encre) 45%, var(--fond));
+  background: color-mix(in srgb, var(--encre) 55%, var(--fond));
 }
 li:last-child > .barres i {
   background: var(--encre);
@@ -929,22 +935,26 @@ li:last-child > .barres i {
 .bilan #commandes a:hover {
   text-decoration: none;
 }
-.etapes {
+.progres {
   display: flex;
   flex: 1;
   margin: 0 clamp(8px, 3vw, 50px);
+  padding: 0;
+  list-style: none;
 }
-.etapes a {
-  display: flex;
+.progres li {
   flex: 1;
+}
+.progres a {
+  display: flex;
   align-items: center;
   height: 44px;
 }
 /* Un écart sépare les chapitres. */
-.etapes .chapitre {
+.progres .chapitre {
   margin-left: 9px;
 }
-.etapes span {
+.progres span {
   width: 100%;
   height: 5px;
   margin: 0 3px;
@@ -952,11 +962,11 @@ li:last-child > .barres i {
   background: linear-gradient(currentColor 0 0) 0 / var(--part, 0) 100%
     no-repeat var(--line);
 }
-.etapes a:hover span {
+.progres a:hover span {
   height: 9px;
 }
-.etapes .passee span,
-.etapes [aria-current] span {
+.progres .passee span,
+.progres [aria-current] span {
   --part: 100%;
 }
 .compteur {
@@ -1125,7 +1135,7 @@ li:last-child > .barres i {
   .recit .orbite ul {
     animation: tourner 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
   }
-  .en-marche .etapes [aria-current] span {
+  .en-marche .progres [aria-current] span {
     animation: avancer 10s linear;
   }
 }
@@ -1276,7 +1286,7 @@ li:last-child > .barres i {
   .pentes li svg {
     display: none;
   }
-  .rang > :not(h3) {
+  .rang li > * {
     margin-top: clamp(8px, 1.6svh, 20px);
     gap: 4px;
     font-size: 18px;
@@ -1284,12 +1294,12 @@ li:last-child > .barres i {
   .cartes h3 {
     margin-bottom: 8px;
   }
-  .cartes > :not(h3) {
+  .cartes li > * {
     min-height: clamp(44px, 6.2svh, 70px);
     padding: 0 16px;
     font-size: 16px;
   }
-  .cartes > * + :not(h3) {
+  .cartes li + li {
     margin-top: 4px;
   }
   .orbite {
@@ -1363,15 +1373,15 @@ li:last-child > .barres i {
     min-height: var(--bas);
     padding-bottom: 10px;
   }
-  .etapes {
+  .progres {
     grid-row: 1;
     grid-column: 1/-1;
     margin: 0 -3px;
   }
-  .etapes a {
+  .progres a {
     height: 26px;
   }
-  .etapes span {
+  .progres span {
     height: 4px;
   }
   #commandes .sommaire {
@@ -1388,6 +1398,17 @@ li:last-child > .barres i {
   }
 }
 @media (max-width: 370px) {
+  /* Le nom du site et « Partager » se toucheraient. */
+  .outils {
+    gap: 0;
+  }
+  .bilan #partager {
+    gap: 6px;
+    padding: 0 4px;
+  }
+  #commandes {
+    column-gap: 4px;
+  }
   .bilan .niveaux button {
     gap: 7px;
     padding: 0 9px;

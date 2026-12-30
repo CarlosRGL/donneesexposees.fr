@@ -77,7 +77,7 @@
   --inconnu: #d4d4d8;
   --doute: #ffcf3f;
   --doute-texte: #332400;
-  --barre: #b3afab;
+  --barre: #948f8a;
   --barre-pale: #dcd9d5;
   --barre-survol: #6f6b68;
   --alerte-survol: #8a1a13;
@@ -670,10 +670,21 @@ time {
 .chips {
   gap: 7px;
   flex-wrap: wrap;
+  margin: 0;
+  list-style: none;
 }
 .chips button {
   font-size: 13px;
   padding: 8px 11px;
+}
+/* Le signe n'est pas lu : l'état du bouton le dit déjà. */
+.chips button::before {
+  content: "+ ";
+  content: "+ " / "";
+}
+.chips button[aria-pressed="true"]::before {
+  content: "✓ ";
+  content: "✓ " / "";
 }
 .chips button[aria-pressed="false"] {
   background: var(--fond);

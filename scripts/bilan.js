@@ -1,16 +1,17 @@
 // Bilan de l'année en dix-sept scènes, d'après celui de brechas.es (https://brechas.es/2026/, licence MIT).
 // Tout est dans le HTML : sans JavaScript, la page se lit de haut en bas. public/bilan.js en fait un récit.
 import { fmt } from "../public/editorial.js";
-import { link } from "../public/fiche.js";
 import {
   confirmed,
   date,
   esc,
   group,
   levels,
+  link,
   risk,
   sensitive,
   slug,
+  time,
 } from "../public/shared.js";
 import { always, guides } from "./guides.js";
 import software from "../data/logiciels.json" with { type: "json" };
@@ -172,6 +173,12 @@ const icon = (d, size = 18) =>
 const arrow = icon("M4 12h16m-6-6 6 6-6 6");
 const more = (href, text) =>
   `<a class="suite" href="${href}">${text} ${arrow}</a>`;
+/** Des boutons au choix, avec le nom du groupe pour les lecteurs d'écran. */
+const choices = (name, buttons, style = "choix") =>
+  `<div class="${style}" role="group" aria-label="${name}"><ul>${buttons.map((button) => `<li>${button}</li>`).join("")}</ul></div>`;
+/** Les lignes d'un classement. */
+const ranking = (rows) =>
+  `<ol>${rows.map((row) => `<li>${row}</li>`).join("")}</ol>`;
 const millionsOf = (euros) =>
   (Math.round(euros / 1e5) / 10).toLocaleString("fr-FR");
 const figures = ["", "Une", "Deux", "Trois", "Quatre", "Cinq", "Six", "Sept"];
@@ -504,7 +511,7 @@ export function review(all, { national, stats, fines, world }, path) {
     })
     .join("");
   const listed = (x) =>
-    `<li><a href="${href(x)}"><span><b>${esc(brief(x.name))}</b> ${esc(x.title)}</span><time datetime="${x.date}">${date(x.date)}</time></a></li>`;
+    `<li><a href="${href(x)}"><span><b>${esc(brief(x.name))}</b> ${esc(x.title)}</span>${time(x.date)}</a></li>`;
   const uses = (own) =>
     perLevel
       .map(
@@ -568,30 +575,35 @@ ${more("#toutes", `Voir les ${top.length} fuites`)}</div>
       "Secteurs",
       `<div class="texte"><h2><strong>${sectors.length}</strong> secteurs</h2>
 <p class="chapeau">Le secteur « ${esc(sectors[0][0])} » arrive en tête, avec ${sectors[0][1]} fiches sur ${fmt(total)}. Dans le secteur « ${esc(exposed[0].name)} », ${exposed[0].part} % des fiches citent une donnée à risque.</p>
-<div class="choix" role="group" aria-label="Classement à afficher"><button type="button" data-voir="presents" aria-pressed="true">Les plus présents</button><button type="button" data-voir="exposes" aria-pressed="false">Les plus à risque</button></div>
+${choices("Classement à afficher", ['<button type="button" data-voir="presents" aria-pressed="true">Les plus présents</button>', '<button type="button" data-voir="exposes" aria-pressed="false">Les plus à risque</button>'])}
 <p class="note">Une fiche appartient à un seul secteur. Le registre ne compte que des fuites rendues publiques.</p>
 ${more("#tous-secteurs", `Voir les ${sectors.length} secteurs`)}</div>
-<div class="volets"><div class="rang" id="presents"><h3>Secteurs les plus présents</h3>${sectors
-        .slice(0, 5)
-        .map((s) => line(s, sectors[0][1], "secteur"))
-        .join(
-          "",
-        )}</div><div class="rang" id="exposes"><h3>Part des fiches qui citent une donnée à risque</h3>${exposed
-        .slice(0, 5)
-        .map(({ name, n, some, part }) =>
-          to(
-            path("secteur", name),
-            `<b>${esc(name)} <small>${some} fiches sur ${n}</small></b> <em>${part} %</em><i style="--part:${part}%"></i>`,
+<div class="volets"><div class="rang" id="presents"><h3>Secteurs les plus présents</h3>${ranking(
+        sectors.slice(0, 5).map((s) => line(s, sectors[0][1], "secteur")),
+      )}</div><div class="rang" id="exposes"><h3>Part des fiches qui citent une donnée à risque</h3>${ranking(
+        exposed
+          .slice(0, 5)
+          .map(({ name, n, some, part }) =>
+            to(
+              path("secteur", name),
+              `<b>${esc(name)} <small>${some} fiches sur ${n}</small></b> <em>${part} %</em><i style="--part:${part}%"></i>`,
+            ),
           ),
-        )
-        .join("")}</div></div>`,
+      )}</div></div>`,
     ],
     [
       "risque",
       "Risque",
       `<div class="texte"><h2>La couleur du risque</h2>
 <p class="chapeau">${fmt(serious)} fiches sur ${fmt(total)} citent une donnée à risque, comme un mot de passe, un IBAN ou un numéro de sécurité sociale.</p>
-<div class="niveaux" role="group" aria-label="Mettre un niveau de risque en avant">${perLevel.map(({ i, name, n }) => `<button type="button" class="r${i}" data-niveau="${i}" aria-pressed="false" disabled>${name} <b>${fmt(n)}</b></button>`).join("")}</div>
+${choices(
+  "Mettre un niveau de risque en avant",
+  perLevel.map(
+    ({ i, name, n }) =>
+      `<button type="button" class="r${i}" data-niveau="${i}" aria-pressed="false" disabled>${name} <b>${fmt(n)}</b></button>`,
+  ),
+  "niveaux",
+)}
 <p class="note">Le risque est estimé d’après les données citées. Il ne dit pas si les vôtres ont été touchées.</p>
 ${more("/methode/#risque", "Comment le risque est estimé")}</div>
 <svg class="traits" viewBox="0 0 600 600" stroke-width="${width}" aria-hidden="true">${uses()}</svg>`,
@@ -601,7 +613,7 @@ ${more("/methode/#risque", "Comment le risque est estimé")}</div>
       "Données citées",
       `<div class="texte"><h2>Les données citées</h2>
 <p class="chapeau">L’identité figure dans ${fmt(cited("Identité"))} fiches, l’adresse <span class="uni">e-mail</span> dans ${fmt(cited("Adresse e-mail"))}. Avec le téléphone, les trois sont réunis dans ${fmt(reachable.length)} fiches, de quoi préparer une arnaque crédible.</p>
-<div class="choix" role="group" aria-label="Données à afficher"><button type="button" data-voir="citees" aria-pressed="true">Les plus citées</button><button type="button" data-voir="a-risque" aria-pressed="false">À risque</button></div>
+${choices("Données à afficher", ['<button type="button" data-voir="citees" aria-pressed="true">Les plus citées</button>', '<button type="button" data-voir="a-risque" aria-pressed="false">À risque</button>'])}
 <p class="note">Une fiche peut citer plusieurs types de données.</p></div>
 <div class="volets">${[
         ["citees", "Données les plus citées", tags],
@@ -609,15 +621,16 @@ ${more("/methode/#risque", "Comment le risque est estimé")}</div>
       ]
         .map(
           ([id, title, list]) =>
-            `<div class="cartes" id="${id}"><h3>${title}</h3>${list
-              .slice(0, 6)
-              .map(([name, n]) =>
-                to(
-                  path("donnee", name),
-                  `<strong>${fmt(n)}</strong> <b>${esc(name)}</b>${path("donnee", name) ? arrow : ""}`,
+            `<div class="cartes" id="${id}"><h3>${title}</h3>${ranking(
+              list
+                .slice(0, 6)
+                .map(([name, n]) =>
+                  to(
+                    path("donnee", name),
+                    `<strong>${fmt(n)}</strong> <b>${esc(name)}</b>${path("donnee", name) ? arrow : ""}`,
+                  ),
                 ),
-              )
-              .join("")}</div>`,
+            )}</div>`,
         )
         .join("")}</div>`,
     ],
@@ -649,7 +662,13 @@ ${more("#fiches-entrees", `Voir les ${told} fiches`)}</div>
       "Prestataires",
       `<div class="texte"><h2>Une fuite, <span class="uni"><span id="clients">${providers[0].clients.length}</span> organismes</span></h2>
 <p class="chapeau">${fmt(outsourced)} fuites sur ${fmt(leaks)} sont passées par un prestataire, parfois commun à plusieurs organismes.</p>
-<div class="choix" role="group" aria-label="Prestataire à afficher">${providers.map(({ x, clients }, i) => `<button type="button" data-voir="chez-${x.id}" data-clients="${clients.length}" aria-pressed="${!i}">${esc(brief(x.name))}</button>`).join("")}</div>
+${choices(
+  "Prestataire à afficher",
+  providers.map(
+    ({ x, clients }, i) =>
+      `<button type="button" data-voir="chez-${x.id}" data-clients="${clients.length}" aria-pressed="${!i}">${esc(brief(x.name))}</button>`,
+  ),
+)}
 <p class="note">Les cinq fiches qui réunissent le plus d’organismes. Seuls sont cités ceux qu’une source relie au prestataire.</p></div>
 <div class="volets">${providers
         .map(
@@ -668,7 +687,13 @@ ${more("#fiches-entrees", `Voir les ${told} fiches`)}</div>
       "Délais d’annonce",
       `<div class="texte"><h2>Combien de temps <span class="uni">avant l’annonce ?</span></h2>
 <p class="chapeau">Sur ${delays[0].list.length} fiches, la moitié des annonces arrivent au moins ${fmt(delays[0].median)} jours après l’intrusion, dont ${delays[0].late.length} après plus de ${MONTH} jours.</p>
-<div class="choix" role="group" aria-label="Point de départ du délai">${delays.map(({ key, name }, i) => `<button type="button" data-voir="delai-${key}" aria-pressed="${!i}">Depuis ${name}</button>`).join("")}</div>
+${choices(
+  "Point de départ du délai",
+  delays.map(
+    ({ key, name }, i) =>
+      `<button type="button" data-voir="delai-${key}" aria-pressed="${!i}">Depuis ${name}</button>`,
+  ),
+)}
 <p class="note">Chaque point représente une fiche aux dates précises.</p>
 ${more("#lire-delais", "Comment lire ces délais")}</div>
 <div class="volets">${delays
@@ -733,7 +758,7 @@ ${more("/statistiques/", "Toutes les statistiques")}</div>
 <p class="chapeau">${fmt(origins[0][1])} des ${fmt(stats[YEAR].n)} notifications reçues par la CNIL de ${month(months[0])} à ${month(months.at(-1))} citent un piratage, un logiciel malveillant ou un hameçonnage.</p>
 <p class="note">${fmt(sent[1])} citent un simple envoi au mauvais destinataire. Une notification peut avoir plusieurs origines.</p>
 ${more("/statistiques/", "Toutes les statistiques")}</div>
-<div class="rang longs"><h3>Origines les plus citées</h3>${origins.map((o) => line(o, origins[0][1])).join("")}</div>`,
+<div class="rang longs"><h3>Origines les plus citées</h3>${ranking(origins.map((o) => line(o, origins[0][1])))}</div>`,
     ],
     [
       "sanctions",
@@ -813,7 +838,13 @@ ${frise(
       "Les bons gestes",
       `<div class="texte"><h2>Que faire en cas <span class="uni">de fuite ?</span></h2>
 <p class="chapeau">Les premiers gestes dépendent de la donnée qui a fuité.</p>
-<div class="choix" role="group" aria-label="Donnée qui a fuité">${cases.map(([id, name], i) => `<button type="button" data-voir="${id}" aria-pressed="${!i}">${name}</button>`).join("")}</div>
+${choices(
+  "Donnée qui a fuité",
+  cases.map(
+    ([id, name], i) =>
+      `<button type="button" data-voir="${id}" aria-pressed="${!i}">${name}</button>`,
+  ),
+)}
 <p class="note">Conseils de la CNIL, de Cybermalveillance.gouv.fr et des services publics, cités dans chaque guide. Victime d’une fraude ? ${link("https://17cyber.gouv.fr/", "17Cyber")} vous aide en ligne.</p></div>
 <div class="volets">${cases
         .map(
@@ -828,7 +859,7 @@ ${frise(
       `<div class="texte"><h2>Et vos données ?</h2>
 <p class="chapeau">Cherchez un organisme dont vous êtes client, ou gardez votre liste dans Mes services. Elle reste dans votre navigateur.</p>
 <div class="sorties"><a class="action" href="/#registre">Chercher un organisme ${arrow}</a>${more(year, `Voir les ${fmt(total)} fiches`)}</div></div>
-<div class="image"><canvas id="image" width="1080" height="1920" role="img" aria-label="Image à partager : l’empreinte de ${YEAR} et le nombre de fiches par niveau de risque" data-titre="L’empreinte|de ${YEAR}" data-total="${fmt(total)} fiches de fuites|de données en France" data-date="Registre arrêté au ${closed}" data-largeur="${width}"></canvas><a class="suite" id="telecharger" download="bilan-${YEAR}-donnees-exposees.png">Télécharger l’image ${icon("M12 4v11m-5-5 5 5 5-5M5 20h14")}</a></div>`,
+<div class="image"><canvas id="image" width="1080" height="1920" role="img" aria-label="Image à partager : l’empreinte de ${YEAR} et le nombre de fiches par niveau de risque" data-titre="L’empreinte|de ${YEAR}" data-total="${fmt(total)} fiches de fuites|de données en France" data-date="Registre arrêté au ${closed}" data-largeur="${width}"></canvas><a class="suite" id="telecharger" data-fichier="bilan-${YEAR}-donnees-exposees.png">Télécharger l’image ${icon("M12 4v11m-5-5 5 5 5-5M5 20h14")}</a></div>`,
     ],
   ];
 
@@ -846,16 +877,15 @@ ${frise(
     description: `${total} fiches de fuites rendues publiques en ${YEAR} : données citées, secteurs, prestataires, sanctions de la CNIL et failles de sécurité.`,
     look: "bilan",
     content: `<h1 class="lu">Bilan ${YEAR} des fuites de données en France</h1>
-<div class="outils"><button type="button" id="partager" hidden>${icon("M12 15V3m-5 5 5-5 5 5M5 12H4v8h16v-8h-1")}<span role="status">Partager</span></button><a class="rond" href="/" aria-label="Quitter le bilan">${icon("M6 6l12 12M18 6 6 18", 22)}</a></div>
+<div class="outils"><button type="button" id="partager" hidden>${icon("M12 15V3m-5 5 5-5 5 5M5 12H4v8h16v-8h-1")}<span>Partager</span></button><a class="rond" href="/" aria-label="Quitter le bilan">${icon("M6 6l12 12M18 6 6 18", 22)}</a></div>
 <svg class="lu" width="0" height="0" aria-hidden="true"><defs>${strokes}</defs></svg>
 <div id="scenes">${scenes.map(([id, , content]) => `<section class="scene" id="${id}">${content}</section>`).join("\n")}</div>
 <nav id="commandes" aria-label="Scènes du bilan" hidden><a class="sommaire" href="#sommaire">${icon("M4 6h16M4 12h16M4 18h10")}<span>Sommaire<span class="long"> et méthode</span></span></a>
-<div class="etapes">${scenes.map(([id, name], i) => `<a${i && chapters[id] ? ' class="chapitre"' : ""} href="#${id}" aria-label="${i + 1}. ${name}" title="${name}"><span></span></a>`).join("")}</div>
+<ol class="progres">${scenes.map(([id, name], i) => `<li${i && chapters[id] ? ' class="chapitre"' : ""}><a href="#${id}" aria-label="${i + 1}. ${name}" title="${name}"><span></span></a></li>`).join("")}</ol>
 <span class="compteur" aria-hidden="true"><span id="actuelle">1</span> / ${scenes.length}</span>
 <button type="button" class="rond" id="lecture" aria-label="Lecture automatique" aria-pressed="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4 20 12 7 20Z"/><path d="M6 5h4v14H6ZM14 5h4v14h-4Z"/></svg></button>
 <button type="button" class="rond" id="precedente" aria-label="Scène précédente">${icon("M20 12H4m6-6-6 6 6 6", 20)}</button>
 <button type="button" class="rond" id="suivante" aria-label="Scène suivante">${icon("M4 12h16m-6-6 6 6-6 6", 20)}${icon("M4 10a8 8 0 1 1 1 7M4 4v6h6", 20)}</button></nav>
-<p class="lu" id="annonce" role="status"></p>
 ${dialog(
   "sommaire",
   "Sommaire et méthode",

@@ -1,5 +1,5 @@
-import { esc, date } from "../public/shared.js";
-import { link, mentions } from "../public/fiche.js";
+import { esc, date, link } from "../public/shared.js";
+import { mentions } from "../public/fiche.js";
 import { normalizar } from "../public/search.js";
 
 // Chaque consigne, délai ou numéro vient d'une page citée en bas du guide.

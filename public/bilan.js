@@ -1,12 +1,13 @@
 // Montre le bilan scène par scène. Adapté de brechas.es (src/anuario.ts, licence MIT).
 // Les liens de la page sont de vraies ancres : une scène s'affiche, une fenêtre (sommaire, listes) s'ouvre.
+import { announce } from "./annonce.js";
 const $ = (s, root = document) => root.querySelector(s),
   $$ = (s, root = document) => [...root.querySelectorAll(s)],
   stage = $("#scenes"),
   scenes = $$("section", stage),
   dialogs = $$("dialog"),
   controls = $("#commandes"),
-  steps = $$(".etapes a"),
+  steps = $$(".progres a"),
   play = $("#lecture"),
   previous = $("#precedente"),
   next = $("#suivante"),
@@ -67,11 +68,14 @@ function show(target, first) {
     history.replaceState(null, "", location.pathname + location.search + hash);
   if (current === last) draw();
   if (first) return;
-  if (focused) {
-    scene.tabIndex = -1;
-    scene.focus({ preventScroll: true });
-  } else $("#annonce").textContent = steps[current].ariaLabel;
+  if (focused) enter({ preventScroll: true });
+  else announce(steps[current].ariaLabel);
   scrollTo(0, 0);
+}
+/** Le focus passe dans la scène affichée. */
+function enter(options) {
+  scenes[current].tabIndex = -1;
+  scenes[current].focus(options);
 }
 const forward = () => show(current === last ? 0 : current + 1),
   back = () => current && show(current - 1);
@@ -79,6 +83,11 @@ const forward = () => show(current === last ? 0 : current + 1),
 function follow(hash, first) {
   const target = hash.length > 1 && document.getElementById(hash.slice(1)),
     dialog = target && target.closest("dialog");
+  // « Aller au contenu » mène à la scène en cours, sans revenir à la première.
+  if (target === stage.parentElement && !first) {
+    pause();
+    return enter();
+  }
   if (!dialog) return show(scenes.indexOf(target), first);
   if (first) show(0, first);
   pause();
@@ -167,7 +176,12 @@ for (const group of $$(".choix")) {
 }
 
 const share = $("#partager"),
-  label = $("span", share);
+  label = $("span", share),
+  tell = (text) => {
+    label.textContent = text;
+    announce(text);
+    setTimeout(() => (label.textContent = "Partager"), 4000);
+  };
 share.hidden = false;
 share.addEventListener("click", async () => {
   pause();
@@ -175,13 +189,12 @@ share.addEventListener("click", async () => {
   try {
     if (navigator.share) return await navigator.share({ url });
     await navigator.clipboard.writeText(url);
-    label.textContent = "Lien copié";
+    tell("Lien copié");
   } catch (error) {
     // Le visiteur a refermé le menu de partage.
     if (error.name === "AbortError") return;
-    label.textContent = "Copiez l’adresse de la page";
+    tell("Copiez l’adresse de la page");
   }
-  setTimeout(() => (label.textContent = "Partager"), 4000);
 });
 const printer = $("#imprimer");
 printer.hidden = false;
@@ -247,7 +260,9 @@ async function draw() {
     color("ciel"),
   );
   canvas.toBlob((blob) => {
-    $("#telecharger").href = URL.createObjectURL(blob);
+    const save = $("#telecharger");
+    save.download = save.dataset.fichier;
+    save.href = URL.createObjectURL(blob);
   });
 }
 

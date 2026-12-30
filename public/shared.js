@@ -14,6 +14,8 @@ export const date = (s, month = "short") =>
       year: "numeric",
     })
     .replace(/^1 /, "1er ");
+/** La même date, avec sa forme lisible par une machine. */
+export const time = (s) => `<time datetime="${s}">${date(s)}</time>`;
 export const slugify = (s) =>
   normalizar(s)
     .replace(/[^a-z0-9]+/g, "-")
@@ -39,6 +41,10 @@ export const risk = (x) => {
 export const levels = ["Indéterminé", "Modéré", "Élevé", "Très élevé"];
 export const badge = (x) =>
   '<span class="risk r' + risk(x) + '">' + levels[risk(x)] + "</span>";
+/** Un lien vers un autre site. Il s'ouvre dans le même onglet : la flèche le signale, sans être lue par les
+    lecteurs d'écran. Tout lien externe passe par ici, sauf celui du menu (public/index.html). */
+export const link = (url, text) =>
+  `<a rel="noreferrer" href="${url}">${text}<span aria-hidden="true">\u00a0↗</span></a>`;
 export function group(items, key) {
   const groups = Object.create(null);
   for (const item of items) (groups[key(item)] ??= []).push(item);
@@ -91,7 +97,7 @@ const icons = (x) =>
   labels(x)
     .map(
       ([name, , detail]) =>
-        `<span class="icone" role="img" aria-label="${esc(detail)}" data-detail="${esc(detail)}">${pictogram(name)}</span>`,
+        `<span class="icone" role="img" aria-label="${esc(detail)}">${pictogram(name)}</span>`,
     )
     .join("");
 // Une fuite est nouvelle si elle a été rendue publique hier ou aujourd'hui, à l'heure de Paris.
@@ -103,14 +109,20 @@ const recent = [0, 1].map((ago) =>
 /** Nom de l'organisme, avec ses pictogrammes et les étiquettes « À confirmer » et « Nouvelle ». */
 const named = (x, { logo = x, known = icons(x), unsure, isNew }) =>
   `<strong>${mark(logo)}<span class="nom">${esc(x.name)}${known && ` <span class="icones">${known}</span>`}${unsure ? " " + doubt : ""}${isNew ? ' <span class="nouvelle">Nouvelle</span>' : ""}</span></strong>`;
-// Sur un écran tactile, rien n'affiche le détail d'un pictogramme : cette légende l'explique.
-const legend = `<ul class="legende-liste">${[
-  ["cac40", "Groupe du CAC 40"],
-  ["public", "Public"],
-  ["milliard", "Plus d’un milliard d’euros par an"],
-]
-  .map(([name, text]) => `<li>${pictogram(name)}${text}</li>`)
-  .join("")}</ul>`;
+/** Ce que veulent dire les pictogrammes d'une liste, s'ils y figurent, et le rouge des données citées. */
+const legend = (known = true) =>
+  `<ul class="legende-liste">${(known
+    ? [
+        ["cac40", "Groupe du CAC 40"],
+        ["public", "Public"],
+        ["milliard", "Plus d’un milliard d’euros par an"],
+      ]
+    : []
+  )
+    .map(([name, text]) => `<li>${pictogram(name)}${text}</li>`)
+    .join(
+      "",
+    )}<li><span><span class="sensible">En gras</span>\u00a0: donnée sensible</span></li></ul>`;
 // Colonnes des listes, adaptées de brechas.es (MIT). Celles qui trient ont une clé, une comparaison
 // croissante et le texte de leurs deux sens. `desc` : le premier clic trie du plus grand au plus petit.
 const byDate = (name) => ({
@@ -181,13 +193,16 @@ export const head = (cols, sort = { key: "date", desc: true }, live) =>
       }${extra}</span>`;
     })
     .join("");
+// Une liste HTML, dont les lecteurs d'écran donnent la longueur et qu'ils permettent de sauter.
+const lines = (rows) =>
+  `<ul>${rows.map((line) => `<li>${line}</li>`).join("")}</ul>`;
 export const fineTable = (list, sort, live) =>
-  `<div class="table fine"><div class="row head">${head(columns.sanctions, sort, live)}</div>${list
-    .map(
+  `<div class="table fine"><div class="row head">${head(columns.sanctions, sort, live)}</div>${lines(
+    list.map(
       (x) =>
-        `<a class="row externe" rel="noreferrer" href="${esc(x.url)}"><time>${date(x.date)}</time><strong>${esc(x.name)}</strong><span>${x.amount == null ? "Non renseigné" : x.amount.toLocaleString("fr-FR") + " €"}</span></a>`,
-    )
-    .join("")}</div>`;
+        `<a class="row externe" rel="noreferrer" href="${esc(x.url)}">${time(x.date)}<strong>${esc(x.name)}</strong><span>${x.amount == null ? "Non renseigné" : x.amount.toLocaleString("fr-FR") + " €"}</span></a>`,
+    ),
+  )}</div>`;
 // Les données les plus sensibles d'abord : ce sont elles qui expliquent le niveau de risque.
 export const bySensitivity = (tags) =>
   [...tags].sort((a, b) => risk({ tags: [b] }) - risk({ tags: [a] }));
@@ -197,12 +212,14 @@ export function row(x, live) {
   const tags = bySensitivity(x.tags),
     cited = tags.slice(0, 3).map((t, i) => {
       const text = esc(i ? lower(t) : t);
-      return sensitive(t) ? `<span class="sensible">${text}</span>` : text;
+      return sensitive(t)
+        ? `<span class="sensible">${text}<span class="sr"> (sensible)</span></span>`
+        : text;
     });
-  return `<a class="row fuite" href="/fuites/${slug(x)}/"><time>${date(x.date)}</time>${named(x, { unsure: x.recheck, isNew: live && recent.includes(x.date) })}${x.title ? `<span class="titre">${esc(x.title)}</span>` : ""}<span class="tags">${x.recheck ? DOUBT : cited.join(", ")}${tags.length > 3 ? ` <small>+${tags.length - 3}</small>` : ""}</span>${badge(x)}</a>`;
+  return `<a class="row fuite" href="/fuites/${slug(x)}/">${time(x.date)}${named(x, { unsure: x.recheck, isNew: live && recent.includes(x.date) })}${x.title ? `<span class="titre">${esc(x.title)}</span>` : ""}<span class="tags">${x.recheck ? DOUBT : cited.join(", ")}${tags.length > 3 ? ` <small>+${tags.length - 3}</small>` : ""}</span>${badge(x)}</a>`;
 }
 export const table = (list, sort, live) =>
-  `${legend}<div class="table"><div class="row fuite head">${head(columns.fuites, sort, live)}</div>${list.map((x) => row(x, live)).join("")}</div>`;
+  `${legend()}<div class="table"><div class="row fuite head">${head(columns.fuites, sort, live)}</div>${lines(list.map((x) => row(x, live)))}</div>`;
 const institution = ({ items: [x] }) => x.public === "organisme";
 /** Des organismes. Une seule fiche : la ligne y mène. Plusieurs : elle s'ouvre sur elles. */
 export function orgTable(list, sort, live) {
@@ -218,12 +235,12 @@ export function orgTable(list, sort, live) {
           logo: items.find((y) => y.logo),
           known: known ? icons(x) : "",
           unsure: !n,
-        })}<span>${n}<span class="sr">${said}</span></span><time>${date(last)}</time>`;
+        })}<span>${n}<span class="sr">${said}</span></span>${time(last)}`;
       return others.length
-        ? `<details class="org"><summary class="row">${cells}</summary>${items.map((y) => row(y, live)).join("")}</details>`
+        ? `<details class="org"><summary class="row">${cells}</summary>${lines(items.map((y) => row(y, live)))}</details>`
         : `<a class="row" href="/fuites/${slug(x)}/">${cells}</a>`;
     };
-  return `${known ? legend : ""}<div class="table orgs"><div class="row head">${head(columns.organismes, sort, live)}</div>${list.map(line).join("")}</div>`;
+  return `${legend(known)}<div class="table orgs"><div class="row head">${head(columns.organismes, sort, live)}</div>${lines(list.map(line))}</div>`;
 }
 /** Les trois listes du registre : les fiches, puis les organismes avec les leurs, la plus récente en premier. */
 export function split(rows) {
@@ -236,6 +253,8 @@ export function split(rows) {
     institutions: orgs.filter(institution),
   };
 }
+/** Titre de la liste de l'accueil, qui n'a pas le sien à l'écran. */
+export const heading = '<h2 class="sr">Registre des fuites</h2>';
 const pages = {
   registre: ["Fuites", "/", "liste"],
   entreprises: ["Entreprises", "/entreprises/"],
@@ -245,10 +264,10 @@ const pages = {
     recherche en cours, qui passe d'une liste à l'autre dans l'ancre de l'adresse. Le navigateur n'envoie
     jamais cette partie au serveur. */
 export const tabs = (lists, current, query) =>
-  `<nav class="tabs" aria-label="Listes">${Object.entries(pages)
+  `<nav class="tabs" aria-label="Listes"><ul>${Object.entries(pages)
     .map(([id, [name, path, anchor]]) => {
       const hash = query || anchor,
         n = count(lists[id]);
-      return `<a ${id === current ? 'aria-current="page"' : `href="${path}${hash ? "#" + esc(hash) : ""}"`}>${name}${n || !lists[id].length ? ` <small>${n}</small>` : ""}</a>`;
+      return `<li><a ${id === current ? 'aria-current="page"' : `href="${path}${hash ? "#" + esc(hash) : ""}"`}>${name}${n || !lists[id].length ? ` <small>${n}</small>` : ""}</a></li>`;
     })
-    .join("")}</nav>`;
+    .join("")}</ul></nav>`;

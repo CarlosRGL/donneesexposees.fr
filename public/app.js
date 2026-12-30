@@ -9,11 +9,13 @@ import {
   fineTable,
   orgTable,
   count,
+  heading,
   split,
   tabs,
 } from "./shared.js";
 import { help } from "./fiche.js";
 import { normalizar, palabras, contiene } from "./search.js";
+import { announce } from "./annonce.js";
 import "./visites.js";
 import "./installer.js";
 const $ = (s) => document.querySelector(s),
@@ -30,9 +32,10 @@ function sync() {
   $("#count").textContent = saved.size;
   $("#count").hidden = !saved.size;
   document.querySelectorAll("[data-add]").forEach((b) => {
-    let on = saved.has(b.dataset.add);
-    b.setAttribute("aria-pressed", on);
-    if (!b.closest(".chips") && b.dataset.add !== "*")
+    const on = saved.has(b.dataset.add);
+    // Dans « Mes services », le nom ne change pas et l'état est à part. Sur une fiche, le texte dit l'action.
+    if (b.closest(".chips")) b.setAttribute("aria-pressed", on);
+    else if (b.dataset.add !== "*")
       b.textContent = on ? "✓ Suivi · Retirer" : "+ Suivre ce service";
   });
 }
@@ -44,10 +47,12 @@ const menu = $("#menu"),
 menu.addEventListener("click", (e) => e.target.closest("a") && close());
 addEventListener("pagehide", close);
 matchMedia("(min-width: 1180px)").addEventListener("change", close);
+// Refait la liste de « Mes services » sans toucher aux boutons, pour que le focus y reste.
+let refollow;
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-add]");
   if (!b) return;
-  let n = b.dataset.add;
+  const n = b.dataset.add;
   if (n === "*") saved.clear();
   else if (saved.has(n)) saved.delete(n);
   else saved.add(n);
@@ -56,15 +61,21 @@ document.addEventListener("click", (e) => {
   } catch {
     persist = false;
   }
-  if (location.hash === "#suivi") {
-    let open = $("details").open,
-      filter = $("#choose").value;
-    render();
-    $("details").open = open || !saved.size;
-    $("#choose").value = filter;
-    $("#choose").oninput();
-  }
   sync();
+  if (location.hash === "#suivi") refollow();
+  else
+    announce(
+      saved.has(n)
+        ? "Service ajouté à Mes services"
+        : "Service retiré de Mes services",
+    );
+  if (n === "*") {
+    // Le bouton « Effacer ma sélection » vient de disparaître : le focus passe au choix des services.
+    const [picker, title] = ["details", "summary"].map((s) => $("main " + s));
+    picker.open = true;
+    title.focus();
+    announce("Sélection effacée");
+  }
   if (!persist)
     alert(
       "Stockage local indisponible. Votre sélection sera perdue au rechargement.",
@@ -74,21 +85,20 @@ document.addEventListener("click", async (e) => {
   const b = e.target.closest("[data-copy]");
   if (!b) return;
   const box = b.closest(".courrier"),
-    text = box.querySelector("pre"),
-    label = b.textContent;
+    text = box.querySelector("pre");
+  // Gardé dans l'attribut : un second clic trouverait déjà « Courrier copié » dans le bouton.
+  b.dataset.copy ||= b.textContent;
   try {
     await navigator.clipboard.writeText(text.textContent);
     b.textContent = "✓ Courrier copié";
+    announce("Courrier copié");
   } catch {
     box.querySelector("details").open = true;
     getSelection().selectAllChildren(text);
     b.textContent = "Texte sélectionné, à copier";
+    announce("La copie a échoué. Le texte du courrier est sélectionné.");
   }
-  b.disabled = true;
-  setTimeout(() => {
-    b.textContent = label;
-    b.disabled = false;
-  }, 3000);
+  setTimeout(() => (b.textContent = b.dataset.copy), 3000);
 });
 async function dataset(name, fallback) {
   try {
@@ -127,11 +137,13 @@ const browse = $("#parcourir")?.outerHTML || "";
 const recent = Object.keys(national).length && yearly,
   figures = $("[aria-labelledby=contexte]")?.outerHTML || "";
 const select = (id, label, all, options) =>
-  `<select id="${id}" aria-label="${label}"><option value="">${all}</option>${options
+  `<div class="champ"><label for="${id}">${label}</label><select id="${id}"><option value="">${all}</option>${options
     .map(
       ([value, text]) => `<option value="${esc(value)}">${esc(text)}</option>`,
     )
-    .join("")}</select>`;
+    .join("")}</select></div>`;
+// Fin d'une saisie, en millisecondes : le nombre de résultats n'est annoncé qu'après.
+const SETTLED = 700;
 const distinct = (values) => [...new Set(values)].map((v) => [v, v]);
 // Un filtre du panneau : un menu ou une case à cocher.
 const value = (f) => (f.type === "checkbox" ? f.checked : f.value),
@@ -158,9 +170,9 @@ function registry(mode) {
   let sort = { key: "date", desc: true },
     page = 1,
     drawn = false;
-  const list = `<div class="liste" id="liste"><div class="barre"><div class="tools">${
+  const list = `<div class="liste" id="liste">${full && !orgs ? heading : ""}<div class="barre" role="search"><div class="tools">${
     full ? '<nav class="tabs"></nav>' : ""
-  }<label><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-linecap="round" aria-hidden="true"><circle cx="11.5" cy="11.5" r="9" stroke-width="1.5"/><path d="M18 18l7 7" stroke-width="2.4"/><path transform="rotate(22 11 11)" stroke-width="1.1" d="M6.5 11c0-6.7 10-6.7 10 0v2.5m-10 1c2.4-1.6.1-6.3 5-6.3 4 0 2.2 4.8 4 7M9 16c2.5-2.1.9-5.7 2.6-5.7s.4 4.6 2 6.1M11.5 15.8v.8"/></svg><input type="search" aria-label="Rechercher" aria-keyshortcuts="/" placeholder="${fine ? "Rechercher un organisme" : "Organisme ou donnée…"}"><kbd aria-hidden="true">/</kbd></label>${
+  }<label><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-linecap="round" aria-hidden="true"><circle cx="11.5" cy="11.5" r="9" stroke-width="1.5"/><path d="M18 18l7 7" stroke-width="2.4"/><path transform="rotate(22 11 11)" stroke-width="1.1" d="M6.5 11c0-6.7 10-6.7 10 0v2.5m-10 1c2.4-1.6.1-6.3 5-6.3 4 0 2.2 4.8 4 7M9 16c2.5-2.1.9-5.7 2.6-5.7s.4 4.6 2 6.1M11.5 15.8v.8"/></svg><input type="search" aria-label="Rechercher" title="Rechercher" placeholder="${fine ? "Rechercher un organisme" : "Organisme ou donnée…"}"></label>${
     full
       ? '<button id="filters" aria-expanded="false" aria-controls="panneau"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 7h3m5 0h10M3 17h10m5 0h3M11 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0ZM18 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0Z"/></svg>Filtres</button>'
       : follow
@@ -188,12 +200,14 @@ function registry(mode) {
     draft.innerHTML = follow
       ? "<h1>Mes services</h1><p>Sélectionnez les organismes que vous utilisez. Votre liste reste dans ce navigateur.</p><details " +
         (saved.size ? "" : "open") +
-        '><summary>Choisir mes services</summary><input id="choose" type="search" placeholder="Filtrer les services" aria-label="Filtrer les services"><div class="chips">' +
+        '><summary>Choisir mes services</summary><input id="choose" type="search" placeholder="Filtrer les services" aria-label="Filtrer les services" title="Filtrer les services"><ul class="chips">' +
         [...new Set(rows.map((x) => x.name))]
           .sort((a, b) => a.localeCompare(b, "fr"))
-          .map((n) => `<button data-add="${esc(n)}">${esc(n)}</button>`)
+          .map(
+            (n) => `<li><button data-add="${esc(n)}">${esc(n)}</button></li>`,
+          )
           .join("") +
-        "</div></details>"
+        "</ul></details>"
       : cover(rows, document.documentElement.dataset.brand);
     // Le haut de l'accueil est déjà dans la page : on le garde, pour ne pas rejouer ses animations.
     const top = [...draft.content.children];
@@ -239,6 +253,7 @@ function registry(mode) {
     $("#reset").onclick = () => {
       for (const f of filters) fill(f, "");
       refresh();
+      tell();
     };
     // Après un écran de liste, un bouton ramène en haut de la page.
     const up = $("#haut");
@@ -248,15 +263,25 @@ function registry(mode) {
     }).observe(main.firstElementChild);
   }
   if (follow)
-    $("#choose").oninput = () =>
-      document
-        .querySelectorAll(".chips button")
-        .forEach(
-          (b) =>
-            (b.hidden = !normalizar(b.dataset.add).includes(
-              normalizar($("#choose").value),
-            )),
-        );
+    $("#choose").oninput = () => {
+      const wanted = normalizar($("#choose").value);
+      let n = 0;
+      for (const b of document.querySelectorAll(".chips button")) {
+        const kept = normalizar(b.dataset.add).includes(wanted);
+        b.parentElement.hidden = !kept;
+        n += kept;
+      }
+      announce(
+        n ? `${n} service${n > 1 ? "s" : ""}` : "Aucun service",
+        SETTLED,
+      );
+    };
+  let total = 0;
+  const tell = (pause) =>
+    announce(
+      total ? `${total} résultat${total > 1 ? "s" : ""}` : "Aucun résultat",
+      pause,
+    );
   function update() {
     $("#results").classList.toggle("calme", drawn);
     drawn = true;
@@ -311,12 +336,13 @@ function registry(mode) {
       if (orgs && n)
         nothing = `Aucune ${mode.slice(0, -1)} trouvée. <a href="/${other}/#${esc(query)}">Voir ${n > 1 ? `les ${n} résultats` : "le résultat"} dans ${name}</a>`;
     }
+    total = all.length;
     const ordered = sorted(all, cols, sort),
       visible = orgs ? ordered : ordered.slice(0, page * 12);
     $("#results").innerHTML =
       (full
         ? ""
-        : `<div class="summary"><h2>${fine ? "Décisions" : "Mon exposition potentielle"} <small aria-live="polite">${all.length}</small></h2><a href="/methode/">Comment lire ces données ?</a></div>`) +
+        : `<div class="summary"><h2>${fine ? "Décisions" : "Mon exposition potentielle"} <small>${all.length}</small></h2><a href="/methode/">Comment lire ces données ?</a></div>`) +
       (follow && saved.size
         ? '<p>La sélection indique une exposition possible, sans confirmer que vos données ont été touchées.</p><button data-add="*">Effacer ma sélection</button>'
         : "") +
@@ -329,8 +355,11 @@ function registry(mode) {
       (follow && all.length ? help(all.flatMap((x) => x.tags)) : "");
     if ($("#more"))
       $("#more").onclick = () => {
+        const shown = visible.length;
         page++;
         update();
+        // Le bouton a été refait plus bas : la lecture reprend à la première ligne ajoutée.
+        document.querySelectorAll("#results a.row")[shown].focus();
       };
   }
   const refresh = () => {
@@ -340,7 +369,14 @@ function registry(mode) {
     if (full && $("#liste").getBoundingClientRect().top < 0)
       $("#liste").scrollIntoView();
   };
-  $(".barre").oninput = refresh;
+  $(".barre").oninput = () => {
+    refresh();
+    tell(SETTLED);
+  };
+  refollow = () => {
+    update();
+    tell();
+  };
   // Un titre de colonne trie la liste. Un second clic inverse l'ordre.
   $("#results").onclick = (e) => {
     const key = e.target.closest("[data-tri]")?.dataset.tri;
@@ -352,21 +388,6 @@ function registry(mode) {
   };
   update();
 }
-// « / » va à la recherche, sauf pendant une saisie.
-document.addEventListener("keydown", (e) => {
-  const field = $(".tools input");
-  if (
-    e.key !== "/" ||
-    !field ||
-    e.ctrlKey ||
-    e.metaKey ||
-    e.altKey ||
-    document.activeElement.matches("input, textarea, select")
-  )
-    return;
-  e.preventDefault();
-  field.focus();
-});
 // Le build marque la rubrique de chaque page. Seul l'accueil en a deux.
 function activate(mode) {
   for (const a of document.querySelectorAll('header nav a[href^="/#"]'))
@@ -379,21 +400,18 @@ const moved = {
   sanctions: "/sanctions/",
   methode: "/methode/",
 };
+const title = document.title;
 function render() {
   const hash = location.hash.slice(1),
     mode = hash === "suivi" ? hash : "registre";
   if (moved[hash]) return location.replace(moved[hash]);
+  document.title =
+    mode === "suivi"
+      ? "Mes services — " + document.documentElement.dataset.brand
+      : title;
   activate(mode);
   registry(mode);
   sync();
-  if (mode === "suivi")
-    document
-      .querySelectorAll(".chips button")
-      .forEach(
-        (b) =>
-          (b.textContent =
-            (saved.has(b.dataset.add) ? "✓ " : "+ ") + b.dataset.add),
-      );
 }
 // « /#liste » et « /#q=iban » mènent à la liste de l'accueil, sous les fuites les plus graves.
 const listed = () => /^#(liste$|.*=)/.test(location.hash);
@@ -408,6 +426,7 @@ if (home) {
       // « Aller au contenu » ne change pas de rubrique.
       if (location.hash === "#main") return;
       render();
+      announce(document.title);
       if (listed()) $("#liste").scrollIntoView();
       else scrollTo(0, 0);
     };

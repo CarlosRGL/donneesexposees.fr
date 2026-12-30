@@ -51,12 +51,20 @@ for (const path of pages) {
     path === "/mentions-legales/",
     path,
   );
-  // Le code source : dans le menu et le pied de page, et une fois de plus dans les mentions légales.
+  // Le code source : dans le menu et le pied de page, et une fois de plus dans deux pages.
   assert.equal(
     html.split(`href="${SOURCE}"`).length - 1,
-    path === "/mentions-legales/" ? 3 : 2,
+    ["/mentions-legales/", "/plan-du-site/"].includes(path) ? 3 : 2,
     path,
   );
+  // Un lien externe porte une flèche, que les lecteurs d'écran ne lisent pas, et s'ouvre dans le même onglet.
+  assert.ok(!html.includes(" target="), path);
+  for (const [a] of html.matchAll(/<a [^>]*href="https:[^]*?<\/a\s*>/g))
+    assert.match(
+      a,
+      /class="row externe"|<span aria-hidden="true">(\u00a0)?↗<\/span><\/a\s*>$/,
+      path,
+    );
   const title = html.match(/<title>(.*?)<\/title>/)[1].replaceAll("&amp;", "&");
   titles.add(title);
   const x = rows.find((r) => path === "/fuites/" + slug(r) + "/");
@@ -519,7 +527,7 @@ for (const file of ["/index.html", "/bilan-2026/index.html", "/app.js"])
     .readFileSync("dist" + file, "utf8")
     .matchAll(/"(\/[\w-]+\.(?:css|js)[^"]*)"/g))
     versioned.add(address);
-assert.equal(versioned.size, 12);
+assert.equal(versioned.size, 13);
 for (const file of fs.readdirSync("dist").filter((f) => f.endsWith(".js")))
   assert.doesNotMatch(fs.readFileSync("dist/" + file, "utf8"), /"\.\//, file);
 for (const address of versioned) {
@@ -807,7 +815,7 @@ try {
     await fit();
     // Entreprises, puis institutions : une ligne par organisme, qui mène à sa fiche ou s'ouvre sur elles.
     const lists = split(rows),
-      line = ".orgs > :not(.head)",
+      line = ".orgs > ul > li",
       arrive = (name) =>
         p.waitForSelector(
           `#liste:has(#haut) .tabs [aria-current]:has-text("${name}")`,
@@ -831,9 +839,12 @@ try {
         name,
       );
       await sortBy("nombre");
-      const totals = (await cells(`${line} strong + span`)).map((text) =>
-        parseInt(text),
-      );
+      const totals = (
+        await cells(
+          `${line} > a > strong + span, ${line} summary > strong + span`,
+        )
+      ).map((text) => parseInt(text));
+      assert.equal(totals.length, lists[id].length);
       assert.ok(totals[0] > 1, id);
       assert.deepEqual(
         totals,
@@ -876,10 +887,26 @@ try {
     assert.equal(await p.evaluate(() => scrollY), 0);
     await tab("Fuites");
     assert.equal(await p.locator("a.row").count(), 12);
-    // « / » va à la recherche.
+    // Un raccourci d'une seule touche gênerait la commande vocale : « / » ne fait rien.
     await p.keyboard.press("/");
-    assert.equal(await p.locator(".tools input:focus").count(), 1);
-    assert.equal(await p.inputValue(".tools input"), "");
+    assert.equal(await p.locator(".tools input:focus").count(), 0);
+    // Le nombre de résultats est annoncé après la saisie. La suite de la liste prend le focus.
+    const said = (text) =>
+      p.waitForFunction(
+        (text) => document.querySelector("#annonce").textContent === text,
+        text,
+      );
+    await p.fill(".tools input", "introuvable");
+    await said("Aucun résultat");
+    await p.fill(".tools input", "");
+    await said(`${rows.length} résultats`);
+    await p.click("#more");
+    assert.equal(
+      await p.evaluate(() =>
+        [...document.querySelectorAll("a.row")].indexOf(document.activeElement),
+      ),
+      12,
+    );
     // Le nom d'un prestataire donne sa fiche et celles dont le titre le cite.
     // Le nom d'un client donne la fiche du prestataire, en plus des siennes.
     for (const [mot, attendue] of [
@@ -908,7 +935,11 @@ try {
     await fit();
     await p.context().grantPermissions(["clipboard-read", "clipboard-write"]);
     await p.click("[data-copy]");
-    await p.waitForSelector("text=Courrier copié");
+    await said("Courrier copié");
+    assert.equal(
+      await p.locator("[data-copy]:focus").textContent(),
+      "✓ Courrier copié",
+    );
     assert.match(
       await p.evaluate(() => navigator.clipboard.readText()),
       /article 15 du règlement[^]*rendu public (le|en) .* 2024/,
@@ -921,10 +952,23 @@ try {
     await p.reload();
     await p.waitForSelector("#choose + .chips", { state: "attached" });
     assert.equal(await p.locator("a.row").count(), 1);
+    assert.match(await p.title(), /^Mes services — /);
     await fit();
+    // Choisir un service change la liste sans déplacer le focus, tout effacer le ramène au choix.
+    await p.click("main summary");
+    await p.fill("#choose", "yotpo (avis");
+    await said("1 service");
+    await p.click(".chips li:not([hidden]) button");
+    await said("2 résultats");
+    assert.equal(
+      await p.locator('.chips [aria-pressed="true"]:focus').count(),
+      1,
+    );
     await p.click('[data-add="*"]');
     await p.waitForSelector("a.row", { state: "detached" });
+    assert.equal(await p.locator("summary:focus").count(), 1);
     await menu('nav a[href="/#registre"]');
+    await p.waitForFunction(() => !document.title.includes("Mes services"));
     await p.click("#filters");
     assert.ok(
       (await p.locator("#risque").boundingBox()).width > 120,
@@ -944,6 +988,13 @@ try {
     await fit();
     assert.equal(await p.locator(".claves dd").count(), 4);
     assert.equal(await p.locator(".columns rect[data-m]").count(), months);
+    // Le tableau sous le graphique donne autant de nombres qu'il y a de barres.
+    await p.click(".chiffres summary");
+    assert.equal(
+      (await cells(".chiffres td")).filter((text) => text !== "–").length,
+      months,
+    );
+    await fit();
     assert.equal(await p.locator(".cifras:not(.registre) .barras").count(), 4);
     assert.equal(await p.locator(".registre .barras").count(), 2);
     await p.screenshot({ path: "/tmp/mfstats" + width + ".png" });
@@ -980,7 +1031,7 @@ try {
     );
     // Les scènes se suivent une à une, puis la dernière ramène au début.
     const scenes = await p
-      .locator(".etapes a")
+      .locator(".progres a")
       .evaluateAll((links) => links.map((a) => a.hash.slice(1)));
     assert.equal(scenes.length, 17);
     for (const id of scenes) {
@@ -991,8 +1042,16 @@ try {
     assert.equal(await shown(), scenes[0]);
     assert.equal(new URL(p.url()).hash, "");
     await p.keyboard.press("End");
-    await p.waitForSelector('#telecharger[href^="blob:"]');
-    await p.click('.etapes [href="#risque"]');
+    await p.waitForSelector('#telecharger[href^="blob:"][download$=".png"]');
+    // « Aller au contenu » reste sur la scène affichée.
+    await p.focus(".passer");
+    await p.keyboard.press("Enter");
+    assert.equal(await shown(), scenes.at(-1));
+    assert.equal(
+      await p.evaluate(() => document.activeElement.id),
+      scenes.at(-1),
+    );
+    await p.click('.progres [href="#risque"]');
     await p.click('button[data-niveau="3"]');
     assert.equal(await count("use.pale"), 3);
     // Chaque repère des lignes du temps reste dans son cadre, et les mois sont alignés avec leurs traits.
@@ -1257,6 +1316,7 @@ try {
     ),
   );
   await plain.goto("http://127.0.0.1:4321/failles/");
+  await plain.click(".chiffres summary");
   assert.ok(
     await plain.evaluate(
       () => document.documentElement.scrollWidth <= innerWidth,
@@ -1266,7 +1326,7 @@ try {
   for (const id of ["entreprises", "institutions"]) {
     await plain.goto("http://127.0.0.1:4321/" + id + "/");
     assert.equal(
-      await plain.locator(".orgs > :is(a, details)").count(),
+      await plain.locator(".orgs > ul > li").count(),
       split(rows)[id].length,
     );
     assert.equal(await plain.locator(".tabs a[href]").count(), 2);

@@ -23,9 +23,9 @@ export const form = ({ subject, page, message, email } = {}, error = "") =>
   `<form class="contact" method="post" action="/contact/">${error ? `<p class="erreur" role="alert">${esc(error)}</p>` : ""}
 <label for="subject">Sujet</label><select id="subject" name="subject">${subjects.map((s) => `<option${s === subject ? " selected" : ""}>${s}</option>`).join("")}</select>
 <label for="page">Adresse de la fiche <span>(facultatif)</span></label><input id="page" name="page" maxlength="300" value="${esc(page || "")}">
-<label for="message">Message</label><p class="aide" id="aide-message">Pour une correction, donnez une source publique. Pour un droit de réponse, indiquez votre nom et l’organisme que vous représentez. N’envoyez ni mot de passe, ni document, ni donnée issue d’une fuite.</p><textarea id="message" name="message" rows="8" minlength="20" maxlength="3000" required aria-describedby="aide-message">
+<label for="message">Message</label><p class="aide" id="aide-message">De 20 à 3\u00a0000 caractères. Pour une correction, donnez une source publique. Pour un droit de réponse, indiquez votre nom et l’organisme que vous représentez. N’envoyez ni mot de passe, ni document, ni donnée issue d’une fuite.</p><textarea id="message" name="message" rows="8" minlength="20" maxlength="3000" required aria-describedby="aide-message">
 ${esc(message || "")}</textarea>
-<label for="email">Votre adresse e-mail <span>(facultatif)</span></label><p class="aide" id="aide-email">Sans elle, vous ne recevrez pas de réponse.</p><input id="email" name="email" type="email" maxlength="254" autocomplete="email" aria-describedby="aide-email" value="${esc(email || "")}">
+<label for="email">Votre adresse e-mail <span>(facultatif)</span></label><p class="aide" id="aide-email">Sans elle, vous ne recevrez pas de réponse. Exemple\u00a0: nom@exemple.fr</p><input id="email" name="email" type="email" maxlength="254" autocomplete="email" aria-describedby="aide-email" value="${esc(email || "")}">
 <p class="piege" aria-hidden="true"><label>Laissez ce champ vide <input name="suite" tabindex="-1" autocomplete="off"></label></p>
 <button>Envoyer</button></form>`;
 
@@ -101,13 +101,21 @@ export async function receive(req, dir) {
   if (values.message.length < 20)
     return refuse(422, "Votre message doit compter au moins 20 caractères.");
   if (values.message.length > 3000 || values.page.length > 300)
-    return refuse(422, "Votre message ou l’adresse de la fiche est trop long.");
+    return refuse(
+      422,
+      values.message.length > 3000
+        ? "Votre message dépasse 3\u00a0000 caractères. Raccourcissez-le."
+        : "L’adresse de la fiche dépasse 300 caractères. Copiez-la depuis votre navigateur, ou laissez ce champ vide.",
+    );
   if (
     values.email &&
     (values.email.length > 254 ||
       !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email))
   )
-    return refuse(422, "L’adresse e-mail n’est pas valide.");
+    return refuse(
+      422,
+      "L’adresse e-mail n’est pas valide. Exemple\u00a0: nom@exemple.fr",
+    );
   // Seul un robot remplit le champ caché : il croit avoir réussi.
   if (field("suite")) return { status: 303 };
   // L'adresse reste en mémoire une heure au plus.

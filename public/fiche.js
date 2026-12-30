@@ -1,7 +1,9 @@
 import {
   esc,
   date,
+  time,
   slug,
+  link,
   badge,
   mark,
   sensitive,
@@ -81,8 +83,6 @@ const icons = [
 const icon = (tag) =>
   `<svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="${icons.find(([rule]) => rule.test(normalizar(tag)))[1]}"/></svg>`;
 
-export const link = (url, text) =>
-  `<a rel="noreferrer" href="${url}">${text} ↗</a>`;
 const cnil = "https://www.cnil.fr/fr/";
 
 const host = (u) => new URL(u).hostname.replace(/^www\./, "");
@@ -209,7 +209,7 @@ Si la loi vous oblige à en conserver certaines, merci de m’indiquer lesquelle
 
 ${closing}`;
 const letter = (subject, text) =>
-  `<div class="courrier"><p class="actions"><button data-copy aria-live="polite">Copier le courrier</button><a class="secondaire" href="mailto:?subject=${encodeURIComponent(subject)}&amp;body=${encodeURIComponent(text.replaceAll("\n", "\r\n"))}">Ouvrir dans ma messagerie</a></p><details><summary>Lire le courrier</summary><pre>${esc(text)}</pre></details></div>`;
+  `<div class="courrier"><p class="actions"><button data-copy>Copier le courrier</button><a class="secondaire" href="mailto:?subject=${encodeURIComponent(subject)}&amp;body=${encodeURIComponent(text.replaceAll("\n", "\r\n"))}">Ouvrir dans ma messagerie</a></p><details><summary>Lire le courrier</summary><pre>${esc(text)}</pre></details></div>`;
 
 // Secteurs et fiches sans courrier d'effacement : services publics, dossiers de santé, registres officiels.
 const keeps = [
@@ -223,7 +223,7 @@ const keeps = [
 
 /** Une liste longue, en colonnes. */
 export const list = (rows) =>
-  `<ul class="proches">${rows.map((y) => `<li><a href="/fuites/${slug(y)}/"><strong>${esc(y.name)}${y.recheck ? " " + doubt : ""}</strong><span><span class="trait">${esc(y.title || y.tags.slice(0, 2).join(", "))}</span></span><time>${date(y.date)}</time></a></li>`).join("")}</ul>`;
+  `<ul class="proches">${rows.map((y) => `<li><a href="/fuites/${slug(y)}/"><strong>${esc(y.name)}${y.recheck ? " " + doubt : ""}</strong><span><span class="trait">${esc(y.title || y.tags.slice(0, 2).join(", "))}</span></span>${time(y.date)}</a></li>`).join("")}</ul>`;
 /** Quelques fiches en fin de page, une ligne de texte chacune. */
 export const mentions = (rows) =>
   `<ul class="autres">${rows.map((y) => `<li><a href="/fuites/${slug(y)}/">${esc(y.name)}</a>${y.recheck ? " " + doubt : ""} · ${date(y.date, "long")} · ${texte(y.title || y.tags.slice(0, 2).join(", "))}</li>`).join("")}</ul>`;
@@ -262,8 +262,8 @@ ${
     : `<h2>Données potentiellement exposées</h2>${
         x.tags.join() === "Données non précisées"
           ? '<div class="inconnues"><span aria-hidden="true">?</span><h3>Non précisées</h3><p>Les sources citées plus bas ne disent pas lesquelles ont été touchées.</p></div>'
-          : `<ul class="donnees">${tags.map((t) => `<li${sensitive(t) ? ' class="sensible"' : ""}>${icon(t)}${linked(t, path("donnee", t))}</li>`).join("")}</ul>`
-      }<p class="aide">${tags.some(sensitive) ? "Les données les plus sensibles sont en rouge, en tête de liste. " : ""}Être client, usager ou adhérent ne suffit pas à établir que vos données ont été touchées.</p>
+          : `<ul class="donnees">${tags.map((t) => `<li${sensitive(t) ? ' class="sensible"' : ""}>${icon(t)}<span>${linked(t, path("donnee", t))}${sensitive(t) ? " <small>Sensible</small>" : ""}</span></li>`).join("")}</ul>`
+      }<p class="aide">${tags.some(sensitive) ? "Les données marquées «\u00a0Sensible\u00a0» sont en tête de liste. " : ""}Être client, usager ou adhérent ne suffit pas à établir que vos données ont été touchées.</p>
 ${help(x.tags)}`
 }
 <section class="demande"><h2>Demandez ce que l’organisme détient sur vous</h2><p>Vous avez le droit de savoir quelles données il conserve sur vous, gratuitement. Vous pouvez aussi lui demander si elles ${x.recheck ? "ont été volées" : "font partie de la fuite"}. La réponse doit arriver sous un mois, ou trois si la demande est complexe.</p>${letter("Demande d’accès à mes données personnelles (article 15 du RGPD)", access(x))}<p class="aide">Envoyez-le au délégué à la protection des données (DPO). Son contact figure en général dans la politique de confidentialité du site. Si l’organisme est le prestataire d’un service que vous utilisez, écrivez plutôt à ce service. Gardez une copie\u00a0: sans réponse au bout d’un mois, vous pouvez ${link(cnil + "adresser-une-plainte", "saisir la CNIL")}.</p>${

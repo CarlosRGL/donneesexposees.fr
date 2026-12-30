@@ -1,7 +1,8 @@
 import {
   esc,
   slug,
-  date,
+  time,
+  link,
   risk,
   badge,
   levels,
@@ -33,12 +34,12 @@ export function cover(all, title = "Données exposées") {
     .slice(0, 4);
   const latest = recent.length ? recent : rows.slice(0, 4);
   return `<section class="cover"><svg class="empreinte" width="64" height="68" viewBox="0 0 72 76" aria-hidden="true"><use href="#empreinte"/></svg><h1>${esc(title)}</h1><p>Registre public des fuites de données<br>personnelles en France</p><div class="entrees"><a class="annee" href="/bilan-2026/">${ridges}Le bilan 2026 <span aria-hidden="true">→</span></a><a href="/methode/">Notre démarche &nbsp; →</a></div></section>
-<section class="highlights"><h2>${recent.length ? "Les plus graves des 30 derniers jours" : "Derniers incidents documentés"}</h2><div class="stories">${latest
+<section class="highlights"><h2>${recent.length ? "Les plus graves des 30 derniers jours" : "Derniers incidents documentés"}</h2><ul class="stories">${latest
     .map(
       (x, i) =>
-        `<a href="/fuites/${slug(x)}/" style="--rang:${i}"><strong>${mark(x)}${esc(x.name)}</strong><span><span class="trait">${esc(headline(x))}</span></span><div>${badge(x)}<time>${date(x.date)}</time></div></a>`,
+        `<li style="--rang:${i}"><a href="/fuites/${slug(x)}/"><strong>${mark(x)}${esc(x.name)}</strong><span><span class="trait">${esc(headline(x))}</span></span><div>${badge(x)}${time(x.date)}</div></a></li>`,
     )
-    .join("")}</div></section>`;
+    .join("")}</ul></section>`;
 }
 
 const SOURCE =
@@ -53,7 +54,24 @@ const month = (k, options = { month: "long" }) =>
 const elision = (word) => (/^[aeiouyéè]/i.test(word) ? "d’" : "de ") + word;
 const sum = (data, keys) => keys.reduce((s, k) => s + (data[k] || 0), 0);
 
-// Graphique mensuel sur cinq ans, adapté de brechas.es (MIT). Un mois deux fois plus haut que le suivant est tronqué.
+// Les nombres d'un graphique mensuel : un mois par ligne, une année par colonne.
+const numbers = (data, serie, label) => {
+  const years = [...new Set(serie.map((k) => k.slice(0, 4)))],
+    months = Array.from({ length: 12 }, (_, i) =>
+      String(i + 1).padStart(2, "0"),
+    );
+  return `<details class="chiffres"><summary>Voir les chiffres</summary><table><caption class="sr">${label}</caption><thead><tr><th scope="col">Mois</th>${years.map((y) => `<th scope="col">${y}</th>`).join("")}</tr></thead><tbody>${months
+    .map(
+      (m) =>
+        `<tr><th scope="row">${month("2026-" + m)}</th>${years
+          .map((y) => data[`${y}-${m}`])
+          .map((n) => `<td>${n === undefined ? "–" : fmt(n)}</td>`)
+          .join("")}</tr>`,
+    )
+    .join("")}</tbody></table></details>`;
+};
+// Graphique mensuel sur cinq ans, adapté de brechas.es (MIT). Un mois deux fois plus haut que le suivant est
+// tronqué. Le tableau qui le suit donne ses nombres à qui ne peut pas survoler les barres.
 export function columns(data, unit, label) {
   const keys = Object.keys(data).sort(),
     current = keys.at(-1).slice(0, 4),
@@ -105,9 +123,10 @@ export function columns(data, unit, label) {
       ),
     )}</text>`;
   });
+  const name = `${label} de ${serie[0].slice(0, 4)} à ${current}`;
   return {
     clipped: serie.filter((k) => data[k] > top),
-    html: `<div class="columns"><svg width="100%" height="${height + 50}" role="img" aria-label="${label} de ${serie[0].slice(0, 4)} à ${current}">${svg}</svg></div>`,
+    html: `<div class="columns"><svg width="100%" height="${height + 50}" role="img" aria-label="${name}. Chiffres dans le tableau qui suit.">${svg}</svg></div>${numbers(data, serie, name)}`,
   };
 }
 
@@ -121,8 +140,9 @@ export function bars(items, total, cls = () => "") {
     .join("")}</ul>`;
 }
 const top5 = (list) => list.slice(0, 5).map(([k, n]) => [esc(k), n]);
+// Le RGAA demande que le nom de la figure répète sa légende mot pour mot : la légende s'arrête donc au titre.
 const figure = (title, note, body) =>
-  `<figure class="grafica"><h3>${title}</h3><p class="aclaracion">${note}</p>${body}</figure>`;
+  `<figure class="grafica" role="figure" aria-label="${title}"><figcaption><h3>${title}</h3></figcaption><p class="aclaracion">${note}</p>${body}</figure>`;
 
 /** Les chiffres de la CNIL ; `brief` s'arrête aux quatre principaux, pour l'accueil. */
 export function context(data, stats, brief = false) {
@@ -186,10 +206,10 @@ export function context(data, stats, brief = false) {
         )}</div>`
       : ""
   }
-<p class="fuente"><a rel="noreferrer" href="${SOURCE}">Source : CNIL, notifications reçues de ${month(keys[0], { month: "long", year: "numeric" })} à ${month(last, { month: "long", year: "numeric" })} ↗</a><a href="/data/cnil.json" download>Série mensuelle (JSON)</a>${s ? '<a href="/data/cnil-stats.json" download>Détail par année (JSON)</a>' : ""}</p></section>`;
+<p class="fuente">${link(SOURCE, `Source\u00a0: CNIL, notifications reçues de ${month(keys[0], { month: "long", year: "numeric" })} à ${month(last, { month: "long", year: "numeric" })}`)}<a href="/data/cnil.json" download>Série mensuelle (JSON)</a>${s ? '<a href="/data/cnil-stats.json" download>Détail par année (JSON)</a>' : ""}</p></section>`;
   return `<section class="cifras" aria-labelledby="contexte"><h2 id="contexte">Le contexte, en chiffres</h2>
 <p class="entradilla">${Period}, la CNIL a reçu <strong>${delta(total, same)} de notifications de violations de données</strong> qu’${reference}.</p>
-<dl class="claves"><div><dt><a rel="noreferrer" href="${SOURCE}">notifications en ${month(last)} ${year} ↗</a><small><b>${delta(data[last], data[keys.at(-2)])}</b> qu’en ${month(keys.at(-2))}</small></dt><dd>${fmt(data[last])}</dd></div>
+<dl class="claves"><div><dt>${link(SOURCE, `notifications en ${month(last)} ${year}`)}<small><b>${delta(data[last], data[keys.at(-2)])}</b> qu’en ${month(keys.at(-2))}</small></dt><dd>${fmt(data[last])}</dd></div>
 <div><dt>notifications ${period}<small><b>${fmt(same)}</b> ${reference}</small></dt><dd>${fmt(total)}</dd></div>${
     s
       ? `<div><dt>citent un acte malveillant, externe ou interne<small><b>${fmt(s.malveillant)}</b> sur ${fmt(s.n)} notifications</small></dt><dd>${pct(s.malveillant, s.n)}</dd></div>

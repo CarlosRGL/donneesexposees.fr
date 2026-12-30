@@ -167,7 +167,7 @@ header {
   letter-spacing: -0.03em;
 }
 /* Cartes des fuites les plus graves, adaptées de brechas.es (MIT). Elles partagent leurs rangées : noms,
-   titres et dates restent alignés. Sans la place pour quatre, la bande défile d'un bord à l'autre. */
+   titres et dates restent alignés. Sans la place pour quatre, elles s'empilent. */
 .stories {
   display: grid;
   grid-auto-flow: column;
@@ -175,8 +175,10 @@ header {
   grid-template-rows: auto 1fr auto;
   column-gap: 32px;
   margin: 26px 0 60px;
+  padding: 0;
+  list-style: none;
 }
-.stories a {
+.stories :is(li, a) {
   display: grid;
   grid-row: span 3;
   grid-template-rows: subgrid;
@@ -260,7 +262,7 @@ header {
   margin-bottom: 0;
   gap: 26px;
 }
-.tools label {
+.tools > label {
   position: relative;
   flex: 0 1 300px;
   gap: 10px;
@@ -271,7 +273,7 @@ header {
   border-radius: 0;
   cursor: text;
 }
-.tools label::after {
+.tools > label::after {
   content: "";
   position: absolute;
   inset: auto 0 -1px;
@@ -281,16 +283,16 @@ header {
   transform-origin: left;
   transition: transform 0.18s ease-out;
 }
-.tools label:focus-within {
+.tools > label:focus-within {
   outline: 0;
 }
-.tools label:focus-within::after {
+.tools > label:focus-within::after {
   transform: scaleX(1);
 }
-.tools label svg {
+.tools > label svg {
   width: 26px;
 }
-.tools label:focus-within svg {
+.tools > label:focus-within svg {
   color: var(--survol);
 }
 .tools input {
@@ -298,23 +300,26 @@ header {
   color: var(--encre);
   caret-color: var(--alerte);
 }
-kbd {
+/* Un menu et son étiquette : au-dessus dans le panneau, à gauche dans « Mes services ». */
+.champ {
   display: grid;
-  place-items: center;
-  flex: none;
-  width: 22px;
-  height: 22px;
-  border: 1px solid var(--line);
-  border-radius: 5px;
-  background: var(--relief);
+  gap: 5px;
+}
+.champ label {
+  height: auto;
+  padding: 0;
+  border: 0;
+  background: none;
   color: var(--discret);
-  font: 13px var(--sans);
+  font: 500 13px/1.3 var(--sans);
 }
-label:focus-within kbd {
-  visibility: hidden;
+.champ label:focus-within {
+  outline: 0;
 }
-label:has(input:not(:placeholder-shown)) kbd {
-  display: none;
+.tools .champ {
+  grid-template-columns: auto auto;
+  align-items: center;
+  gap: 10px;
 }
 :is(.tools, #panneau) select {
   max-width: 240px;
@@ -351,6 +356,7 @@ label:has(input:not(:placeholder-shown)) kbd {
 #panneau > div {
   display: flex;
   flex-wrap: wrap;
+  align-items: end;
   gap: 12px;
   min-height: 0;
 }
@@ -386,9 +392,14 @@ label:has(input:not(:placeholder-shown)) kbd {
   color: var(--survol);
 }
 .tabs {
+  margin-right: auto;
+}
+.tabs ul {
   display: flex;
   gap: 24px;
-  margin-right: auto;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 .tabs a,
 #filters {
@@ -398,6 +409,9 @@ label:has(input:not(:placeholder-shown)) kbd {
   border-radius: 0;
   border-bottom: 2px solid transparent;
   white-space: nowrap;
+}
+.tabs a {
+  display: block;
 }
 .tabs a:is([aria-current], :hover) {
   color: var(--encre);
@@ -439,10 +453,21 @@ label:has(input:not(:placeholder-shown)) kbd {
   overflow-wrap: anywhere;
   transition: background 0.15s;
 }
+.table ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.table li {
+  color: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
 .fine .row {
   grid-template-columns: 14% 1fr 23% 19px;
 }
 .orgs > .row,
+.orgs > ul > li > a,
 .org > summary {
   grid-template-columns: 1fr 17% 24% 19px;
 }
@@ -482,7 +507,6 @@ label:has(input:not(:placeholder-shown)) kbd {
   vertical-align: -4px;
 }
 .icone {
-  position: relative;
   display: flex;
   padding: 2px 3px;
   color: var(--discret);
@@ -555,59 +579,22 @@ label:has(input:not(:placeholder-shown)) kbd {
 .row:has(.confirmer)::before {
   background: color-mix(in srgb, var(--doute) 22%, var(--fond));
 }
-@media (hover: hover) and (min-width: 851px) {
-  /* Le détail d'un pictogramme passe au-dessus de la ligne suivante. */
-  .row:has(.nouvelle, .confirmer):hover {
-    z-index: 1;
-  }
-  .icone:hover {
-    color: var(--encre);
-  }
-  .icone:hover::after {
-    content: attr(data-detail);
-    position: absolute;
-    z-index: 1;
-    top: calc(100% + 5px);
-    left: 50%;
-    translate: -50%;
-    width: max-content;
-    max-width: 270px;
-    padding: 6px 10px;
-    border-radius: 7px;
-    background: var(--encre);
-    color: var(--fond);
-    font-size: 12px;
-    font-weight: 480;
-    line-height: 1.4;
-    letter-spacing: 0;
-    text-align: center;
-    text-wrap: balance;
-    pointer-events: none;
-    /* Avec un délai : parcourir la liste n'ouvre pas une bulle à chaque ligne. */
-    animation: apparaitre 0.15s var(--aisance) 0.3s backwards;
-  }
-}
-/* Sans survol, ou sans la place pour une bulle, une légende explique les pictogrammes. */
+/* Pas de bulle au survol : elle ne se verrait ni au clavier ni sur un téléphone. */
 .legende-liste {
-  display: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin: 0;
+  padding: 12px 8px;
+  border-bottom: 1px solid var(--line);
+  list-style: none;
 }
-@media (hover: none), (max-width: 850px) {
-  .legende-liste {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px 14px;
-    margin: 0;
-    padding: 12px 0;
-    border-bottom: 1px solid var(--line);
-    list-style: none;
-  }
-  .legende-liste li {
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    color: var(--discret);
-    font-size: 12px;
-  }
+.legende-liste li {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--discret);
+  font-size: 13px;
 }
 @media (prefers-reduced-motion: no-preference) {
   /* Seulement au premier affichage, pas à chaque lettre tapée dans la recherche. */
@@ -619,12 +606,6 @@ label:has(input:not(:placeholder-shown)) kbd {
   from {
     opacity: 0;
     scale: 0.6 1;
-  }
-}
-@keyframes apparaitre {
-  from {
-    opacity: 0;
-    translate: -50% -3px;
   }
 }
 .row:not(.head)::after {
@@ -762,13 +743,9 @@ button.tri:hover {
   background: var(--relief);
 }
 /* Des centaines de lignes : le navigateur ne dessine que celles qui sont à l'écran. */
-.orgs > :is(a, details:not([open])) {
+.orgs > ul > li:not(:has(> [open])) {
   content-visibility: auto;
   contain-intrinsic-size: auto 75px;
-}
-/* Sinon, la ligne couperait le détail de ses pictogrammes. */
-.orgs > :is(a, details):hover {
-  content-visibility: visible;
 }
 #haut {
   position: fixed;
@@ -826,7 +803,7 @@ button.tri:hover {
 @media (prefers-reduced-motion: reduce) {
   #panneau,
   .trait,
-  .tools label::after,
+  .tools > label::after,
   .row:not(.head)::after,
   #haut,
   :where(button, .bouton) {
@@ -853,8 +830,10 @@ button.tri:hover {
 .fuite .tags {
   color: var(--discret);
 }
-.fuite .sensible {
+/* En gras aussi : la couleur seule ne se voit pas de tous. */
+:is(.fuite, .legende-liste) .sensible {
   color: var(--sensible);
+  font-weight: 600;
 }
 .q {
   position: relative;
@@ -918,9 +897,8 @@ article blockquote p {
   color: var(--discret);
   font: 400 14px/1.5 var(--sans);
 }
-.captures a {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+.captures .aide {
+  margin-top: 2px;
 }
 .pictogrammes {
   display: grid;
@@ -1207,6 +1185,16 @@ article .donnees {
   background: var(--sensible-fond);
   color: var(--sensible);
 }
+/* En haut à droite, en face du pictogramme. */
+.donnees small {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  color: inherit;
+  font: 600 12px/1.3 var(--sans);
+  letter-spacing: 0;
+  hyphens: none;
+}
 article .donnees a {
   text-decoration: none;
 }
@@ -1372,10 +1360,33 @@ article .secondaire:hover {
 :root:not([data-theme]) .suivre {
   display: none;
 }
-.themes dd {
+.themes ul {
   display: flex;
   flex-wrap: wrap;
   gap: 6px 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.themes li {
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+/* Plan du site : des liens rapprochés, les pages d'une rubrique en retrait. */
+.plan ul {
+  font: 400 16px/1.5 var(--sans);
+  letter-spacing: -0.01em;
+}
+.plan li {
+  margin-bottom: 6px;
+}
+.plan ul ul {
+  margin: 6px 0 10px;
+}
+.plan ul ul ul {
+  columns: 3 150px;
 }
 .cifras .themes {
   margin-top: 28px;
@@ -1449,6 +1460,10 @@ article .proches a {
     min-height: 100px;
     padding: 13px;
     font-size: 14px;
+  }
+  .donnees small {
+    top: 13px;
+    right: 13px;
   }
   /* La phrase passe sous le titre et prend toute la largeur. */
   .inconnues {
@@ -1594,8 +1609,57 @@ main > h1 + .cifras {
   font-weight: 650;
   fill: var(--encre);
 }
-.columns + .aclaracion {
-  margin-top: 16px;
+/* Les nombres d'un graphique, à déplier. */
+.chiffres {
+  margin-top: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+.chiffres summary {
+  width: fit-content;
+  padding: 11px 0;
+  color: var(--encre);
+  font: 500 14px/1.5 var(--sans);
+  letter-spacing: -0.01em;
+}
+.chiffres summary:hover {
+  color: var(--survol);
+}
+.chiffres table {
+  width: 100%;
+  max-width: 660px;
+  margin-bottom: 12px;
+  border-collapse: collapse;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.chiffres :is(th, td) {
+  padding: 7px 0 7px 8px;
+  border-bottom: 1px solid var(--line);
+  font-weight: 400;
+  text-align: right;
+}
+.chiffres tr > :first-child {
+  padding-left: 0;
+  text-align: left;
+}
+.chiffres thead th {
+  color: var(--muted);
+  font-size: 13px;
+}
+.chiffres + .aclaracion {
+  margin-top: 8px;
+}
+/* Six colonnes tiennent sur un écran de 320 px. */
+@container (max-width: 340px) {
+  .chiffres table {
+    font-size: 12px;
+  }
+  .chiffres :is(th, td) {
+    padding-left: 4px;
+  }
 }
 .barras {
   display: grid;
@@ -1904,6 +1968,14 @@ main > h1 + .cifras {
     /* L'arrondi des pixels peut laisser dépasser une ligne de la liste, à droite. */
     box-shadow: 1px 0 var(--fond);
   }
+  .legende-liste {
+    gap: 4px 14px;
+    padding-inline: 0;
+    font-size: 12px;
+  }
+  .legende-liste li {
+    font-size: inherit;
+  }
   /* Sans colonnes, les titres ne servent plus qu'à trier. */
   .row.head {
     display: flex;
@@ -1960,39 +2032,44 @@ main > h1 + .cifras {
     grid-area: 4 / 1;
   }
   .orgs > .row,
+  .orgs > ul > li > a,
   .org > summary {
     grid-template-columns: 1fr 20px 80px 16px;
   }
-  .orgs > a time,
+  .orgs > ul > li > a time,
   .org > summary time {
     grid-column: 3;
     text-align: right;
   }
-  .orgs > a.row::after,
+  .orgs > ul > li > a.row::after,
   .org > summary.row::after {
     grid-area: 1 / 4;
   }
   .stories {
-    /* La page occupe 91 % de l'écran, sa marge 4,5 %. */
-    --bord-page: calc(4.5 / 91 * 100%);
-    grid-auto-columns: min(230px, 62vw);
-    column-gap: 28px;
-    /* La marge du haut et du bas laisse voir le contour d'une carte atteinte au clavier. */
-    margin: 14px calc(var(--bord-page) * -1) 30px;
-    padding: 8px var(--bord-page);
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scroll-snap-type: x proximity;
-    scroll-padding-inline: 4.5%;
-    scrollbar-width: none;
+    display: block;
+    margin: 14px 0 34px;
+  }
+  .stories :is(li, a) {
+    display: block;
+  }
+  .stories li {
+    border-top: 1px solid var(--line);
+  }
+  .stories li:last-child {
+    border-bottom: 1px solid var(--line);
   }
   .stories a {
-    scroll-snap-align: start;
+    padding: 14px 0;
   }
-  .tools label {
+  .stories a > span {
+    display: block;
+    margin: 7px 0 9px;
+    font-size: 20px;
+  }
+  .tools > label {
     flex: 1 1 100%;
   }
-  .tools:has(.tabs) label {
+  .tools:has(.tabs) > label {
     flex: 1;
   }
   .tools:has(.tabs) {
@@ -2002,16 +2079,19 @@ main > h1 + .cifras {
   .tabs {
     order: 1;
     width: 100%;
+  }
+  .tabs ul {
     gap: clamp(10px, 3.4vw, 24px);
   }
   .tabs a {
     font-size: clamp(14px, 3.8vw, 16px);
   }
-  kbd {
-    display: none;
+  #panneau .champ {
+    flex: 1 1 40%;
+    min-width: 0;
   }
   #panneau select {
-    flex: 1 1 40%;
+    width: 100%;
     max-width: none;
     padding: 0 6px;
     font-size: 13px;

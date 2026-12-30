@@ -1,5 +1,6 @@
 // Compte la page ouverte, sans cookie. Rien ne part si le visiteur a refusé dans les mentions légales,
 // si son navigateur demande à ne pas être suivi, ou si le refus ne peut pas être enregistré.
+import { announce } from "./annonce.js";
 const key = "donneesexposees.visites",
   signal = navigator.globalPrivacyControl || navigator.doNotTrack === "1";
 function refused() {
@@ -42,6 +43,9 @@ if (button) {
       alert("Stockage local indisponible. Votre choix n’est pas enregistré.");
     }
     show();
+    announce(
+      refused() ? "Mesure d’audience refusée" : "Mesure d’audience réactivée",
+    );
   };
   show();
   button.hidden = false;

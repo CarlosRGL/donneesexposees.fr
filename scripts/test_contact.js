@@ -195,7 +195,10 @@ try {
     wrong.headers.get("content-security-policy"),
     /default-src 'none'.*form-action 'self'/,
   );
-  assert.match(html, /role="alert">L’adresse e-mail n’est pas valide/);
+  assert.match(
+    html,
+    /role="alert">L’adresse e-mail n’est pas valide\. Exemple/,
+  );
   assert.match(html, /&lt;script&gt;alert\(1\)/);
   assert.doesNotMatch(html, /<script>alert/);
   assert.match(html, /value="pas une adresse"/);

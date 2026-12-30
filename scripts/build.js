@@ -24,6 +24,7 @@ import {
   sanctions,
   method,
   legal,
+  plan,
   contact,
   received,
   offline,
@@ -392,6 +393,15 @@ page(REVIEW, {
 page(FLAWS, branded(flaws(json("failles"))));
 page("/methode/", branded(method));
 page("/mentions-legales/", branded(legal));
+page(
+  "/plan-du-site/",
+  branded(
+    plan(
+      all,
+      guides.map((g) => [g.name, `/guides/${g.slug}/`]),
+    ),
+  ),
+);
 page("/contact/", branded(contact));
 const sheet = csv(rows, base);
 fs.writeFileSync("dist" + CSV, sheet);
