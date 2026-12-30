@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="theme-color"
+      content="#ffffff"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#111113"
+      media="(prefers-color-scheme: dark)"
+    />
+    <!--head-->
+    <link rel="stylesheet" href="/style.css" />
+    <!-- Google n'affiche ni SVG ni icône qui ne soit pas carrée : le PNG est pour lui. Les navigateurs prennent le SVG, qui suit le thème. -->
+    <link rel="icon" href="/favicon.png" type="image/png" sizes="96x96" />
+    <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <script type="module" src="/app.js"></script>
+    <link rel="stylesheet" href="/editorial.css" />
+    <script src="/theme.js"></script>
+    <!-- Chrome récupère une page quand la souris s'arrête sur son lien. Il ne l'exécute pas, donc aucune visite n'est comptée. -->
+    <script type="speculationrules">
+      {
+        "prefetch": [
+          {
+            "where": { "href_matches": ["/", "/*/"] },
+            "eagerness": "moderate"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <!-- Pictogrammes des listes, dessinés une fois. Ils sont repris par labels(), dans shared.js. Adaptés de brechas.es (MIT), comme le menu. -->
+    <svg class="sr" aria-hidden="true">
+      <symbol id="i-cac40" viewBox="0 0 24 24">
+        <path d="M3 17l6-6 4 4 8-8M15 7h6v6" />
+      </symbol>
+      <symbol id="i-public" viewBox="0 0 24 24">
+        <path
+          d="M3.5 9.5 12 4l8.5 5.5ZM3.5 20h17M6 9.5V17m4-7.5V17m4-7.5V17m4-7.5V17"
+        />
+      </symbol>
+      <symbol id="i-milliard" viewBox="0 0 24 24">
+        <path d="M18.5 6.5a7.5 7.5 0 1 0 0 11M3.5 10.3h10m-10 3.4h10" />
+      </symbol>
+      <symbol id="i-confirmer" viewBox="0 0 24 24">
+        <path
+          d="M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18ZM9.4 9.6a2.7 2.7 0 1 1 3.9 2.4c-.9.4-1.3 1-1.3 1.8M12 16.8h.01"
+        />
+      </symbol>
+    </svg>
+    <a class="passer" href="#main">Aller au contenu</a>
+    <header>
+      <div class="wrap">
+        <a class="brand" href="/"
+          ><svg
+            class="empreinte"
+            width="20"
+            viewBox="0 0 72 76"
+            aria-hidden="true"
+          >
+            <g id="empreinte" transform="rotate(22 36 38)">
+              <path
+                pathLength="1"
+                d="M7 36v-3a29 29 0 0 1 11-22.7M24 6.6A29 29 0 0 1 65 33v5"
+              />
+              <path
+                pathLength="1"
+                d="M7.5 51c4.3-6.1 5.3-11.4 5.3-18a23.2 23.2 0 1 1 46.4 0c0 8.7.7 12.4 3.2 18"
+              />
+              <path
+                pathLength="1"
+                d="M11 56.5c5.4-7.1 7.6-14.9 7.6-23.5a17.4 17.4 0 1 1 34.8 0v5M54 45c.7 4.7 2.4 9.1 5 13"
+              />
+              <path
+                pathLength="1"
+                class="rouge"
+                d="M15.2 61a46 46 0 0 0 8.6-20.5M24.4 33a11.6 11.6 0 1 1 23.2 0c0 12.3 1.7 21.3 7 30"
+              />
+              <path
+                pathLength="1"
+                class="rouge"
+                d="M20 65c7.2-10.4 10.2-20.6 10.2-32a5.8 5.8 0 1 1 11.6 0c0 13.7 1.9 24.7 8.1 34"
+              />
+              <path pathLength="1" class="rouge" d="M34 48c1.4-5.3 2-10 2-15" />
+              <path
+                pathLength="1"
+                d="M25 68c3-4.3 5.2-8.6 6.9-13.4M30.6 70.5c2.8-4.6 4.7-9 6.3-14.5 1.4 5.1 3.9 10.6 7 14"
+              />
+            </g></svg
+          >Données exposées</a
+        >
+        <button
+          id="ouvrir"
+          type="button"
+          popovertarget="menu"
+          aria-label="Ouvrir le menu"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 8h16M4 16h16" />
+          </svg>
+        </button>
+        <!-- Colonne fixe sur grand écran. En dessous, un popover, qui s'ouvre sans JavaScript. -->
+        <div id="menu" popover>
+          <button
+            id="fermer"
+            type="button"
+            popovertarget="menu"
+            popovertargetaction="hide"
+            aria-label="Fermer le menu"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </button>
+          <nav aria-label="Principal">
+            <p id="menu-0">Registre</p>
+            <ul aria-labelledby="menu-0">
+              <li>
+                <a href="/#registre"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M6.5 11h11a2 2 0 0 1 2 2v5.5a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2V13a2 2 0 0 1 2-2ZM8 11V7.5a4 4 0 0 1 7.6-1.7"
+                    />
+                    <path class="accent" d="M12 14.5V17" /></svg
+                  >Fuites</a
+                >
+              </li>
+              <li>
+                <a href="/entreprises/"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 20.5v-15a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v15M14 10h3a2 2 0 0 1 2 2v8.5M3 20.5h18"
+                    />
+                    <path
+                      class="accent"
+                      d="M8.2 8h2.6m-2.6 4h2.6m-2.6 4h2.6"
+                    /></svg
+                  >Entreprises</a
+                >
+              </li>
+              <li>
+                <a href="/institutions/"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M3.5 20.5h17M5.5 20.5v-6h13v6M7.5 14.5a4.5 4.5 0 0 1 9 0M12 10V3.5M12 20.5V18"
+                    />
+                    <path
+                      class="accent"
+                      d="M12 3.5h4.8l-1.4 1.8 1.4 1.8H12"
+                    /></svg
+                  >Institutions</a
+                >
+              </li>
+              <li>
+                <a href="/statistiques/"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path d="M19.8 14.5A8.5 8.5 0 1 1 9.5 4.2" />
+                    <path
+                      class="accent"
+                      d="M13.5 3.5a7.5 7.5 0 0 1 7 7h-7Z"
+                    /></svg
+                  >Statistiques</a
+                >
+              </li>
+              <li>
+                <a href="/sanctions/"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 4v16.5M8 20.5h8M5 7h14" />
+                    <path
+                      class="accent"
+                      d="M2.5 14 5 7l2.5 7a2.7 2.7 0 0 1-5 0Zm14 0L19 7l2.5 7a2.7 2.7 0 0 1-5 0Z"
+                    /></svg
+                  >Sanctions</a
+                >
+              </li>
+              <li>
+                <a href="/bilan-2026/"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM3 10h18M8 3v4m8-4v4"
+                    />
+                    <path class="accent" d="M7.5 14.5h4" /></svg
+                  >Bilan 2026</a
+                >
+              </li>
+              <li>
+                <a href="/failles/"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M8 9.5h8v5.5a4 4 0 0 1-8 0ZM9.2 9.5a2.8 2.8 0 0 1 5.6 0M8 12H4m16 0h-4M8.2 16 5 18.5m10.8-2.5 3.2 2.5M8.5 9 5.5 6.5m10 2.5 3-2.5"
+                    />
+                    <path class="accent" d="M12 12v4.5" /></svg
+                  >Failles de sécurité</a
+                >
+              </li>
+            </ul>
+            <p id="menu-1">Pour vous</p>
+            <ul aria-labelledby="menu-1">
+              <li>
+                <a href="/guides/"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M12 3.5a8.5 8.5 0 1 1 0 17 8.5 8.5 0 0 1 0-17ZM12 8.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7Z"
+                    />
+                    <path
+                      class="accent"
+                      d="M6 6l3.5 3.5m5 5L18 18m0-12-3.5 3.5m-5 5L6 18"
+                    /></svg
+                  >Guides</a
+                >
+              </li>
+              <li>
+                <a href="/#suivi"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M6.5 20.5v-15a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v15l-5.5-4Z"
+                    />
+                    <path class="accent" d="M9.8 8.5h4.4" /></svg
+                  >Mes services<span id="count" hidden>0</span></a
+                >
+              </li>
+              <li>
+                <a href="/rss.xml"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 4.5A14.5 14.5 0 0 1 19.5 19M5 10.5a8.5 8.5 0 0 1 8.5 8.5"
+                    />
+                    <path
+                      class="accent"
+                      d="M6.4 16.2a1.4 1.4 0 1 1 0 2.8 1.4 1.4 0 0 1 0-2.8Z"
+                    /></svg
+                  >Flux RSS</a
+                >
+              </li>
+            </ul>
+            <p id="menu-2">Projet</p>
+            <ul aria-labelledby="menu-2">
+              <li>
+                <a href="/methode/"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M12 3 3.5 6v5c0 5 4 9 8.5 10 4.5-1 8.5-5 8.5-10V6L12 3Z"
+                    />
+                    <path class="accent" d="M8.4 11.8l2.6 2.6 4.6-5" /></svg
+                  >Sources et méthode</a
+                >
+              </li>
+              <li>
+                <a href="/contact/"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 5.5h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2Z"
+                    />
+                    <path class="accent" d="M3.8 7.2 12 13l8.2-5.8" /></svg
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </nav>
+          <!-- Montré par installer.js quand le navigateur permet d'installer le site. -->
+          <button id="installer" type="button" hidden>
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M4.5 19.5h15" /></svg
+            >Installer l’app
+          </button>
+          <p id="installer-aide" role="status" hidden>
+            Touchez <strong>Partager</strong> dans votre navigateur, puis
+            <strong>Sur l’écran d’accueil</strong>.
+          </p>
+          <button
+            id="theme"
+            type="button"
+            role="switch"
+            aria-checked="false"
+            aria-label="Thème sombre"
+            title="Thème sombre"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8ZM12 2.5v2m0 15v2M2.5 12h2m15 0h2M5.3 5.3l1.4 1.4m10.6 10.6 1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"
+              /></svg
+            ><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
+            </svg>
+          </button>
+          <p class="maj"><!--maj--></p>
+        </div>
+      </div>
+    </header>
+    <main class="wrap" id="main"><!--content--></main>
+    <!--pied-->
+  </body>
+</html>

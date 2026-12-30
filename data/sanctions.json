@@ -1,0 +1,2732 @@
+[
+  {
+    "name": "EXTIA",
+    "date": "2026-09-09",
+    "amount": 300000,
+    "url": "https://www.cnil.fr/fr/sanction-non-respect-droits-personnes-extia",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "HÔPITAL PRIVÉ DE LA LOIRE",
+    "date": "2026-09-03",
+    "amount": 500000,
+    "url": "https://www.cnil.fr/fr/sanction-hopital-prive-loire",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ EXPLOITANT DES BOUTIQUES TOILETTES",
+    "date": "2026-04-02",
+    "amount": 7500,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ ORGANISANT DES ÉVÈNEMENTS PAR LA PROMOTION ET LA VENTE DE BILLETS",
+    "date": "2026-03-26",
+    "amount": 15000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ EXERÇANT UNE ACTIVITÉ D'ARTS DU SPECTACLE VIVANT",
+    "date": "2026-03-26",
+    "amount": 850,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ AYANT POUR ACTIVITÉ L'HÉBERGEMENT DE TOURISME",
+    "date": "2026-03-26",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ EXERÇANT UNE ACTIVITÉ DE VENTE À DISTANCE SUR CATALOGUE SPECIALISÉE",
+    "date": "2026-03-12",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "MINISTÈRE",
+    "date": "2026-03-12",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ASSOCIATION DE DÉFENSE DE DROITS FONDAMENTAUX",
+    "date": "2026-03-05",
+    "amount": 5100,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ASSOCIATION AYANT POUR OBJET DE PROMOUVOIR L'ACCÈS AUX SOINS DENTAIRES DES PERSONNES DÉMUNIES",
+    "date": "2026-03-05",
+    "amount": 6000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "MÉDECIN",
+    "date": "2026-02-05",
+    "amount": 1000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "AVOCAT",
+    "date": "2026-02-05",
+    "amount": 1000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ÉTABLISSEMENT PUBLIC EXERÇANT UNE ACTIVITÉ DE TRANSPORT URBAIN",
+    "date": "2026-01-29",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ASSOCIATION RELIGIEUSE",
+    "date": "2026-01-29",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ÉTABLISSEMENT PUBLIC ADMINISTRATIF",
+    "date": "2026-01-22",
+    "amount": 5000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000053408671",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "CANDIDATS AUX ÉLECTIONS LÉGISLATIVES",
+    "date": "2026-01-15",
+    "amount": 2000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "OPÉRATEUR DE TÉLÉPHONIE MOBILE",
+    "date": "2026-01-08",
+    "amount": 27000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000053352594",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "OPÉRATEUR DE TÉLÉPHONIE FIXE",
+    "date": "2026-01-08",
+    "amount": 15000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000053352643",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "UNIVERSITE",
+    "date": "2025-12-31",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE FRET AEROPORTUAIRE",
+    "date": "2025-12-30",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DU SECTEUR TERTIAIRE",
+    "date": "2025-12-30",
+    "amount": 3500000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000053391342",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE L'ACQUISITION ET LA GESTION D'HOTELS/RESIDENCES HOTELIERES",
+    "date": "2025-12-30",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "CHIRURGIEN DENTISTE",
+    "date": "2025-12-30",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE COMMERCE DE GRANDE DISTRIBUTION",
+    "date": "2025-12-29",
+    "amount": 6000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE D'EDITION DE JOURNAUX",
+    "date": "2025-12-29",
+    "amount": 7000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE D'EDITION DE JOURNAUX",
+    "date": "2025-12-29",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EDITANT UNE APPLICATION MOBILE",
+    "date": "2025-12-29",
+    "amount": 270000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE CONSEIL EN SYSTEMES ET LOGICIELS INFORMATIQUES",
+    "date": "2025-12-22",
+    "amount": 1700000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000053151799",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE REALISATION D'OPERATIONS DE PROSPECTION COMMERCIALE PAR VOIE ELECTRONIQUE POUR LE COMPT",
+    "date": "2025-12-18",
+    "amount": 6000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE PROGRAMMATION INFORMATIQUE (GESTIONS LOCATIVE ET DE COPROPRIETE)",
+    "date": "2025-12-18",
+    "amount": 15000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE COLLECTE DE DONNEES PROVENANT DE JEUX CONCOURS, DE PROSPECTION COMMERCIALE ET DE TRANSM",
+    "date": "2025-12-18",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE D'AGENCE DE VOYAGE",
+    "date": "2025-12-18",
+    "amount": 2000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE L'AMENAGEMENT PAYSAGER, L'INSTALLATION DE JARDINS ET DE TERRAINS DE SPORT",
+    "date": "2025-12-18",
+    "amount": 7000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE COMMERCE D'ALIMENTATION GENERALE SPECIALISEE",
+    "date": "2025-12-15",
+    "amount": 8000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE D'EDITION DE LOGICIELS, NOTAMMENT DE PAIE",
+    "date": "2025-12-15",
+    "amount": 15000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE D'ARTS DU SPECTACLE VIVANT",
+    "date": "2025-12-11",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE COURTAGE EN TRAVAUX, CONSULTING EN BATIMENT ET TRAVAUX PUBLICS, ACHAT ET REVENTE DE MATERIEL, TRANSACTION IMM",
+    "date": "2025-12-11",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE LE DEVELOPPEMENT D'OUTILS MARKETING",
+    "date": "2025-12-11",
+    "amount": 1000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000053048614",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE L'ACCOMPAGNEMENT, L'ORIENTATION ET L'EDUCATION DE VICTIMES D'INCESTES",
+    "date": "2025-12-11",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ETABLISSEMENT PUBLIC EXERCANT UNE ACTIVITE DE GESTION LOCATIVE DE LOGEMENTS",
+    "date": "2025-12-11",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "CANDIDAT AUX ELECTIONS LEGISLATIVES DE 2024",
+    "date": "2025-12-11",
+    "amount": 2500,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "CANDIDAT AUX ELECTIONS LEGISLATIVES DE 2024",
+    "date": "2025-12-11",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "CANDIDAT AUX ELECTIONS LEGISLATIVES DE 2024",
+    "date": "2025-12-11",
+    "amount": 2500,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "CANDIDAT AUX ELECTIONS LEGISLATIVES DE 2024",
+    "date": "2025-12-11",
+    "amount": 5500,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE COMMERCE DE DETAIL",
+    "date": "2025-12-08",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE D'HOTELLERIE ET D'HEBERGEMENT",
+    "date": "2025-12-04",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "PARTI POLITIQUE",
+    "date": "2025-12-04",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE CONSEIL ET D'ACCOMPAGNEMENT EN MATIERE DE SOINS",
+    "date": "2025-11-27",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EDITANT ET COMMERCIALISANT DES CARTES DE PAIEMENT A DEBIT DIFFERE",
+    "date": "2025-11-27",
+    "amount": 1500000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000052981827",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE VENTE A DISTANCE",
+    "date": "2025-11-27",
+    "amount": 500000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE LA CREATION DE SITES INTERNET ET APPLICATIONS MOBILES POUR DES SOCIETES DE DIVERS SECTEURS",
+    "date": "2025-11-27",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "CANDIDAT AUX ELECTIONS AU PARLEMENT EUROPEEN DE 2024",
+    "date": "2025-11-27",
+    "amount": 8000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT DES ACTIVITES DE SOCIETES DE HOLDING ET DEVELOPPANT DES SOLUTIONS EN RESSOURCES HUMAINES",
+    "date": "2025-11-20",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE L'EDITION DE REVUES ET PERIODIQUES ET LA REGIE PUBLICITAIRE",
+    "date": "2025-11-20",
+    "amount": 750000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000052851847",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE EXPLOITANT UN FONDS DE COMMERCE DE DISTRIBUTION A DOMINANTE ALIMENTAIRE",
+    "date": "2025-11-13",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE COMMERCE DE DETAIL CHAUSSURES",
+    "date": "2025-11-13",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT L'ACTIVITE DE \"PORTAILS INTERNET\" PERMETTANT D'ACCEDER AUX INFORMATIONS LEGALES ET FINANCIERES DES ENTR",
+    "date": "2025-11-13",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "GROUPEMENT D'INTERET ECONOMIQUE (GIE)  EXERCANT UNE ACTIVITE D'ORGANISATION, DE DEVELOPPEMENT ET DE PROMOTION DE CENTRES",
+    "date": "2025-11-13",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "CABINET D'AVOCATS",
+    "date": "2025-11-05",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE CONSEIL ET AIDE A LA GESTION AUPRES DE CLUBS DE SPORTS SUBAQUATIQUES",
+    "date": "2025-11-04",
+    "amount": 4000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "COLLECTIVITE TERRITORIALE",
+    "date": "2025-11-04",
+    "amount": 4000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SUPERMARCHE",
+    "date": "2025-10-16",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE VENTE A DISTANCE SUR CATALOGUE SPECIALISE",
+    "date": "2025-10-16",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE GESTION DE CENTRES DE SPORTS ET DE LOISIRS",
+    "date": "2025-10-16",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE D'EDITION DE REVUES ET PERIODIQUES",
+    "date": "2025-10-16",
+    "amount": 4000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE CENTRES D'APPELS",
+    "date": "2025-10-16",
+    "amount": 250000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE VENTE A DISTANCE SUR CATALOGUE GENERAL",
+    "date": "2025-10-09",
+    "amount": 4000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "UNIVERSITE",
+    "date": "2025-10-02",
+    "amount": 15000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXPLOITANT UN GRAND MAGASIN",
+    "date": "2025-09-18",
+    "amount": 100000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000052266505",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE BANQUE ET ASSURANCE",
+    "date": "2025-09-11",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE VENTE A DISTANCE SUR CATALOGUE SPECIALISE",
+    "date": "2025-09-11",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "MEDECIN GENERALISTE",
+    "date": "2025-09-11",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "COMMUNE",
+    "date": "2025-09-11",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ASSOCIATION GERANT UN LYCEE ET UN INTERNAT POUR LES JEUNES EN SITUATION DE DECROCHAGE SCOLAIRE",
+    "date": "2025-09-11",
+    "amount": 7000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE GRANDE DISTRIBUTION",
+    "date": "2025-09-04",
+    "amount": 75000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DEVELOPPANT ET COMMERCIALISANT UN LOGICIEL D'AIDE AU RECRUTEMENT",
+    "date": "2025-09-04",
+    "amount": 7000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE COLLECTANT DES DONNEES DE PROSPECTS A PARTIR DE PLUSIEURS SOURCES, NOTAMMENT DES FORMULAIRES DE PARTICIPATION A ",
+    "date": "2025-09-04",
+    "amount": 17000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE LA PROMOTION IMMOBILIERE DE LOGEMENTS",
+    "date": "2025-09-03",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DEVELOPPANT PLUSIEURS SERVICES EN LIGNE",
+    "date": "2025-09-01",
+    "amount": 325000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000052182222",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE VENTE EN LIGNE DE VETEMENTS, CHAUSSURES ET ACCESSOIRES",
+    "date": "2025-09-01",
+    "amount": 150000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000052182271",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "ASSOCIATION DE DEFENSE DE DROITS FONDAMENTAUX",
+    "date": "2025-08-25",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "AVOCAT",
+    "date": "2025-07-17",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE LA VENTE A DISTANCE DE MOBILIER, DECORATION ET D'EQUIPEMENTS DOMESTIQUES",
+    "date": "2025-07-03",
+    "amount": 600000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "MEDECIN",
+    "date": "2025-07-03",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE LA VENTE A DISTANCE SUR CATALOGUE GENERAL",
+    "date": "2025-06-18",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE HOSPITALIERE A BUT LUCRATIF EN MEDECINE-CHIRURGIE-OBSTETRIQUE",
+    "date": "2025-06-05",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE PRINCIPALE L'EDITION",
+    "date": "2025-06-05",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE LA FABRICATION ET LE COMMERCE DE PRODUITS PHARMACEUTIQUES DESTINES AU SECTEUR ALIMENTAIRE",
+    "date": "2025-06-05",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE REALISANT DES OPERATIONS DE PROSPECTION COMMERCIALE PAR VOIE ELECTRONIQUE POUR LE COMPTE D'ANNONCEURS, AVEC UNE ",
+    "date": "2025-05-15",
+    "amount": 80000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000051660380",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE OFFRANT DES PRESTATIONS DE SECURITE PRIVEE",
+    "date": "2025-05-15",
+    "amount": 4000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT UNE ACTIVITE DE MARKETING ET DE CONCEPTION DE SITES WEB",
+    "date": "2025-05-15",
+    "amount": 900000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000051630617",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE EDITANT UN SITE WEB DE RENCONTRES DESTINE AUX PERSONNES PARTAGEANT DES CONVICTIONS POLITIQUES SIMILAIRES",
+    "date": "2025-04-30",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE RESTAURATION",
+    "date": "2025-04-10",
+    "amount": 6000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE COMMERCE DE DETAIL D'ARTICLES DE SPORT EN MAGASIN SPECIALISE",
+    "date": "2025-04-10",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE SPECIALISEE DANS LE SECTEUR D'ACTIVITE DES SUPERETTES",
+    "date": "2025-04-03",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE COURTAGE EN TRAVAUX, CONSULTING EN BATIMENT ET TRAVAUX PUBLICS, ACHAT ET REVENTE DE MATERIEL, TRANSACTION IMM",
+    "date": "2025-04-03",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE CONSEILS POUR LES AFFAIRES ET AUTRES CONSEILS DE GESTION",
+    "date": "2025-03-27",
+    "amount": 6000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE COURTAGE EN ENERGIE",
+    "date": "2025-01-30",
+    "amount": 4000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE TRANSPORT ROUTIER DE MARCHANDISES",
+    "date": "2025-01-23",
+    "amount": 8000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "CENTRE DE FORMATION A DISTANCE D'APPRENTIS",
+    "date": "2025-01-16",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE REALISANT DES TRAVAUX D'ISOLATION, DE RENOVATION ENERGETIQUE ET DE CHAUFFAGE",
+    "date": "2025-01-09",
+    "amount": 15000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE GERANT UN ROBOT CONVERSATIONNEL UTILISANT L'INTELLIGENCE ARTIFICELLE",
+    "date": "2024-12-31",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE TRANSPORT AMBULANCIER",
+    "date": "2024-12-31",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "PARTICULIERS",
+    "date": "2024-12-31",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXPLOITANT DES SUPERMARCHES",
+    "date": "2024-12-26",
+    "amount": 18000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "STOMATOLOGUE",
+    "date": "2024-12-19",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE SPECIALISEE DANS LE SECTEUR D'ACTIVITE DES PORTAILS INTERNET",
+    "date": "2024-12-19",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE GERANT UNE SALLE DE SPORT",
+    "date": "2024-12-19",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE D'AGENCE IMMOBILIERE",
+    "date": "2024-12-19",
+    "amount": 40000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000051120331",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE EDITANT UN SITE DE JEUX DEMATERIALISES",
+    "date": "2024-12-19",
+    "amount": 15000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE CONSEIL EN SYSTEMES ET LOGICIELS INFORMATIQUES",
+    "date": "2024-12-19",
+    "amount": 8000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE ASSURANT DES ACTIVITES DE SECURITE PRIVE, PROTECTION RAPPROCHEE, HOTESSARIAT ET GESTION LOGISTIQUE",
+    "date": "2024-12-19",
+    "amount": 8000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "MEDECIN GENERALISTE",
+    "date": "2024-12-19",
+    "amount": 2000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "GROUPEMENT REGIONAL D'APPUI AU DEVELOPPEMENT DE LA E-SANTE",
+    "date": "2024-12-19",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ETABLISSEMENT PUBLIC ADMINISTRATIF",
+    "date": "2024-12-19",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "CENTRE D'APPEL",
+    "date": "2024-12-19",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ACCES AUX SOINS",
+    "date": "2024-12-19",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXPLOITANT DES PORTAILS INTERNET",
+    "date": "2024-12-12",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE COMPARATEUR D'AUTO-ECOLES",
+    "date": "2024-12-12",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EDITANT DES LOGICIELS OUTILS DE DEVELOPPEMENT ET DE LANGAGES",
+    "date": "2024-12-12",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE VENTE AU DETAIL",
+    "date": "2024-12-12",
+    "amount": 18000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE COMMERCE DE DETAIL D'HABILLEMENT",
+    "date": "2024-12-12",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE COMMERCE DE DETAIL D'HABILLEMENT",
+    "date": "2024-12-12",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE COMMERCE DE DETAIL D'HABILLEMENT",
+    "date": "2024-12-12",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE COMMERCE DE DETAIL D'HABILLEMENT",
+    "date": "2024-12-12",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "DEUX SOCIETES EXERCANT DES ACTIVITES D'AGENCES DE PRESSE",
+    "date": "2024-12-12",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "AGENCE DE COMMUNICATION ET DE PRODUCTION AUDIOVISUELLE",
+    "date": "2024-12-12",
+    "amount": 6000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE VENDANT DES PRODUITS COSMETIQUES",
+    "date": "2024-12-05",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE SPECIALISEE DANS L'ELABORATION ET ORGANISATION DE CAMPAGNES PUBLICITAIRES",
+    "date": "2024-12-05",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE OFFRANT DES PRESTATIONS DE SECURITE PRIVE",
+    "date": "2024-12-05",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DEVELOPPANT ET COMMERCIALISANT UNE EXTENSION POUR NAVIGATEUR",
+    "date": "2024-12-05",
+    "amount": 240000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000050791828",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "CLINIQUE",
+    "date": "2024-12-05",
+    "amount": 15000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE GESTION D'INSTALLATIONS INFORMATIQUES",
+    "date": "2024-11-26",
+    "amount": 15000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ASSOCIATION AYANT POUR ACTIVITE L'ACTION SOCIALE SANS HEBERGEMENT ET LA GESTION D'ETABLISSEMENTS MEDICO-SOCIAUX ET SANIT",
+    "date": "2024-11-26",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "OPERATEUR DE TELECOMMUNICATIONS",
+    "date": "2024-11-14",
+    "amount": 50000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000050760620",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "ASSOCIATION PARTICIPANT AUX ACTIVITES DES ORGANISATIONS POLITIQUES",
+    "date": "2024-10-23",
+    "amount": 4000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE LA FOURNITURE DE PRESTATIONS DE SERVICE (GESTION APPELS TELEPHONIQUES)",
+    "date": "2024-10-17",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "MINISTERE",
+    "date": "2024-10-17",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000050449791",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "CHIRURGIEN DENTISTE",
+    "date": "2024-10-17",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ORTHOPHONISTE",
+    "date": "2024-10-11",
+    "amount": 4000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE COMMERCIALISANT DES PORTEFEUILLES DE CRYPTOMONNAIE",
+    "date": "2024-10-10",
+    "amount": 750000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ASSOCIATION AYANT POUR OBJET LA CREATION D'UN RESEAU DE SANTE PSYCHIATRIQUE",
+    "date": "2024-09-30",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE PROPOSANT DES SERVICES DE CONSEIL EN SYSTÈMES ET LOGICIELS INFORMATIQUES, L'EDITION ET LA REALISATION DE LOGICIE",
+    "date": "2024-09-26",
+    "amount": 15000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE PROPOSANT DES SERVICES A DISTANCE D'ART DIVINATOIRE",
+    "date": "2024-09-26",
+    "amount": 250000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000050324625",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE MARKETING",
+    "date": "2024-09-26",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE LE DEVELOPPEMENT ET LA FOURNITURE DE SERVICES INFORMATIQUES ET NUMERIQUES",
+    "date": "2024-09-26",
+    "amount": 150000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000050324681",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "ORGANISME DE FORMATION DESTINE AUX PROFESSIONNELS DE SANTE",
+    "date": "2024-09-26",
+    "amount": 15000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ARMURERIE VENDANT SES ARTICLES EN LIGNE ET EN MAGASIN",
+    "date": "2024-09-19",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "COMMUNE",
+    "date": "2024-09-13",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXPLOITANT UN CASINO ET UN HOTEL",
+    "date": "2024-09-12",
+    "amount": 12000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE SPECIALISEE DANS L’EDITION ET LA VENTE DE LOGICIELS DE GESTION AUX MEDECINS",
+    "date": "2024-09-05",
+    "amount": 800000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000050202759",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE SPECIALISEE DANS LAFABRICATION ET POSE DE CLOTURES",
+    "date": "2024-09-05",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE LE COMMERCE DE DETAIL D'HABILLEMENT",
+    "date": "2024-09-05",
+    "amount": 15000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "EDITEUR DE SITE WEB DANS LE DOMAINE DES TRANSPORTS",
+    "date": "2024-08-29",
+    "amount": 300000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE SPECIALISEE DANS LA REALISATION D'ETUDES STATISTIQUES EN MATIERE DE DONNEES DE SANTE",
+    "date": "2024-08-28",
+    "amount": 800000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE SPECIALISEE DANS LA GESTION DES FLUX DE DONNEES DE SANTE",
+    "date": "2024-08-28",
+    "amount": 200000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "HEBERGEUR DE SITE WEB",
+    "date": "2024-08-20",
+    "amount": 8000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE COURTAGE EN ENERGIE",
+    "date": "2024-08-08",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ETABLISSEMENT D'ENSEIGNEMENT SUPERIEUR PRIVE",
+    "date": "2024-07-25",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "COMMUNE",
+    "date": "2024-07-22",
+    "amount": 6900,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000050049583",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "MINISTERE",
+    "date": "2024-07-09",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE SPECIALISEE EN GESTION IMMOBILIERE ET EN EXPLOITATION COMMERCIALE SOCIETE DIFFUSANT DES CONTENUS JOURNALISTIQUES",
+    "date": "2024-06-27",
+    "amount": 12000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DIFFUSANT DES CONTENUS JOURNALISTIQUES",
+    "date": "2024-06-10",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "MEDECIN GENERALISTE",
+    "date": "2024-06-10",
+    "amount": 4000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "BOULANGERIE",
+    "date": "2024-06-10",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE GERANT UNE PLATEFORME D'APPELS POUR LE SECRETARIAT DE PROFESSIONNELS",
+    "date": "2024-05-23",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE GERANT UNE PLATEFORME D'APPELS POUR LE SECRETARIAT DE PROFESSIONNELS",
+    "date": "2024-05-23",
+    "amount": 15000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE LE COMMERCE DE DETAIL OPTIQUE",
+    "date": "2024-05-23",
+    "amount": 4000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ETABLISSEMENT PUBLIC NATIONAL (ENSEIGNEMENT)",
+    "date": "2024-05-23",
+    "amount": 6000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXPLOITANT DES MAGASINS DE CHAUSSURES ET D'HABILLEMENT DE SPORT",
+    "date": "2024-04-25",
+    "amount": 15000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "REVUE LITTERAIRE FRANCAISE",
+    "date": "2024-04-25",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ASSOCIATION PARTICIPANT AUX ACTIVITES DES ORGANISATIONS POLITIQUES",
+    "date": "2024-04-25",
+    "amount": 16000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE LA PROSPECTION COMMERCIALE PAR COURRIEL POUR LE COMPTE D'ANNONCEURS",
+    "date": "2024-04-04",
+    "amount": 25000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "COMMERCE DE DETAIL DE MATERIEL DE TELECOMMUNICATION",
+    "date": "2024-04-04",
+    "amount": 525000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000049382214",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE LA RECHERCHE ET LE DEVELOPPEMENT SCIENTIFIQUE",
+    "date": "2024-02-29",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "CHIRURGIEN DENTISTE",
+    "date": "2024-02-29",
+    "amount": 4000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE LE SOUTIEN AUX ENTREPRISES",
+    "date": "2024-01-31",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE LA COMMERCIALISATION ET GESTION DE PROGRAMMES ET CARTES DE FIDELITE",
+    "date": "2024-01-31",
+    "amount": 310000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000049231950",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "PARTICULIER",
+    "date": "2024-01-31",
+    "amount": 500,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "EDITEUR DE SITE WEB PROPOSANT AUX PARTICULIERS DE PUBLIER OU CONSULTER DES ANNONCES IMMOBILIERES ET AUTRES SERVICES",
+    "date": "2024-01-31",
+    "amount": 100000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000049128617",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "EDITEUR DE SITE WEB - ACTUALITES DANS LE DOMAINE DES NOUVELLES TECHNOLOGIES",
+    "date": "2024-01-31",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "CHIRURGIEN DENTISTE",
+    "date": "2024-01-31",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ASSOCIATION A CARACTERE POLITIQUE",
+    "date": "2024-01-25",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ACTIVITE DE COMMERCE DE GROS PHARMACEUTIQUES",
+    "date": "2024-01-24",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "AVOCAT",
+    "date": "2024-01-22",
+    "amount": 500,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "AVOCAT",
+    "date": "2024-01-15",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "EDITEUR DE SITE WEB - ANNUAIRE INVERSE",
+    "date": "2024-01-09",
+    "amount": 1500,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE PROPOSANT DES SERVICES DE TELECOMUNICATION",
+    "date": "2023-12-29",
+    "amount": 10000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000048967251",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE PERMETTANT D'EFFECTUER DES PAIEMENTS EN LIGNE",
+    "date": "2023-12-29",
+    "amount": 105000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000048907667",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE SITES EN LIGNE DE JEUX-CONCOURS ET TESTS PRODUITS",
+    "date": "2023-12-29",
+    "amount": 75000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000049051422",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE CONSEIL EN SYSTEMES ET LOGICIELS INFORMATIQUES",
+    "date": "2023-12-29",
+    "amount": 100000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE SUPPORT LOGISTIQUE",
+    "date": "2023-12-27",
+    "amount": 32000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000048989272",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "MEDECIN PEDIATRE",
+    "date": "2023-12-27",
+    "amount": 1000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "COMITE SOCIAL ECONOMIQUE D'ENTREPRISES",
+    "date": "2023-12-27",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ASSOCIATION PROMOUVANT DES ACTIONS AU SEIN D'UNE COMMUNE",
+    "date": "2023-12-27",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "COMMUNE",
+    "date": "2023-12-12",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "PERSONNALITE POLITIQUE",
+    "date": "2023-12-11",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "MINISTERE",
+    "date": "2023-12-11",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ORTHOPHONISTE",
+    "date": "2023-11-22",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT UNE ACTIVITE DE SOUTIEN AUX ENTREPRISES, NOTAMMENT POUR LES EVENEMENTS TELEVISES",
+    "date": "2023-11-16",
+    "amount": 8000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "COMMUNE",
+    "date": "2023-11-15",
+    "amount": 6000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "MINISTERE",
+    "date": "2023-11-09",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000048388493",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE LE DEVELOPPEMENT ET LA MISE EN OEUVRE DE LOGICIELS DE SURVEILLANCE DES EMPLOYES",
+    "date": "2023-11-08",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT POUR ACTIVITE PRINCIPALE L'EVENEMENTIEL",
+    "date": "2023-10-26",
+    "amount": 2000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "EDITEUR DE SITE WEB DEDIE A LA PRESSE",
+    "date": "2023-10-23",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "EDITEUR DE BLOG EN LIGNE DEDIE A LA LUTTE CONTRE LA PEDOCRIMINALITE",
+    "date": "2023-10-23",
+    "amount": 2000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EDITANT DES CHAINES ET DISTRIBUANT DES OFFRES DE TELEVISION PAYANTES",
+    "date": "2023-10-12",
+    "amount": 600000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000048222771",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE CONSEILS EN SYSTEMES ET LOGICIELS INFORMATIQUES",
+    "date": "2023-10-06",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE FABRICATION DE PRODUITS DE CONSOMMATION COURANTE EN MATIERES PLASTIQUES",
+    "date": "2023-09-28",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE AYANT UNE ACTIVITE DE COMMERCE DE DETAIL OPTIQUE",
+    "date": "2023-09-28",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "REVUE LITTERAIRE FRANCAISE",
+    "date": "2023-09-28",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "COMMERCE INTERENTREPRISES DE PRODUITS SURGELES",
+    "date": "2023-09-28",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE TRANSPORT DE FRET AERIEN",
+    "date": "2023-09-18",
+    "amount": 200000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000048110233",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ SPÉCIALISÉE DANS L'AFFICHAGE DE PUBLICITÉS CIBLÉES SUR LE WEB",
+    "date": "2023-06-15",
+    "amount": 40000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000047707063",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ DE VOYANCE",
+    "date": "2023-06-08",
+    "amount": 150000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000047682157",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "CHIRURGIEN DENTISTE",
+    "date": "2023-05-12",
+    "amount": 4500,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EDITANT UN SITE INTERNET PROPOSANT DES ARTICLES, TESTS, QUIZ ET FORUMS DE DISCUSSION EN LIEN AVEC LA SANTE ET LE",
+    "date": "2023-05-11",
+    "amount": 380000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000047552103",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DEVELOPPANT UN LOGICIEL DE RECONNAISSANCE FACIALE",
+    "date": "2023-04-17",
+    "amount": 5200000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000047527412",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE D'AIDE A DOMICILE POUR LES PERSONNES AGEES ET HANDICAPEES",
+    "date": "2023-04-17",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE PROGRAMMATION INFORMATIQUE",
+    "date": "2023-03-28",
+    "amount": 20000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE MARKETING",
+    "date": "2023-03-28",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE LOCATION DE SCOOTERS ELECTRIQUES EN LIBRE-SERVICE",
+    "date": "2023-03-16",
+    "amount": 125000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000047346903",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE SECURITE PRIVEE",
+    "date": "2023-03-03",
+    "amount": 15000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE EXERCANT UNE ACTIVITE DE DETAIL D'HABILLEMENT EN MAGASIN SPECIALISE",
+    "date": "2023-02-08",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "MEDECIN GENERALISTE",
+    "date": "2023-02-08",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "COMMUNE",
+    "date": "2023-02-08",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE CONSEIL EN SYSTEMES ET LOGICIELS INFORMATIQUES",
+    "date": "2023-01-23",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "UNIVERSITE",
+    "date": "2022-12-29",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETES EXPLOITANT UNE GAMME DE PLATEFORMES DE DISTRIBUTION DE CONTENUS",
+    "date": "2022-12-29",
+    "amount": 5000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046977994",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DEVELOPPANT DES LOGICIELS DE GESTION ET LA COMMERCIALISATION DE LOGICIELS A DESTINATION DES COLLECTIVITES TERRIT",
+    "date": "2022-12-29",
+    "amount": 15000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE DEVELOPPEMENT DE JEUX MOBILES",
+    "date": "2022-12-29",
+    "amount": 3000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046988935",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE CREANT ET COMMERCIALISANT DES PRODUITS ELECTRONIQUES GRAND PUBLIC, DES ORDINATEURS PERSONNELS ET DES LOGICIELS",
+    "date": "2022-12-29",
+    "amount": 8000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046907077?",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "MEDECIN",
+    "date": "2022-12-29",
+    "amount": 5000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE ASSURANT LA COMMERCIALISATION D’UNE EXTENSION PERMETTANT D’OBTENIR DES COORDONNEES PROFESSIONNELLES",
+    "date": "2022-12-20",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046775564",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE VENTE DE SYSTEMES D’EXPLOITATION, DE LOGICIELS APPLICATIFS, DE MATERIELS ET DE SERVICES DERIVES",
+    "date": "2022-12-19",
+    "amount": 60000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046768989",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "OPERATEUR DE TELECOMMUNICATION FIXE",
+    "date": "2022-11-30",
+    "amount": 300000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046693390",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE FOURNISSANT DE l'ELECTRICITE, DU GAZ ET DES SERVICES",
+    "date": "2022-11-24",
+    "amount": 600000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046650733",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DEVELOPPANT UN LOGICIEL DE VOIX SUR IP ET UNE MESSAGERIE INSTANTANEE",
+    "date": "2022-11-10",
+    "amount": 800000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046562676",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DEVELOPPANT UN LOGICIEL DE RECONNAISSANCE FACIALE",
+    "date": "2022-10-17",
+    "amount": 20000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046444859",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "GROUPEMENT D'INTÉRÊT ÉCONOMIQUE DES GREFFES DE TRIBUNAUX DE COMMERCE DE FRANCE",
+    "date": "2022-09-08",
+    "amount": 250000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046280956",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE SPECIALISEE DANS LE SECTEUR DE L'HOTELLERIE",
+    "date": "2022-08-03",
+    "amount": 600000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046198070",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE LOCATION DE VEHICULES",
+    "date": "2022-07-07",
+    "amount": 175000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046070924",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE FOURNITURE ET PRODUCTION D'ELECTRICITE ET DE GAZ",
+    "date": "2022-06-23",
+    "amount": 0,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000045975295",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE D'ENTRETIEN ET REPARATION DE VEHICULES",
+    "date": "2022-06-13",
+    "amount": 3900,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE D'EDITION DE LOGICIELS APPLICATIFS",
+    "date": "2022-04-15",
+    "amount": 1500000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000045614368",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "NOTAIRE",
+    "date": "2022-03-24",
+    "amount": 1000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "RESTAURANT",
+    "date": "2022-03-21",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE D'ENTRETIEN ET DE REPARATION DE VEHICULES AUTOMOBILES",
+    "date": "2022-01-22",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SERVICES INTERNET (MOTEUR DE RECHERCHE, PLATEFORME DE VIDEOS, ETC.)",
+    "date": "2021-12-31",
+    "amount": 150000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000044840062",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "RESEAU SOCIAL",
+    "date": "2021-12-31",
+    "amount": 60000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000044840532",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "VENTE DE MOBILIER SUR INTERNET ET EN MAGASIN",
+    "date": "2021-12-30",
+    "amount": 120000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "OPERATEUR DE TELEPHONIE",
+    "date": "2021-12-28",
+    "amount": 300000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000044810599",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "ETABLISSEMENT DE PAIEMENT",
+    "date": "2021-12-28",
+    "amount": 180000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000044609709",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "ETABLISSEMENT PUBLIC A CARACTERE INDUSTRIEL ET COMMERCIAL",
+    "date": "2021-10-29",
+    "amount": 400000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000044286815",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "ORGANISME PRIVÉ",
+    "date": "2021-10-28",
+    "amount": 65000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "NOTAIRE",
+    "date": "2021-10-21",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "MINISTÈRE",
+    "date": "2021-09-24",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000044115170",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ RÉGIE PUBLICITAIRE",
+    "date": "2021-09-15",
+    "amount": 3000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000044043045",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "PRESSE",
+    "date": "2021-07-27",
+    "amount": 50000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000043867129",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ SPECIALISÉE DANS LES BIOTECHNOLOGIES AGRICOLES",
+    "date": "2021-07-26",
+    "amount": 400000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000043860997",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "ASSURANCE",
+    "date": "2021-07-20",
+    "amount": 1750000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000043829617",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ ÉDITANT UN SITE DE VENTES PRIVÉES DEDIÉ AU BRICOLAGE, AU JARDINAGE ET À L'AMÉNAGEMENT DE LA MAISON",
+    "date": "2021-06-14",
+    "amount": 500000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000043668709",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ D'ÉDITION DE LOGICIELS APPLICATIFS",
+    "date": "2021-06-03",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "MINISTÈRE",
+    "date": "2021-01-12",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000042960768",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ DE DÉVELOPPEMENT DE SOLUTIONS INFORMATIQUES",
+    "date": "2021-01-11",
+    "amount": 75000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "COMMERCE DE DÉTAIL D'OPTIQUE",
+    "date": "2021-01-06",
+    "amount": 250000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ DE PRESTATIONS DE GARDE D'ENFANTS À DOMICILE",
+    "date": "2020-12-08",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ DE LIVRAISON DE REPAS",
+    "date": "2020-12-08",
+    "amount": 20000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000042848036",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ DE SERVICES TECHNOLOGIQUES",
+    "date": "2020-12-07",
+    "amount": 40000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000042635706",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ DE DÉMARCHAGE COMMERCIAL",
+    "date": "2020-12-07",
+    "amount": 7300,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000042774286",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ DE COMMERCE EN LIGNE",
+    "date": "2020-12-07",
+    "amount": 35000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000042635729",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "MÉDECIN",
+    "date": "2020-12-07",
+    "amount": 6000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000042676787",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "MÉDECIN",
+    "date": "2020-12-07",
+    "amount": 3000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000042675720",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ DE TRANSPORT DE VOYAGEURS PAR TAXI",
+    "date": "2020-12-03",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "GRANDE DISTRIBUTION",
+    "date": "2020-11-18",
+    "amount": 2250000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000042563756",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "COOPÉRATIVE DE COMMERCANTS DÉTAILLANTS",
+    "date": "2020-11-18",
+    "amount": 150000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "BANQUE",
+    "date": "2020-11-18",
+    "amount": 800000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000042564657",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "PERSONNALITÉ POLITIQUE",
+    "date": "2020-09-03",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000042348000",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "ÉTABLISSEMENT ADMINISTRATIF",
+    "date": "2020-09-03",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000042348029",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "ASSOCIATION POLITIQUE",
+    "date": "2020-09-03",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "COMMERCE EN LIGNE",
+    "date": "2020-07-28",
+    "amount": 250000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000042203965/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE D'AIDE A DOMICILE DES PERSONNES AGEES ET HANDICAPEES",
+    "date": "2019-12-30",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE D'INSTALLATION D'EQUIPEMENTS D'ISOLATION",
+    "date": "2019-11-21",
+    "amount": 500000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000039419459/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ DE PHOTOGRAPHIES LIÉES À LA PETITE ENFANCE",
+    "date": "2019-10-10",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ INTERMÉDIAIRE EN ASSURANCE",
+    "date": "2019-07-18",
+    "amount": 180000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000038810992/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ DE TRADUCTION DE DOCUMENTS",
+    "date": "2019-06-13",
+    "amount": 20000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000038629823/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ DE GESTION IMMOBILIÈRE",
+    "date": "2019-05-28",
+    "amount": 400000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000038552658/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIÉTÉ DE GESTION IMMOBILIÈRE",
+    "date": "2019-01-31",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "MOTEUR DE RECHERCHE",
+    "date": "2019-01-31",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ÉTABLISSEMENT PUBLIC NATIONAL A CARACTÈRE ADMINISTRATIF",
+    "date": "2019-01-31",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ÉDITEUR DE SYSTÈME D'EXPLOITATION",
+    "date": "2019-01-21",
+    "amount": 50000000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000038032552/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "OPERATEUR DE TELECOMMUNICATIONS",
+    "date": "2018-12-26",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000037856073/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE TRANSPORT DE PERSONNES",
+    "date": "2018-12-19",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000037830841/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE TELESURVEILLANCE D’ASCENCEURS ET DE PARKINGS",
+    "date": "2018-09-06",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000037413673/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "ASSOCIATION",
+    "date": "2018-09-06",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000037435170/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE TRAITEMENT ET DE REVÊTEMENT DE METAUX",
+    "date": "2018-07-24",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "PLATEFORME D’HERBERGEMENT DE CONTENUS VIDEO",
+    "date": "2018-07-24",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000037273346/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "GROUPE DE PRESSE",
+    "date": "2018-07-24",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "CONSTRUCTION, GESTION ET LOCATION DE LOGEMENTS SOCIAUX",
+    "date": "2018-07-24",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000037261399/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "TRANSPORT ROUTIER DE FRET DE PROXIMITE",
+    "date": "2018-06-26",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ASSOCIATION",
+    "date": "2018-06-21",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000037110598/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "COMMERCE DE DETAIL D’OPTIQUE",
+    "date": "2018-05-07",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000037013610/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "COMMERCE DE DETAIL D’APPAREILS ELECTROMENAGERS",
+    "date": "2018-01-08",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000036403140/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE D'ELECTRONIQUE ET DE TELECOMMUNICATION",
+    "date": "2017-12-21",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "MINISTERE",
+    "date": "2017-12-21",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SERVICE EN LIGNE DE DEMARCHES ADMINISTRATIVES",
+    "date": "2017-11-16",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000036066916/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "LOCATION DE VEHICULES",
+    "date": "2017-07-18",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000035276047/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "CONSTRUCTION",
+    "date": "2017-06-15",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000035175069/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "PRESSE",
+    "date": "2017-05-18",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "CABINET MEDICAL",
+    "date": "2017-05-18",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000034899556/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "RESEAU SOCIAL",
+    "date": "2017-04-27",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000034728338/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "STATION RADIOPHONIQUE",
+    "date": "2017-04-13",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE TAXIS",
+    "date": "2017-04-13",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000034473080/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "ASSOCIATION POLITIQUE",
+    "date": "2017-04-13",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "AGENCE IMMOBILIERE",
+    "date": "2017-04-13",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "BANQUE",
+    "date": "2017-01-26",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000033954589/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SITE DE RENCONTRES",
+    "date": "2016-12-15",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000033738199/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "ASSOCIATION",
+    "date": "2016-12-15",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE VENTE À DISTANCE",
+    "date": "2016-11-03",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "PARTI POLITIQUE",
+    "date": "2016-10-13",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000033373161/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "COMMERCE",
+    "date": "2016-09-20",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000033445256/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE COURTAGE EN ASSURANCE",
+    "date": "2016-09-13",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE TELECOMMUNICATIONS",
+    "date": "2016-07-07",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "COMMERCE",
+    "date": "2016-07-07",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000032909770/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "ASSOCIATION",
+    "date": "2016-07-07",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE PRODUCTION ET DE VENTE DE SPIRITUEUX",
+    "date": "2016-04-21",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000032570985/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "MOTEUR DE RECHERCHE",
+    "date": "2016-03-10",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000032291946/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "FOURNISSEUR D'ACCES INTERNET",
+    "date": "2016-03-01",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000032168674/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "BANQUE",
+    "date": "2015-12-10",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE DISTRIBUTION DE PRODUITS OPTIQUES",
+    "date": "2015-11-05",
+    "amount": 50000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000031487367/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE VENTE D'ABONNEMENTS EN LIGNE",
+    "date": "2015-06-18",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE PRESSE",
+    "date": "2015-06-01",
+    "amount": 15000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000030746041/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE D'ANALYSE DES COMMANDES DES CONSOMMATEURS SUR SITE E-COMMERCE",
+    "date": "2015-05-18",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "COMMUNE",
+    "date": "2015-04-09",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "THEATRE*",
+    "date": "2015-02-12",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000030324201/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "PERSONNE PHYSIQUE",
+    "date": "2015-02-12",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE",
+    "date": "2014-11-27",
+    "amount": 3000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SITE INTERNET D'INFORMATION",
+    "date": "2014-11-27",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DU SECTEUR DE l'AUDIOVISUEL",
+    "date": "2014-11-20",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ETABLISSEMENT PUBLIC",
+    "date": "2014-09-25",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE TELECOMMUNICATION",
+    "date": "2014-08-07",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000029406662/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE CREDIT A LA CONSOMMATION",
+    "date": "2014-08-07",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000029407099/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE LOCATION DE VEHICULES DE LUXE",
+    "date": "2014-07-22",
+    "amount": 5000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000029298773/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE RESTAURATION",
+    "date": "2014-07-17",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE COMMERCE ET DE DISTRIBUTION DE FRUITS ET LEGUMES",
+    "date": "2014-07-17",
+    "amount": 5000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000029302625/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "BANQUE",
+    "date": "2014-07-17",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ASSOCIATION D’UTILITE PUBLIQUE",
+    "date": "2014-07-17",
+    "amount": 3000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000029298774/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE TRAITEMENT DE DONNEES",
+    "date": "2014-06-26",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000029224324/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE TRANSPORT ET DE LOGISTIQUE",
+    "date": "2014-06-12",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000029103976/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE TRANSPORT",
+    "date": "2014-01-29",
+    "amount": 10000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "COMMERCE",
+    "date": "2014-01-29",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ASSOCIATION (ORGANISATION PROFESSIONNELLE)",
+    "date": "2014-01-29",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000028711033/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "ASSOCIATION (CONSEILS JURIDIQUES)",
+    "date": "2014-01-29",
+    "amount": 10000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000028711042/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "MOTEUR DE RECHERCHE",
+    "date": "2014-01-03",
+    "amount": 150000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000028450267/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "AMBULANCIERS",
+    "date": "2013-12-12",
+    "amount": 10000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000028450694/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE COMMERCE DE GROS (FOURNITURES ET EQUIPEMENTS INDUSTRIELS)",
+    "date": "2013-11-23",
+    "amount": 3000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000028450684/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE COMMERCE (TELEPHONIE MOBILE)",
+    "date": "2013-10-24",
+    "amount": 10000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000028450682/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE COMMERCE (TELEPHONIE MOBILE)",
+    "date": "2013-10-24",
+    "amount": 10000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000028450683/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE",
+    "date": "2013-10-24",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ADMINISTRATION",
+    "date": "2013-07-25",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ETABLISSEMENT PUBLIC",
+    "date": "2013-07-18",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ETABLISSEMENT BANCAIRE",
+    "date": "2013-06-19",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000027694385/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "PARTI POLITIQUE",
+    "date": "2013-05-30",
+    "amount": 10000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000027661220/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "ADMINISTRATION",
+    "date": "2013-05-16",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE RAFFINAGE",
+    "date": "2013-04-11",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000027414017/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "FEDERATION SPORTIVE",
+    "date": "2013-03-21",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SYNDICAT DE COPROPRIETAIRES",
+    "date": "2013-01-10",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE",
+    "date": "2012-12-03",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ETABLISSEMENT PUBLIC",
+    "date": "2012-11-08",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "COMMUNE",
+    "date": "2012-09-20",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000026449885/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE VENTE A DISTANCE",
+    "date": "2012-07-19",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000026224040/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE D’ADDUCTION ET DE TRAITEMENT DE L’EAU",
+    "date": "2012-06-22",
+    "amount": 10000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000026153467/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE INFORMATIQUE",
+    "date": "2012-06-21",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000026105420/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE TRANSPORT",
+    "date": "2012-06-21",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "MOTEUR DE RECHERCHE",
+    "date": "2012-06-01",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000025983946/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "VENTES AUX ENCHERES",
+    "date": "2012-05-24",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "VENTES AUX ENCHERES",
+    "date": "2012-05-24",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SYNDICAT",
+    "date": "2012-05-24",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000025972614/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "GROUPE SCOLAIRE",
+    "date": "2012-05-03",
+    "amount": 1000,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "COMMUNE",
+    "date": "2012-03-29",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "UNION REGIONALE DE SYNDICATS",
+    "date": "2012-02-16",
+    "amount": 5000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000025686553/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "SOCIETE DE DIAGNOSTICS IMMOBILIERS",
+    "date": "2012-01-12",
+    "amount": 20000,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000025165758/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "DISTRIBUTEUR D’EAU / ASAINISSEMENT",
+    "date": "2011-12-11",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "FOURNISSEUR D’ACCES INTERNET, TV",
+    "date": "2011-12-01",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "HEBERGEUR DE DONNEES DE SANTE",
+    "date": "2011-11-18",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "TRANSACTION ET GESTION DE BIENS IMMOBILIERS",
+    "date": "2011-10-06",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE GESTION IMMOBILIERE",
+    "date": "2011-10-06",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "ANNUAIRE",
+    "date": "2011-09-21",
+    "amount": null,
+    "url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000024583206/",
+    "attribution": "Légifrance (https://www.legifrance.gouv.fr)"
+  },
+  {
+    "name": "PARTI POLITIQUE",
+    "date": "2011-07-21",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  },
+  {
+    "name": "SOCIETE DE CONSTRUCTION",
+    "date": "2011-06-30",
+    "amount": null,
+    "url": "https://www.cnil.fr/fr/les-sanctions-prononcees-par-la-cnil",
+    "attribution": "CNIL (https://www.cnil.fr)"
+  }
+]

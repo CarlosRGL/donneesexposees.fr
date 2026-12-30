@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.veille/
+__pycache__/
+.DS_Store
+.env
+public/marks/

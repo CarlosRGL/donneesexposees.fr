@@ -1,0 +1,1795 @@
+{
+ "2018": {
+  "n": 1170,
+  "malveillant": 739,
+  "sensibles": 102,
+  "personnes": [
+   [
+    "0 à 5 personnes",
+    255
+   ],
+   [
+    "6 à 50 personnes",
+    193
+   ],
+   [
+    "51 à 300 personnes",
+    259
+   ],
+   [
+    "301 à 5 000 personnes",
+    322
+   ],
+   [
+    "Plus de 5 000 personnes",
+    141
+   ]
+  ],
+  "origines": [
+   [
+    "Piratage, logiciel malveillant ou hameçonnage",
+    608
+   ],
+   [
+    "Autre",
+    194
+   ],
+   [
+    "Envoi à un mauvais destinataire",
+    147
+   ],
+   [
+    "Publication non volontaire d’informations",
+    114
+   ],
+   [
+    "Équipement perdu ou volé",
+    107
+   ],
+   [
+    "Données d’un autre client affichées",
+    32
+   ],
+   [
+    "Papier perdu, volé ou laissé accessible dans un endroit non sécurisé",
+    29
+   ],
+   [
+    "Courrier perdu ou ouvert avant d’être retourné à l’envoyeur",
+    12
+   ],
+   [
+    "Informations personnelles divulguées de façon verbale",
+    10
+   ],
+   [
+    "Mise au rebut d’appareils numériques contenant des données personnelles sans effacement sécurisé",
+    2
+   ],
+   [
+    "Mise au rebut de documents papier contenant des données personnelles sans destruction physique",
+    2
+   ]
+  ],
+  "secteurs": [
+   [
+    "Hébergement et restauration",
+    187
+   ],
+   [
+    "Commerce et réparation automobile",
+    180
+   ],
+   [
+    "Activités financières et d’assurance",
+    139
+   ],
+   [
+    "Activités spécialisées, scientifiques et techniques",
+    138
+   ],
+   [
+    "Information et communication",
+    100
+   ],
+   [
+    "Administration publique",
+    92
+   ],
+   [
+    "Autres activités de services",
+    61
+   ],
+   [
+    "Industrie manufacturière",
+    48
+   ],
+   [
+    "Enseignement",
+    47
+   ],
+   [
+    "Activités de services administratifs et de soutien",
+    42
+   ],
+   [
+    "Santé humaine et action sociale",
+    41
+   ],
+   [
+    "Activités immobilières",
+    24
+   ],
+   [
+    "Transports et entreposage",
+    23
+   ],
+   [
+    "Arts, spectacles et activités récréatives",
+    19
+   ],
+   [
+    "Production et distribution d’eau ; assainissement, gestion des déchets et dépollution",
+    9
+   ],
+   [
+    "Production et distribution d’électricité, de gaz, de vapeur et d’air conditionné",
+    7
+   ],
+   [
+    "Inconnu",
+    5
+   ],
+   [
+    "Construction",
+    4
+   ],
+   [
+    "Agriculture, sylviculture et pêche",
+    3
+   ],
+   [
+    "Activités des ménages en tant qu’employeurs ; activités indifférenciées des ménages en tant que producteurs de biens et services pour usage propre",
+    1
+   ]
+  ],
+  "donnees": [
+   [
+    "État civil",
+    851
+   ],
+   [
+    "Coordonnées",
+    842
+   ],
+   [
+    "Données financières",
+    468
+   ],
+   [
+    "Données d’identification ou d’accès",
+    314
+   ],
+   [
+    "Autres données",
+    241
+   ],
+   [
+    "Numéro de sécurité sociale",
+    100
+   ],
+   [
+    "Documents officiels",
+    98
+   ],
+   [
+    "Données de localisation",
+    72
+   ],
+   [
+    "Pas encore connues",
+    64
+   ],
+   [
+    "Données relatives à des infractions, condamnations, mesures de sûreté",
+    25
+   ]
+  ]
+ },
+ "2019": {
+  "n": 2284,
+  "malveillant": 1188,
+  "sensibles": 317,
+  "personnes": [
+   [
+    "0 à 5 personnes",
+    551
+   ],
+   [
+    "6 à 50 personnes",
+    395
+   ],
+   [
+    "51 à 300 personnes",
+    436
+   ],
+   [
+    "301 à 5 000 personnes",
+    597
+   ],
+   [
+    "Plus de 5 000 personnes",
+    305
+   ]
+  ],
+  "origines": [
+   [
+    "Piratage, logiciel malveillant ou hameçonnage",
+    769
+   ],
+   [
+    "Autre",
+    520
+   ],
+   [
+    "Envoi à un mauvais destinataire",
+    332
+   ],
+   [
+    "Publication non volontaire d’informations",
+    306
+   ],
+   [
+    "Équipement perdu ou volé",
+    297
+   ],
+   [
+    "Données d’un autre client affichées",
+    102
+   ],
+   [
+    "Papier perdu, volé ou laissé accessible dans un endroit non sécurisé",
+    99
+   ],
+   [
+    "Informations personnelles divulguées de façon verbale",
+    30
+   ],
+   [
+    "Courrier perdu ou ouvert avant d’être retourné à l’envoyeur",
+    28
+   ],
+   [
+    "Mise au rebut d’appareils numériques contenant des données personnelles sans effacement sécurisé",
+    12
+   ],
+   [
+    "Mise au rebut de documents papier contenant des données personnelles sans destruction physique",
+    8
+   ]
+  ],
+  "secteurs": [
+   [
+    "Administration publique",
+    360
+   ],
+   [
+    "Activités spécialisées, scientifiques et techniques",
+    327
+   ],
+   [
+    "Activités financières et d’assurance",
+    295
+   ],
+   [
+    "Commerce et réparation automobile",
+    219
+   ],
+   [
+    "Information et communication",
+    202
+   ],
+   [
+    "Santé humaine et action sociale",
+    173
+   ],
+   [
+    "Industrie manufacturière",
+    125
+   ],
+   [
+    "Activités de services administratifs et de soutien",
+    112
+   ],
+   [
+    "Autres activités de services",
+    109
+   ],
+   [
+    "Transports et entreposage",
+    95
+   ],
+   [
+    "Enseignement",
+    94
+   ],
+   [
+    "Activités immobilières",
+    53
+   ],
+   [
+    "Production et distribution d’électricité, de gaz, de vapeur et d’air conditionné",
+    27
+   ],
+   [
+    "Arts, spectacles et activités récréatives",
+    25
+   ],
+   [
+    "Hébergement et restauration",
+    24
+   ],
+   [
+    "Construction",
+    17
+   ],
+   [
+    "Production et distribution d’eau ; assainissement, gestion des déchets et dépollution",
+    14
+   ],
+   [
+    "Agriculture, sylviculture et pêche",
+    9
+   ],
+   [
+    "Activités extra-territoriales",
+    2
+   ],
+   [
+    "Industries extractives",
+    1
+   ],
+   [
+    "Inconnu",
+    1
+   ]
+  ],
+  "donnees": [
+   [
+    "État civil",
+    1692
+   ],
+   [
+    "Coordonnées",
+    1680
+   ],
+   [
+    "Données financières",
+    746
+   ],
+   [
+    "Données d’identification ou d’accès",
+    714
+   ],
+   [
+    "Autres données",
+    402
+   ],
+   [
+    "Numéro de sécurité sociale",
+    333
+   ],
+   [
+    "Documents officiels",
+    265
+   ],
+   [
+    "Pas encore connues",
+    170
+   ],
+   [
+    "Données de localisation",
+    142
+   ],
+   [
+    "Données relatives à des infractions, condamnations, mesures de sûreté",
+    55
+   ]
+  ]
+ },
+ "2020": {
+  "n": 2821,
+  "malveillant": 1583,
+  "sensibles": 473,
+  "personnes": [
+   [
+    "0 à 5 personnes",
+    723
+   ],
+   [
+    "6 à 50 personnes",
+    502
+   ],
+   [
+    "51 à 300 personnes",
+    551
+   ],
+   [
+    "301 à 5 000 personnes",
+    671
+   ],
+   [
+    "Plus de 5 000 personnes",
+    374
+   ]
+  ],
+  "origines": [
+   [
+    "Piratage, logiciel malveillant ou hameçonnage",
+    1313
+   ],
+   [
+    "Autre",
+    623
+   ],
+   [
+    "Envoi à un mauvais destinataire",
+    365
+   ],
+   [
+    "Publication non volontaire d’informations",
+    296
+   ],
+   [
+    "Équipement perdu ou volé",
+    239
+   ],
+   [
+    "Données d’un autre client affichées",
+    103
+   ],
+   [
+    "Papier perdu, volé ou laissé accessible dans un endroit non sécurisé",
+    63
+   ],
+   [
+    "Courrier perdu ou ouvert avant d’être retourné à l’envoyeur",
+    25
+   ],
+   [
+    "Informations personnelles divulguées de façon verbale",
+    21
+   ],
+   [
+    "Mise au rebut d’appareils numériques contenant des données personnelles sans effacement sécurisé",
+    6
+   ],
+   [
+    "Mise au rebut de documents papier contenant des données personnelles sans destruction physique",
+    5
+   ]
+  ],
+  "secteurs": [
+   [
+    "Administration publique",
+    459
+   ],
+   [
+    "Activités spécialisées, scientifiques et techniques",
+    364
+   ],
+   [
+    "Commerce et réparation automobile",
+    339
+   ],
+   [
+    "Santé humaine et action sociale",
+    318
+   ],
+   [
+    "Activités financières et d’assurance",
+    310
+   ],
+   [
+    "Information et communication",
+    214
+   ],
+   [
+    "Industrie manufacturière",
+    173
+   ],
+   [
+    "Autres activités de services",
+    132
+   ],
+   [
+    "Activités de services administratifs et de soutien",
+    108
+   ],
+   [
+    "Enseignement",
+    97
+   ],
+   [
+    "Transports et entreposage",
+    90
+   ],
+   [
+    "Activités immobilières",
+    72
+   ],
+   [
+    "Construction",
+    34
+   ],
+   [
+    "Arts, spectacles et activités récréatives",
+    30
+   ],
+   [
+    "Hébergement et restauration",
+    28
+   ],
+   [
+    "Production et distribution d’électricité, de gaz, de vapeur et d’air conditionné",
+    24
+   ],
+   [
+    "Agriculture, sylviculture et pêche",
+    13
+   ],
+   [
+    "Production et distribution d’eau ; assainissement, gestion des déchets et dépollution",
+    10
+   ],
+   [
+    "Inconnu",
+    3
+   ],
+   [
+    "Activités extra-territoriales",
+    3
+   ]
+  ],
+  "donnees": [
+   [
+    "Coordonnées",
+    2136
+   ],
+   [
+    "État civil",
+    2070
+   ],
+   [
+    "Données financières",
+    1074
+   ],
+   [
+    "Données d’identification ou d’accès",
+    970
+   ],
+   [
+    "Numéro de sécurité sociale",
+    487
+   ],
+   [
+    "Autres données",
+    477
+   ],
+   [
+    "Documents officiels",
+    398
+   ],
+   [
+    "Pas encore connues",
+    308
+   ],
+   [
+    "Données de localisation",
+    204
+   ],
+   [
+    "Données relatives à des infractions, condamnations, mesures de sûreté",
+    83
+   ]
+  ]
+ },
+ "2021": {
+  "n": 5038,
+  "malveillant": 3204,
+  "sensibles": 1192,
+  "personnes": [
+   [
+    "0 à 5 personnes",
+    1130
+   ],
+   [
+    "6 à 50 personnes",
+    950
+   ],
+   [
+    "51 à 300 personnes",
+    1207
+   ],
+   [
+    "301 à 5 000 personnes",
+    1131
+   ],
+   [
+    "Plus de 5 000 personnes",
+    620
+   ]
+  ],
+  "origines": [
+   [
+    "Piratage, logiciel malveillant ou hameçonnage",
+    2993
+   ],
+   [
+    "Autre",
+    1025
+   ],
+   [
+    "Envoi à un mauvais destinataire",
+    438
+   ],
+   [
+    "Publication non volontaire d’informations",
+    332
+   ],
+   [
+    "Équipement perdu ou volé",
+    288
+   ],
+   [
+    "Données d’un autre client affichées",
+    117
+   ],
+   [
+    "Papier perdu, volé ou laissé accessible dans un endroit non sécurisé",
+    85
+   ],
+   [
+    "Courrier perdu ou ouvert avant d’être retourné à l’envoyeur",
+    32
+   ],
+   [
+    "Informations personnelles divulguées de façon verbale",
+    19
+   ],
+   [
+    "Mise au rebut d’appareils numériques contenant des données personnelles sans effacement sécurisé",
+    7
+   ],
+   [
+    "Mise au rebut de documents papier contenant des données personnelles sans destruction physique",
+    6
+   ]
+  ],
+  "secteurs": [
+   [
+    "Activités spécialisées, scientifiques et techniques",
+    1075
+   ],
+   [
+    "Santé humaine et action sociale",
+    926
+   ],
+   [
+    "Administration publique",
+    586
+   ],
+   [
+    "Activités financières et d’assurance",
+    514
+   ],
+   [
+    "Commerce et réparation automobile",
+    375
+   ],
+   [
+    "Information et communication",
+    321
+   ],
+   [
+    "Industrie manufacturière",
+    221
+   ],
+   [
+    "Autres activités de services",
+    186
+   ],
+   [
+    "Enseignement",
+    178
+   ],
+   [
+    "Activités de services administratifs et de soutien",
+    143
+   ],
+   [
+    "Transports et entreposage",
+    130
+   ],
+   [
+    "Activités immobilières",
+    109
+   ],
+   [
+    "Hébergement et restauration",
+    78
+   ],
+   [
+    "Construction",
+    75
+   ],
+   [
+    "Arts, spectacles et activités récréatives",
+    46
+   ],
+   [
+    "Production et distribution d’électricité, de gaz, de vapeur et d’air conditionné",
+    42
+   ],
+   [
+    "Agriculture, sylviculture et pêche",
+    15
+   ],
+   [
+    "Production et distribution d’eau ; assainissement, gestion des déchets et dépollution",
+    12
+   ],
+   [
+    "Inconnu",
+    4
+   ],
+   [
+    "Activités extra-territoriales",
+    2
+   ]
+  ],
+  "donnees": [
+   [
+    "État civil",
+    3835
+   ],
+   [
+    "Coordonnées",
+    3788
+   ],
+   [
+    "Données financières",
+    2336
+   ],
+   [
+    "Données d’identification ou d’accès",
+    1968
+   ],
+   [
+    "Numéro de sécurité sociale",
+    1756
+   ],
+   [
+    "Autres données",
+    1389
+   ],
+   [
+    "Documents officiels",
+    1360
+   ],
+   [
+    "Pas encore connues",
+    722
+   ],
+   [
+    "Données de localisation",
+    336
+   ],
+   [
+    "Données relatives à des infractions, condamnations, mesures de sûreté",
+    206
+   ]
+  ]
+ },
+ "2022": {
+  "n": 4088,
+  "malveillant": 2741,
+  "sensibles": 1142,
+  "personnes": [
+   [
+    "0 à 5 personnes",
+    978
+   ],
+   [
+    "6 à 50 personnes",
+    896
+   ],
+   [
+    "51 à 300 personnes",
+    771
+   ],
+   [
+    "301 à 5 000 personnes",
+    1000
+   ],
+   [
+    "Plus de 5 000 personnes",
+    443
+   ]
+  ],
+  "origines": [
+   [
+    "Piratage, logiciel malveillant ou hameçonnage",
+    2328
+   ],
+   [
+    "Autre",
+    701
+   ],
+   [
+    "Envoi à un mauvais destinataire",
+    421
+   ],
+   [
+    "Publication non volontaire d’informations",
+    342
+   ],
+   [
+    "Équipement perdu ou volé",
+    301
+   ],
+   [
+    "Données d’un autre client affichées",
+    137
+   ],
+   [
+    "Papier perdu, volé ou laissé accessible dans un endroit non sécurisé",
+    101
+   ],
+   [
+    "Informations personnelles divulguées de façon verbale",
+    24
+   ],
+   [
+    "Courrier perdu ou ouvert avant d’être retourné à l’envoyeur",
+    16
+   ],
+   [
+    "Mise au rebut de documents papier contenant des données personnelles sans destruction physique",
+    5
+   ],
+   [
+    "Mise au rebut d’appareils numériques contenant des données personnelles sans effacement sécurisé",
+    5
+   ]
+  ],
+  "secteurs": [
+   [
+    "Administration publique",
+    1354
+   ],
+   [
+    "Activités financières et d’assurance",
+    431
+   ],
+   [
+    "Activités spécialisées, scientifiques et techniques",
+    381
+   ],
+   [
+    "Santé humaine et action sociale",
+    374
+   ],
+   [
+    "Commerce et réparation automobile",
+    271
+   ],
+   [
+    "Activités de services administratifs et de soutien",
+    252
+   ],
+   [
+    "Information et communication",
+    231
+   ],
+   [
+    "Industrie manufacturière",
+    145
+   ],
+   [
+    "Autres activités de services",
+    137
+   ],
+   [
+    "Enseignement",
+    133
+   ],
+   [
+    "Transports et entreposage",
+    105
+   ],
+   [
+    "Activités immobilières",
+    86
+   ],
+   [
+    "Arts, spectacles et activités récréatives",
+    44
+   ],
+   [
+    "Construction",
+    42
+   ],
+   [
+    "Production et distribution d’eau ; assainissement, gestion des déchets et dépollution",
+    41
+   ],
+   [
+    "Hébergement et restauration",
+    29
+   ],
+   [
+    "Production et distribution d’électricité, de gaz, de vapeur et d’air conditionné",
+    24
+   ],
+   [
+    "Agriculture, sylviculture et pêche",
+    4
+   ],
+   [
+    "Industries extractives",
+    2
+   ],
+   [
+    "Activités extra-territoriales",
+    1
+   ],
+   [
+    "Inconnu",
+    1
+   ]
+  ],
+  "donnees": [
+   [
+    "Coordonnées",
+    3065
+   ],
+   [
+    "État civil",
+    3064
+   ],
+   [
+    "Données financières",
+    1701
+   ],
+   [
+    "Données d’identification ou d’accès",
+    1417
+   ],
+   [
+    "Numéro de sécurité sociale",
+    1181
+   ],
+   [
+    "Documents officiels",
+    1142
+   ],
+   [
+    "Autres données",
+    653
+   ],
+   [
+    "Pas encore connues",
+    446
+   ],
+   [
+    "Données relatives à des infractions, condamnations, mesures de sûreté",
+    410
+   ],
+   [
+    "Données de localisation",
+    274
+   ]
+  ]
+ },
+ "2023": {
+  "n": 4669,
+  "malveillant": 3008,
+  "sensibles": 907,
+  "personnes": [
+   [
+    "0 à 5 personnes",
+    1188
+   ],
+   [
+    "6 à 50 personnes",
+    809
+   ],
+   [
+    "51 à 300 personnes",
+    907
+   ],
+   [
+    "301 à 5 000 personnes",
+    1251
+   ],
+   [
+    "Plus de 5 000 personnes",
+    514
+   ]
+  ],
+  "origines": [
+   [
+    "Piratage, logiciel malveillant ou hameçonnage",
+    2435
+   ],
+   [
+    "Autre",
+    909
+   ],
+   [
+    "Envoi à un mauvais destinataire",
+    579
+   ],
+   [
+    "Publication non volontaire d’informations",
+    417
+   ],
+   [
+    "Équipement perdu ou volé",
+    359
+   ],
+   [
+    "Papier perdu, volé ou laissé accessible dans un endroit non sécurisé",
+    146
+   ],
+   [
+    "Données d’un autre client affichées",
+    103
+   ],
+   [
+    "Informations personnelles divulguées de façon verbale",
+    61
+   ],
+   [
+    "Courrier perdu ou ouvert avant d’être retourné à l’envoyeur",
+    22
+   ],
+   [
+    "Mise au rebut de documents papier contenant des données personnelles sans destruction physique",
+    9
+   ],
+   [
+    "Mise au rebut d’appareils numériques contenant des données personnelles sans effacement sécurisé",
+    5
+   ]
+  ],
+  "secteurs": [
+   [
+    "Administration publique",
+    780
+   ],
+   [
+    "Activités spécialisées, scientifiques et techniques",
+    635
+   ],
+   [
+    "Santé humaine et action sociale",
+    571
+   ],
+   [
+    "Activités financières et d’assurance",
+    535
+   ],
+   [
+    "Commerce et réparation automobile",
+    414
+   ],
+   [
+    "Information et communication",
+    346
+   ],
+   [
+    "Autres activités de services",
+    328
+   ],
+   [
+    "Industrie manufacturière",
+    213
+   ],
+   [
+    "Enseignement",
+    212
+   ],
+   [
+    "Activités de services administratifs et de soutien",
+    164
+   ],
+   [
+    "Transports et entreposage",
+    118
+   ],
+   [
+    "Activités immobilières",
+    116
+   ],
+   [
+    "Construction",
+    80
+   ],
+   [
+    "Hébergement et restauration",
+    61
+   ],
+   [
+    "Arts, spectacles et activités récréatives",
+    47
+   ],
+   [
+    "Production et distribution d’électricité, de gaz, de vapeur et d’air conditionné",
+    24
+   ],
+   [
+    "Production et distribution d’eau ; assainissement, gestion des déchets et dépollution",
+    17
+   ],
+   [
+    "Agriculture, sylviculture et pêche",
+    4
+   ],
+   [
+    "Activités extra-territoriales",
+    2
+   ],
+   [
+    "Activités des ménages en tant qu’employeurs ; activités indifférenciées des ménages en tant que producteurs de biens et services pour usage propre",
+    1
+   ],
+   [
+    "Industries extractives",
+    1
+   ]
+  ],
+  "donnees": [
+   [
+    "État civil",
+    3445
+   ],
+   [
+    "Coordonnées",
+    3435
+   ],
+   [
+    "Données d’identification ou d’accès",
+    1627
+   ],
+   [
+    "Données financières",
+    1601
+   ],
+   [
+    "Autres données",
+    1056
+   ],
+   [
+    "Numéro de sécurité sociale",
+    919
+   ],
+   [
+    "Documents officiels",
+    793
+   ],
+   [
+    "Pas encore connues",
+    589
+   ],
+   [
+    "Données de localisation",
+    338
+   ],
+   [
+    "Données relatives à des infractions, condamnations, mesures de sûreté",
+    136
+   ]
+  ]
+ },
+ "2024": {
+  "n": 5630,
+  "malveillant": 3717,
+  "sensibles": 780,
+  "personnes": [
+   [
+    "0 à 5 personnes",
+    1661
+   ],
+   [
+    "6 à 50 personnes",
+    883
+   ],
+   [
+    "51 à 300 personnes",
+    934
+   ],
+   [
+    "301 à 5 000 personnes",
+    1219
+   ],
+   [
+    "Plus de 5 000 personnes",
+    933
+   ]
+  ],
+  "origines": [
+   [
+    "Piratage, logiciel malveillant ou hameçonnage",
+    3054
+   ],
+   [
+    "Autre",
+    1100
+   ],
+   [
+    "Envoi à un mauvais destinataire",
+    668
+   ],
+   [
+    "Publication non volontaire d’informations",
+    411
+   ],
+   [
+    "Équipement perdu ou volé",
+    405
+   ],
+   [
+    "Papier perdu, volé ou laissé accessible dans un endroit non sécurisé",
+    164
+   ],
+   [
+    "Données d’un autre client affichées",
+    137
+   ],
+   [
+    "Informations personnelles divulguées de façon verbale",
+    59
+   ],
+   [
+    "Courrier perdu ou ouvert avant d’être retourné à l’envoyeur",
+    39
+   ],
+   [
+    "Mise au rebut d’appareils numériques contenant des données personnelles sans effacement sécurisé",
+    14
+   ],
+   [
+    "Mise au rebut de documents papier contenant des données personnelles sans destruction physique",
+    12
+   ]
+  ],
+  "secteurs": [
+   [
+    "Administration publique",
+    935
+   ],
+   [
+    "Commerce et réparation automobile",
+    911
+   ],
+   [
+    "Activités financières et d’assurance",
+    861
+   ],
+   [
+    "Santé humaine et action sociale",
+    547
+   ],
+   [
+    "Activités spécialisées, scientifiques et techniques",
+    493
+   ],
+   [
+    "Information et communication",
+    348
+   ],
+   [
+    "Industrie manufacturière",
+    268
+   ],
+   [
+    "Autres activités de services",
+    236
+   ],
+   [
+    "Enseignement",
+    224
+   ],
+   [
+    "Arts, spectacles et activités récréatives",
+    176
+   ],
+   [
+    "Activités de services administratifs et de soutien",
+    165
+   ],
+   [
+    "Activités immobilières",
+    126
+   ],
+   [
+    "Transports et entreposage",
+    111
+   ],
+   [
+    "Construction",
+    92
+   ],
+   [
+    "Hébergement et restauration",
+    71
+   ],
+   [
+    "Production et distribution d’électricité, de gaz, de vapeur et d’air conditionné",
+    27
+   ],
+   [
+    "Production et distribution d’eau ; assainissement, gestion des déchets et dépollution",
+    18
+   ],
+   [
+    "Agriculture, sylviculture et pêche",
+    15
+   ],
+   [
+    "Activités extra-territoriales",
+    3
+   ],
+   [
+    "Inconnu",
+    2
+   ],
+   [
+    "Industries extractives",
+    1
+   ]
+  ],
+  "donnees": [
+   [
+    "État civil",
+    4111
+   ],
+   [
+    "Coordonnées",
+    3710
+   ],
+   [
+    "Données d’identification ou d’accès",
+    2145
+   ],
+   [
+    "Données financières",
+    1674
+   ],
+   [
+    "Autres données",
+    1136
+   ],
+   [
+    "Numéro de sécurité sociale",
+    1122
+   ],
+   [
+    "Documents officiels",
+    645
+   ],
+   [
+    "Pas encore connues",
+    624
+   ],
+   [
+    "Données de localisation",
+    311
+   ],
+   [
+    "Données relatives à des infractions, condamnations, mesures de sûreté",
+    96
+   ]
+  ]
+ },
+ "2025": {
+  "n": 17802,
+  "malveillant": 14771,
+  "sensibles": 9117,
+  "personnes": [
+   [
+    "0 à 5 personnes",
+    9414
+   ],
+   [
+    "6 à 50 personnes",
+    1661
+   ],
+   [
+    "51 à 300 personnes",
+    2020
+   ],
+   [
+    "301 à 5 000 personnes",
+    3404
+   ],
+   [
+    "Plus de 5 000 personnes",
+    1303
+   ]
+  ],
+  "origines": [
+   [
+    "Piratage, logiciel malveillant ou hameçonnage",
+    14368
+   ],
+   [
+    "Autre",
+    1770
+   ],
+   [
+    "Envoi à un mauvais destinataire",
+    817
+   ],
+   [
+    "Publication non volontaire d’informations",
+    537
+   ],
+   [
+    "Équipement perdu ou volé",
+    381
+   ],
+   [
+    "Données d’un autre client affichées",
+    234
+   ],
+   [
+    "Papier perdu, volé ou laissé accessible dans un endroit non sécurisé",
+    140
+   ],
+   [
+    "Informations personnelles divulguées de façon verbale",
+    91
+   ],
+   [
+    "Courrier perdu ou ouvert avant d’être retourné à l’envoyeur",
+    55
+   ],
+   [
+    "Mise au rebut d’appareils numériques contenant des données personnelles sans effacement sécurisé",
+    32
+   ],
+   [
+    "Mise au rebut de documents papier contenant des données personnelles sans destruction physique",
+    16
+   ]
+  ],
+  "secteurs": [
+   [
+    "Santé humaine et action sociale",
+    9521
+   ],
+   [
+    "Activités financières et d’assurance",
+    2348
+   ],
+   [
+    "Activités spécialisées, scientifiques et techniques",
+    1510
+   ],
+   [
+    "Administration publique",
+    1182
+   ],
+   [
+    "Commerce et réparation automobile",
+    610
+   ],
+   [
+    "Information et communication",
+    531
+   ],
+   [
+    "Autres activités de services",
+    363
+   ],
+   [
+    "Activités de services administratifs et de soutien",
+    361
+   ],
+   [
+    "Activités immobilières",
+    299
+   ],
+   [
+    "Enseignement",
+    272
+   ],
+   [
+    "Industrie manufacturière",
+    244
+   ],
+   [
+    "Hébergement et restauration",
+    127
+   ],
+   [
+    "Arts, spectacles et activités récréatives",
+    120
+   ],
+   [
+    "Transports et entreposage",
+    106
+   ],
+   [
+    "Construction",
+    106
+   ],
+   [
+    "Production et distribution d’eau ; assainissement, gestion des déchets et dépollution",
+    33
+   ],
+   [
+    "Production et distribution d’électricité, de gaz, de vapeur et d’air conditionné",
+    27
+   ],
+   [
+    "Agriculture, sylviculture et pêche",
+    21
+   ],
+   [
+    "Inconnu",
+    16
+   ],
+   [
+    "Activités extra-territoriales",
+    4
+   ],
+   [
+    "Industries extractives",
+    1
+   ]
+  ],
+  "donnees": [
+   [
+    "État civil",
+    14842
+   ],
+   [
+    "Coordonnées",
+    14669
+   ],
+   [
+    "Données d’identification ou d’accès",
+    3786
+   ],
+   [
+    "Données financières",
+    3716
+   ],
+   [
+    "Documents officiels",
+    2323
+   ],
+   [
+    "Pas encore connues",
+    2002
+   ],
+   [
+    "Numéro de sécurité sociale",
+    1673
+   ],
+   [
+    "Autres données",
+    1669
+   ],
+   [
+    "Données de localisation",
+    778
+   ],
+   [
+    "Données relatives à des infractions, condamnations, mesures de sûreté",
+    199
+   ]
+  ]
+ },
+ "2026": {
+  "n": 5884,
+  "malveillant": 4263,
+  "sensibles": 682,
+  "personnes": [
+   [
+    "0 à 5 personnes",
+    1245
+   ],
+   [
+    "6 à 50 personnes",
+    903
+   ],
+   [
+    "51 à 300 personnes",
+    996
+   ],
+   [
+    "301 à 5 000 personnes",
+    1572
+   ],
+   [
+    "Plus de 5 000 personnes",
+    1168
+   ]
+  ],
+  "origines": [
+   [
+    "Piratage, logiciel malveillant ou hameçonnage",
+    3716
+   ],
+   [
+    "Autre",
+    1127
+   ],
+   [
+    "Envoi à un mauvais destinataire",
+    557
+   ],
+   [
+    "Publication non volontaire d’informations",
+    382
+   ],
+   [
+    "Équipement perdu ou volé",
+    220
+   ],
+   [
+    "Données d’un autre client affichées",
+    102
+   ],
+   [
+    "Papier perdu, volé ou laissé accessible dans un endroit non sécurisé",
+    75
+   ],
+   [
+    "Informations personnelles divulguées de façon verbale",
+    54
+   ],
+   [
+    "Courrier perdu ou ouvert avant d’être retourné à l’envoyeur",
+    25
+   ],
+   [
+    "Mise au rebut d’appareils numériques contenant des données personnelles sans effacement sécurisé",
+    19
+   ],
+   [
+    "Mise au rebut de documents papier contenant des données personnelles sans destruction physique",
+    6
+   ]
+  ],
+  "secteurs": [
+   [
+    "Santé humaine et action sociale",
+    1102
+   ],
+   [
+    "Hébergement et restauration",
+    712
+   ],
+   [
+    "Administration publique",
+    649
+   ],
+   [
+    "Activités financières et d’assurance",
+    528
+   ],
+   [
+    "Commerce et réparation automobile",
+    465
+   ],
+   [
+    "Activités spécialisées, scientifiques et techniques",
+    453
+   ],
+   [
+    "Activités immobilières",
+    358
+   ],
+   [
+    "Information et communication",
+    322
+   ],
+   [
+    "Autres activités de services",
+    291
+   ],
+   [
+    "Industrie manufacturière",
+    213
+   ],
+   [
+    "Enseignement",
+    213
+   ],
+   [
+    "Arts, spectacles et activités récréatives",
+    195
+   ],
+   [
+    "Activités de services administratifs et de soutien",
+    165
+   ],
+   [
+    "Construction",
+    83
+   ],
+   [
+    "Transports et entreposage",
+    76
+   ],
+   [
+    "Production et distribution d’eau ; assainissement, gestion des déchets et dépollution",
+    23
+   ],
+   [
+    "Agriculture, sylviculture et pêche",
+    15
+   ],
+   [
+    "Production et distribution d’électricité, de gaz, de vapeur et d’air conditionné",
+    14
+   ],
+   [
+    "Inconnu",
+    6
+   ],
+   [
+    "Activités extra-territoriales",
+    1
+   ]
+  ],
+  "donnees": [
+   [
+    "Coordonnées",
+    4676
+   ],
+   [
+    "État civil",
+    4649
+   ],
+   [
+    "Données d’identification ou d’accès",
+    1548
+   ],
+   [
+    "Autres données",
+    1280
+   ],
+   [
+    "Données financières",
+    1262
+   ],
+   [
+    "Numéro de sécurité sociale",
+    737
+   ],
+   [
+    "Documents officiels",
+    484
+   ],
+   [
+    "Pas encore connues",
+    430
+   ],
+   [
+    "Données de localisation",
+    293
+   ],
+   [
+    "Données relatives à des infractions, condamnations, mesures de sûreté",
+    91
+   ]
+  ]
+ }
+}

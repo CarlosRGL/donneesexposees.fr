@@ -1,0 +1,52 @@
+{
+  "id": "/",
+  "name": "Données exposées",
+  "short_name": "Données exposées",
+  "description": "Registre public des fuites de données personnelles en France",
+  "lang": "fr",
+  "dir": "ltr",
+  "categories": ["news", "security", "utilities"],
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    {
+      "src": "/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Mes services", "url": "/#suivi" },
+    { "name": "Guides", "url": "/guides/" },
+    { "name": "Statistiques", "url": "/statistiques/" }
+  ],
+  "screenshots": [
+    {
+      "src": "/captures/mobile-accueil.png",
+      "sizes": "1080x2160",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Accueil, avec les fuites les plus graves du mois"
+    },
+    {
+      "src": "/captures/mobile-liste.png",
+      "sizes": "1080x2160",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Registre des fuites, avec recherche et filtres"
+    },
+    {
+      "src": "/captures/ordinateur-accueil.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Accueil, avec les fuites les plus graves du mois"
+    }
+  ]
+}

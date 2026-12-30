@@ -1,0 +1,1463 @@
+/* Bilan en scènes, adapté de brechas.es (src/styles/anuario.css, licence MIT). Sans JavaScript, tout se lit
+   de haut en bas. Avec le script (.recit), une scène remplit l'écran et peut grandir avec son texte.
+   Les couleurs viennent du logo et ne changent pas avec le thème. */
+@font-face {
+  font-family: Inter;
+  src: url(/RegistroSans-2.woff2);
+  font-weight: 401 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Source;
+  src: url(/RegistroSerif-2.woff2);
+  font-weight: 401 600;
+  font-display: swap;
+}
+body.bilan {
+  --survol: currentColor;
+  --nuit: #0e1530;
+  --ivoire: #f7f8ff;
+  --ciel: #b7c6ff;
+  --fond: var(--nuit);
+  --encre: var(--ivoire);
+  --relief: transparent;
+  /* Niveaux de risque : le bleu et le rouge de l'empreinte du logo. */
+  --alerte: #ff5f5a;
+  --moyen: #ffb04d;
+  --faible: #7f9bff;
+  --inconnu: #8590b5;
+  --annee: #a9bcff;
+  --avant: #5d6da8;
+  --haut: clamp(60px, 10svh, 92px);
+  --bas: clamp(72px, 11svh, 104px);
+  font-size: 16px;
+}
+/* Déduites des deux premières, donc à calculer aussi dans les fenêtres, qui ont leurs couleurs. */
+body.bilan,
+.bilan dialog {
+  --blue: var(--encre);
+  --empreinte: var(--encre);
+  --doux: var(--encre);
+  --ardoise: var(--encre);
+  --discret: color-mix(in srgb, var(--encre) 80%, var(--fond));
+  --line: color-mix(in srgb, var(--encre) 26%, var(--fond));
+  --voile: color-mix(in srgb, var(--encre) 13%, var(--fond));
+}
+.bilan:is(
+  [data-scene="millions"],
+  [data-scene="deux-fois"],
+  [data-scene="gestes"]
+) {
+  --fond: #ffd05c;
+  --encre: var(--nuit);
+}
+.bilan:is(
+  [data-scene="secteurs"],
+  [data-scene="delais"],
+  [data-scene="metabase"]
+) {
+  --fond: var(--ciel);
+  --encre: var(--nuit);
+}
+.bilan:is([data-scene="donnees"], [data-scene="rythme"]) {
+  --fond: #ff9a8b;
+  --encre: var(--nuit);
+}
+.bilan:is([data-scene="prestataires"], [data-scene="origines"]) {
+  --fond: #173ca6;
+}
+.bilan[data-scene="par-mois"] {
+  --annee: #173ca6;
+  --avant: #8d9fd8;
+  --fond: #eef1ff;
+  --encre: var(--nuit);
+}
+.bilan .wrap {
+  width: min(91%, 1400px);
+}
+.bilan:is(
+  [data-scene="donnees"],
+  [data-scene="rythme"],
+  [data-scene="prestataires"],
+  [data-scene="origines"]
+) {
+  --rouge: currentColor;
+}
+.lu {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* En-tête : le logo du site, le partage et la sortie. */
+.bilan header {
+  border: 0;
+  background: none;
+}
+.bilan header .wrap {
+  height: var(--haut);
+  padding: 0;
+}
+.bilan header .brand {
+  font: 500 13px/1.55 var(--sans);
+  letter-spacing: 0;
+}
+.bilan :is(#menu, #ouvrir) {
+  display: none;
+}
+.bilan main {
+  position: relative;
+}
+.outils {
+  position: absolute;
+  top: calc(-1 * var(--haut));
+  right: 0;
+  height: var(--haut);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.bilan button,
+.bilan .rond,
+.suite,
+.action,
+.sommaire {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 0;
+  border-radius: 99px;
+  font: 550 15px/1.2 var(--sans);
+  color: inherit;
+  background: none;
+}
+.bilan button:hover {
+  box-shadow: none;
+}
+.bilan [hidden] {
+  display: none;
+}
+.bilan :is(.rond, #partager, .sommaire, .niveaux button):hover {
+  background: var(--voile);
+}
+.bilan .rond {
+  flex: none;
+  width: 44px;
+}
+.bilan #partager {
+  padding: 0 18px;
+  border: 1px solid var(--line);
+}
+.bilan :focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.bilan .scene:focus {
+  outline: none;
+}
+.ic {
+  flex: none;
+}
+.bilan .suite {
+  gap: 7px;
+  margin-top: 12px;
+}
+.bilan .suite:hover {
+  text-decoration: underline;
+}
+.bilan .action {
+  gap: 12px;
+  min-height: 54px;
+  margin-top: clamp(18px, 4svh, 40px);
+  padding: 0 27px;
+  font-size: 17px;
+  font-weight: 650;
+  background: var(--ciel);
+  color: var(--nuit);
+}
+.bilan .action:hover {
+  text-decoration: none;
+  box-shadow: 0 0 0 5px var(--voile);
+}
+
+.scene {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6%;
+  align-items: center;
+  min-height: calc(100svh - var(--haut) - var(--bas));
+  padding: 2svh 0;
+  scroll-margin-top: var(--haut);
+}
+.scene > * {
+  min-width: 0;
+}
+.scene h2 {
+  margin: 0;
+  font: 480 clamp(46px, min(6vw, 11svh), 106px) / 1 var(--serif);
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+.scene h2 strong {
+  display: block;
+  font: 700 clamp(84px, min(11vw, 19svh), 170px) / 0.95 var(--sans);
+  letter-spacing: -0.07em;
+}
+.scene h2 small {
+  padding: 0;
+  background: none;
+  font: inherit;
+  font-size: 0.45em;
+  letter-spacing: -0.02em;
+  color: inherit;
+  vertical-align: baseline;
+}
+.scene h3 {
+  margin: 0;
+  font: 650 17px/1.3 var(--sans);
+}
+.chapeau {
+  max-width: 36ch;
+  margin: clamp(14px, 3svh, 30px) 0 0;
+  font-size: clamp(17px, 1.5vw, 24px);
+  line-height: 1.42;
+  text-wrap: pretty;
+}
+.uni {
+  white-space: nowrap;
+}
+.note {
+  max-width: 48ch;
+  margin: 16px 0 0;
+  font-size: clamp(14px, 1.1vw, 17px);
+  line-height: 1.45;
+  color: var(--discret);
+}
+
+/* L'empreinte : le même dessin pour la couverture et pour les niveaux de risque. */
+#couverture {
+  grid-template-columns: 46% 54%;
+  gap: 0;
+}
+#couverture h2 {
+  font-size: clamp(58px, min(8.6vw, 17svh), 136px);
+  line-height: 0.95;
+}
+.traits {
+  display: block;
+  width: min(100%, 68svh);
+  aspect-ratio: 1;
+  justify-self: center;
+  overflow: visible;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+/* Une règle « defs path » ne suivrait pas les traits copiés par <use>. */
+path[pathLength] {
+  color: var(--c);
+}
+.couleurs {
+  stroke: currentColor;
+}
+.traits [data-niveau] {
+  stroke: var(--c);
+  transition: opacity 0.25s;
+}
+.traits .pale {
+  opacity: 0.12;
+}
+.niveaux {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+  max-width: 440px;
+  margin-top: 24px;
+}
+.bilan .niveaux button {
+  justify-content: start;
+  padding: 0 16px;
+  border: 1px solid var(--line);
+}
+.niveaux button::before {
+  content: "";
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--c);
+}
+.niveaux b {
+  margin-left: auto;
+}
+.bilan .niveaux [aria-pressed="true"] {
+  background: var(--voile);
+  border-color: currentColor;
+}
+
+.grands,
+.mois ol,
+.frise ol,
+.annees ol,
+.portes ul,
+.pentes ol,
+.consignes ol,
+.orbite ul,
+.bilan dialog :is(ol, ul) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.grands li + li {
+  border-top: 1px solid var(--line);
+}
+.grands li > * {
+  display: grid;
+  grid-template-columns: minmax(3.2em, 9.4em) 1fr;
+  gap: 16px;
+  align-items: center;
+  padding: clamp(8px, 1.6svh, 16px) 0;
+  font-size: clamp(15px, 1.3vw, 18px);
+  line-height: 1.3;
+}
+.bilan .grands a:hover,
+.rang a:hover {
+  text-decoration: none;
+}
+.grands a:hover b,
+.rang a:hover b,
+.cartes a:hover b {
+  text-decoration: underline;
+}
+.grands strong {
+  font-size: clamp(34px, min(4.6vw, 7.6svh), 62px);
+  line-height: 1;
+  letter-spacing: -0.055em;
+  white-space: nowrap;
+}
+.grands small {
+  font-size: 0.5em;
+  letter-spacing: 0;
+}
+.grands b {
+  display: block;
+}
+/* Un carré par demi-million d'euros, donc dix millions par ligne. Le dernier est rempli en partie. */
+.carres {
+  display: grid;
+  grid-template-columns: repeat(20, minmax(0, 14px));
+  gap: 3px;
+  margin-top: 7px;
+}
+.carres i {
+  aspect-ratio: 1;
+  border-radius: 2px;
+  background: linear-gradient(var(--ciel) 0 0) 0 / calc(100% * var(--part)) 100%
+    no-repeat var(--voile);
+}
+
+.rang > :not(h3) {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px;
+  margin-top: clamp(10px, 2.4svh, 24px);
+  font-size: clamp(19px, 2vw, 29px);
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+.rang b {
+  font-weight: 500;
+}
+.rang em {
+  display: block;
+  width: auto;
+  height: auto;
+  background: none;
+  box-shadow: none;
+  font-style: normal;
+  font-weight: 700;
+}
+.rang small {
+  display: block;
+  font-size: max(0.6em, 14px);
+  letter-spacing: 0;
+  color: var(--discret);
+}
+.longs > :not(h3) {
+  font-size: clamp(17px, 1.6vw, 23px);
+  letter-spacing: -0.02em;
+}
+.rang i {
+  grid-column: 1/-1;
+  height: 8px;
+  border-radius: 8px;
+  background: linear-gradient(currentColor 0 0) 0 / var(--part) 100% no-repeat
+    var(--voile);
+}
+
+.choix {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 22px;
+}
+.bilan .choix button {
+  min-height: 42px;
+  padding: 0 16px;
+  background: var(--voile);
+}
+.bilan .choix [aria-pressed="true"] {
+  background: var(--encre);
+  color: var(--fond);
+}
+.cartes h3 {
+  margin-bottom: 12px;
+}
+.cartes > :not(h3) {
+  display: grid;
+  grid-template-columns: 2.6em 1fr auto;
+  align-items: center;
+  gap: 12px;
+  min-height: clamp(48px, 8svh, 76px);
+  padding: 0 22px;
+  border-radius: 14px;
+  font-size: clamp(16px, 1.4vw, 20px);
+  line-height: 1.2;
+  background: var(--nuit);
+  color: var(--ivoire);
+}
+.cartes > :nth-child(odd):not(h3) {
+  background: color-mix(in srgb, var(--ivoire) 62%, var(--fond));
+  color: var(--nuit);
+}
+.cartes > * + :not(h3) {
+  margin-top: 6px;
+}
+.cartes h3 + * {
+  margin-top: 0;
+}
+.cartes strong {
+  font-size: 1.4em;
+  letter-spacing: -0.04em;
+}
+.cartes b {
+  font-weight: 550;
+}
+.cartes a:hover {
+  text-decoration: none;
+}
+
+/* Un rayon par organisme client, autour de son prestataire. */
+.orbite {
+  position: relative;
+  container-type: inline-size;
+  width: min(100%, 72svh, 680px);
+  aspect-ratio: 1;
+  margin: auto;
+}
+.orbite h3 {
+  position: absolute;
+  inset: 36%;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--encre);
+  font: 520 5cqi/1 var(--serif);
+  letter-spacing: -0.03em;
+}
+.bilan .orbite h3 a {
+  color: var(--fond);
+}
+/* La liste a la taille du cercle : pendant son animation, ses noms se placent par rapport à elle. */
+.orbite ul {
+  position: absolute;
+  inset: 0;
+}
+.orbite li {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 1.4cqi;
+  width: 50cqi;
+  height: 0;
+  padding-left: 15cqi;
+  font: 550 clamp(12px, 2.7cqi, 16px) / 1.05 var(--sans);
+  transform: rotate(var(--angle));
+  transform-origin: 0 0;
+}
+.orbite li::before {
+  content: "";
+  flex: none;
+  width: 8cqi;
+  height: 2px;
+  background: currentColor;
+  opacity: 0.55;
+}
+.orbite .gauche span {
+  transform: rotate(180deg);
+  text-align: right;
+}
+
+.nombre {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.5em;
+  margin: 14px 0 0;
+  font-size: clamp(18px, 1.7vw, 25px);
+}
+.nombre strong {
+  font-size: clamp(66px, min(8.4vw, 15svh), 128px);
+  line-height: 1;
+  letter-spacing: -0.06em;
+}
+.mois li {
+  display: grid;
+  grid-template-columns: 5.4em 1fr;
+  gap: 3px 10px;
+  margin-top: clamp(9px, 1.9svh, 18px);
+  font-size: 15px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.mois li > b {
+  grid-row: span 2;
+  align-self: center;
+  font-weight: 550;
+}
+.mois li > span {
+  grid-column: 2;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 650;
+}
+.mois i {
+  width: calc((100% - 3.4em) * var(--ratio));
+  height: clamp(12px, 2.3svh, 20px);
+  min-width: 3px;
+  border-radius: 4px;
+  background: var(--annee);
+}
+.mois .avant {
+  font-weight: 400;
+}
+.mois .avant i {
+  background: var(--avant);
+}
+.cle {
+  margin-left: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.cle::before {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 6px;
+  border-radius: 3px;
+  background: var(--annee);
+}
+.cle.avant::before {
+  background: var(--avant);
+}
+.cle:first-child {
+  margin-left: 0;
+}
+.cle:is(.trait, .point)::before {
+  background: var(--encre);
+}
+.cle.trait::before {
+  width: 20px;
+  height: 8px;
+  vertical-align: 2px;
+  opacity: 0.55;
+}
+.cle.point::before {
+  border-radius: 50%;
+}
+.cle.jour::before {
+  width: 0;
+  height: 14px;
+  border-left: 2px dashed var(--signal);
+  border-radius: 0;
+  vertical-align: -2px;
+}
+
+/* Un carré par fiche, puis sa légende dans le même ordre. */
+.portes > svg {
+  display: block;
+  width: 100%;
+  margin: 14px 0 18px;
+}
+.portes li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: clamp(3px, 0.7svh, 7px) 0;
+  font-size: clamp(15px, 1.3vw, 19px);
+  line-height: 1.3;
+}
+.portes li i {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+}
+.portes li b {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+[data-porte] {
+  --porte: color-mix(in srgb, var(--encre) 22%, var(--fond));
+  fill: var(--porte);
+  background: var(--porte);
+}
+[data-porte="faille"] {
+  --porte: #ffd05c;
+}
+[data-porte="compte"] {
+  --porte: #7f9bff;
+}
+[data-porte="code"] {
+  --porte: #ff7d6b;
+}
+[data-porte="tromperie"] {
+  --porte: var(--encre);
+}
+
+/* Un cadran d'un mois : chaque point est une fiche, posée sur son nombre de jours. */
+.cadran svg {
+  display: block;
+  width: min(100%, 68svh);
+  margin: 10px auto 0;
+  overflow: visible;
+}
+.cadran :is(circle, text) {
+  fill: currentColor;
+}
+.cadran h3 {
+  text-align: center;
+}
+.cadran path {
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.cadran .mediane {
+  stroke-dasharray: 1 7;
+  stroke-width: 3;
+}
+.cadran text {
+  font: 550 21px var(--sans);
+  text-anchor: middle;
+}
+.cadran .milieu {
+  font-size: 104px;
+  font-weight: 700;
+  letter-spacing: -0.06em;
+}
+
+/* Une ligne du temps par organisme. Les repères des mois traversent toutes les lignes. */
+.frise {
+  --nom: clamp(9em, 14vw, 13em);
+  --signal: #b3122a;
+  font-size: clamp(14px, 1.15vw, 17px);
+}
+/* --nom est en em : les lignes et les mois doivent partir de la même taille de texte, sinon ils se décalent. */
+:is(.frise, .pentes) li {
+  font-size: inherit;
+}
+.reperes {
+  margin: 14px 0 0 var(--nom);
+  color: var(--discret);
+}
+.reperes p {
+  position: relative;
+  height: 1.5em;
+  margin: 0 8px;
+  font-size: 14px;
+}
+.reperes span {
+  position: absolute;
+  padding-left: 4px;
+}
+.frise li {
+  display: grid;
+  grid-template-columns: var(--nom) 1fr;
+  align-items: center;
+  height: clamp(28px, 4.6svh, 42px);
+  line-height: 1.15;
+}
+.frise li > b {
+  padding-right: 8px;
+  font-weight: 550;
+  line-height: 1;
+}
+.ligne {
+  position: relative;
+  align-self: stretch;
+  margin: 0 8px;
+}
+.ligne > * {
+  position: absolute;
+}
+.ligne s {
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--line);
+}
+.ligne i {
+  top: calc(50% - 5px);
+  min-width: 10px;
+  height: 10px;
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--encre) 45%, var(--fond));
+}
+.ligne em {
+  top: calc(50% - 8px);
+  width: 16px;
+  height: 16px;
+  margin-left: -8px;
+  border-radius: 50%;
+  background: var(--encre);
+}
+.ligne u {
+  top: 0;
+  bottom: 0;
+  width: 0;
+  border-left: 2px dashed var(--signal);
+}
+
+/* Un groupe de barres par année, une barre par mois. */
+.annees ol {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: clamp(6px, 1vw, 16px);
+  margin-top: 16px;
+}
+.annees li > * {
+  display: block;
+}
+.annees li > .lu {
+  position: absolute;
+}
+.annees b {
+  margin-top: 10px;
+  font-size: clamp(16px, 1.5vw, 22px);
+}
+.annees li {
+  font-size: clamp(13px, 1.2vw, 17px);
+  font-variant-numeric: tabular-nums;
+}
+.annees .barres {
+  display: flex;
+  align-items: end;
+  gap: 2px;
+  height: clamp(180px, 46svh, 420px);
+  border-bottom: 2px solid currentColor;
+}
+.barres i {
+  flex: 1;
+  height: var(--part);
+  border-radius: 2px 2px 0 0;
+  background: color-mix(in srgb, var(--encre) 45%, var(--fond));
+}
+li:last-child > .barres i {
+  background: var(--encre);
+}
+
+/* Deux classements des mêmes logiciels, reliés ligne à ligne. */
+.pentes {
+  --rang: clamp(32px, 6.4svh, 54px);
+  display: grid;
+  grid-template-columns: auto minmax(48px, 1fr) auto;
+  gap: 10px 14px;
+  font-size: clamp(15px, 1.3vw, 19px);
+}
+.pentes h3:nth-of-type(2) {
+  grid-column: 3;
+}
+.pentes ol {
+  display: grid;
+  grid-template-rows: repeat(var(--lignes), var(--rang));
+}
+.pentes li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.pentes li svg {
+  flex: none;
+  width: 18px;
+  height: 18px;
+}
+.pentes b {
+  font-weight: 500;
+}
+.pentes strong {
+  margin-left: auto;
+}
+.pentes > svg {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: var(--line);
+}
+.pentes > svg path {
+  stroke-width: 2px;
+  vector-effect: non-scaling-stroke;
+}
+.pentes > svg .vif {
+  stroke: var(--alerte);
+  stroke-width: 4px;
+}
+.pentes li.vif {
+  color: var(--alerte);
+}
+
+/* Les explications ne tiennent que sur un grand écran. Ailleurs, le guide les donne. */
+.consignes ol {
+  counter-reset: geste;
+}
+.consignes li {
+  display: grid;
+  grid-template-columns: 1.5em 1fr;
+  align-items: baseline;
+  padding: clamp(8px, 1.5svh, 15px) 0;
+  font-size: clamp(16px, 1.45vw, 21px);
+  line-height: 1.3;
+  counter-increment: geste;
+}
+.consignes li::before {
+  content: counter(geste);
+  font-size: 1.5em;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+}
+.consignes li + li {
+  border-top: 1px solid var(--line);
+}
+.consignes b {
+  font-weight: 620;
+}
+.bilan :is(.consignes p, #gestes .note) a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.consignes p {
+  display: none;
+  grid-column: 2;
+  max-width: 62ch;
+  margin: 3px 0 0;
+  font-size: clamp(14px, 1.05vw, 16px);
+  line-height: 1.42;
+}
+@media screen and (min-width: 1200px) and (min-height: 750px) and (min-aspect-ratio: 4/5) {
+  .recit .consignes p {
+    display: block;
+  }
+}
+/* Les listes occupent la même case : la plus longue fixe la hauteur, et les boutons ne bougent pas. */
+@media screen and (min-width: 761px) and (min-aspect-ratio: 4/5) {
+  .recit #gestes .volets {
+    display: grid;
+  }
+  .recit .consignes {
+    grid-area: 1/1;
+  }
+  .recit .consignes[hidden] {
+    display: block;
+    visibility: hidden;
+  }
+}
+
+.sorties {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 26px;
+  margin-top: clamp(18px, 4svh, 36px);
+}
+.bilan .sorties > a {
+  margin: 0;
+}
+.image {
+  display: grid;
+  justify-items: center;
+}
+.image canvas {
+  height: min(60svh, 570px);
+  border-radius: 14px;
+  box-shadow: 0 0 0 1px var(--line);
+}
+.bilan:not(.recit) .image {
+  display: none;
+}
+
+/* Les commandes gardent la même place d’une scène à l’autre, et restent visibles si une scène dépasse. */
+#commandes {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  background: var(--fond);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: var(--bas);
+  font-size: 15px;
+  font-weight: 520;
+}
+#commandes a {
+  color: inherit;
+}
+#commandes .sommaire {
+  margin-left: -12px;
+  padding: 0 12px;
+}
+.bilan #commandes a:hover {
+  text-decoration: none;
+}
+.etapes {
+  display: flex;
+  flex: 1;
+  margin: 0 clamp(8px, 3vw, 50px);
+}
+.etapes a {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  height: 44px;
+}
+/* Un écart sépare les chapitres. */
+.etapes .chapitre {
+  margin-left: 9px;
+}
+.etapes span {
+  width: 100%;
+  height: 5px;
+  margin: 0 3px;
+  border-radius: 5px;
+  background: linear-gradient(currentColor 0 0) 0 / var(--part, 0) 100%
+    no-repeat var(--line);
+}
+.etapes a:hover span {
+  height: 9px;
+}
+.etapes .passee span,
+.etapes [aria-current] span {
+  --part: 100%;
+}
+.compteur {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+#precedente {
+  border: 1px solid var(--line);
+}
+.bilan #precedente:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.bilan #suivante,
+.bilan #suivante:hover {
+  background: var(--encre);
+  color: var(--fond);
+}
+#suivante:not(.reprendre) .ic + .ic,
+.reprendre .ic:first-child {
+  display: none;
+}
+#lecture[aria-pressed="false"] path:last-child,
+#lecture[aria-pressed="true"] path:first-child {
+  display: none;
+}
+
+.bilan dialog {
+  --fond: var(--ivoire);
+  --encre: var(--nuit);
+  width: min(94vw, 580px);
+  max-height: 88svh;
+  padding: 0;
+  border: 0;
+  border-radius: 22px;
+  background: var(--fond);
+  color: var(--encre);
+}
+.bilan dialog::backdrop {
+  background: #060a1abf;
+}
+.recit .fenetre {
+  display: flex;
+  flex-direction: column;
+  max-height: 88svh;
+}
+.entete {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 24px 18px 10px 28px;
+}
+.entete h2 {
+  margin: 5px 0 0;
+  font: 520 31px/1.1 var(--serif);
+  letter-spacing: -0.03em;
+}
+.bilan:not(.recit) .entete form {
+  display: none;
+}
+.corps {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px 28px 26px;
+}
+.corps h3 {
+  margin: 26px 0 0;
+  scroll-margin-top: 8px;
+}
+.corps p {
+  margin: 12px 0 0;
+}
+.corps p a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.corps li > * {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.35;
+}
+.corps li b {
+  font-weight: 650;
+}
+.corps li span b {
+  display: block;
+}
+.corps time {
+  flex: none;
+}
+.bilan #imprimer {
+  margin: 0;
+  text-decoration: underline;
+}
+.bilan footer {
+  margin-top: 0;
+  border-top: 1px solid var(--line);
+}
+
+/* Sans JavaScript, les fenêtres suivent les scènes et tous les volets sont visibles. */
+.bilan:not(.recit) dialog {
+  --fond: var(--nuit);
+  --encre: var(--ivoire);
+  position: static;
+  display: block;
+  width: auto;
+  max-width: 740px;
+  max-height: none;
+  margin: 40px 0;
+}
+.bilan:not(.recit) :is(.entete, .corps) {
+  padding-inline: 0;
+}
+.bilan:not(.recit) :is(.choix, #commandes) {
+  display: none;
+}
+.bilan:not(.recit) .volets > * + * {
+  margin-top: 34px;
+}
+.bilan:not(.recit) .niveaux button {
+  cursor: auto;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .suivie,
+  .suivie #commandes {
+    transition: background-color 0.3s;
+  }
+  @keyframes tracer {
+    from {
+      stroke-dashoffset: 1.1;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes grandir {
+    from {
+      transform: scaleX(0);
+    }
+  }
+  @keyframes tourner {
+    from {
+      opacity: 0;
+      transform: scale(0.9) rotate(-10deg);
+    }
+  }
+  @keyframes avancer {
+    from {
+      background-size: 0 100%;
+    }
+  }
+  .recit .couleurs {
+    stroke-dasharray: 1.05 1.1;
+    animation: tracer 0.8s ease-out backwards;
+  }
+  .recit :is(.mois, .rang) i {
+    transform-origin: left;
+    animation: grandir 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .recit .orbite ul {
+    animation: tourner 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .en-marche .etapes [aria-current] span {
+    animation: avancer 10s linear;
+  }
+}
+
+/* Téléphone, ou fenêtre plus haute que large : le texte, puis le graphique. */
+@media (max-width: 760px), (max-aspect-ratio: 4/5) {
+  .scene,
+  #couverture {
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(14px, 3svh, 34px);
+    align-content: center;
+  }
+  .scene h2 {
+    font-size: clamp(38px, min(11.6vw, 6.8svh), 72px);
+  }
+  .scene h2 strong {
+    display: inline;
+    font-size: 1.5em;
+  }
+  .chapeau {
+    margin-top: 12px;
+    font-size: clamp(16px, min(4.4vw, 2.3svh), 21px);
+    line-height: 1.36;
+  }
+  .note {
+    margin-top: 10px;
+    font-size: 13px;
+  }
+  .bilan .suite {
+    margin-top: 4px;
+  }
+  #couverture {
+    text-align: center;
+  }
+  #couverture :is(.chapeau, .note) {
+    margin-inline: auto;
+  }
+  #couverture h2 {
+    font-size: clamp(50px, min(15vw, 9svh), 96px);
+  }
+  #couverture .traits {
+    grid-row: 1;
+    width: min(82%, 38svh);
+  }
+  /* Les gestes passent avant la note. */
+  #gestes {
+    align-content: start;
+    gap: 0;
+  }
+  #gestes .texte {
+    display: contents;
+  }
+  #gestes .volets {
+    margin-top: 18px;
+  }
+  #gestes .note {
+    order: 1;
+  }
+  .bilan .action {
+    min-height: 48px;
+    margin-top: 18px;
+    font-size: 16px;
+  }
+  #risque .traits {
+    width: min(84%, 28svh);
+  }
+  .niveaux,
+  .choix {
+    margin-top: 14px;
+  }
+  .bilan .niveaux button {
+    padding: 0 12px;
+    font-size: 14px;
+  }
+  .bilan .choix button {
+    min-height: 38px;
+    padding: 0 13px;
+    font-size: 14px;
+  }
+  .grands li > * {
+    grid-template-columns: 5.2em 1fr;
+    gap: 10px;
+    padding: clamp(7px, 1.2svh, 14px) 0;
+    font-size: 14px;
+  }
+  .grands strong {
+    font-size: 34px;
+  }
+  .montants strong {
+    font-size: 30px;
+  }
+  .carres {
+    gap: 2px;
+    margin-top: 5px;
+  }
+  .frise {
+    --nom: 10em;
+    font-size: 13px;
+  }
+  .reperes {
+    margin-top: 4px;
+  }
+  .reperes p {
+    font-size: 12px;
+  }
+  .frise li {
+    height: clamp(24px, 2.9svh, 40px);
+  }
+  .ligne em {
+    top: calc(50% - 6px);
+    width: 12px;
+    height: 12px;
+    margin-left: -6px;
+  }
+  .portes > svg {
+    margin: 10px 0 12px;
+  }
+  .portes li {
+    padding: 1px 0;
+    font-size: 15px;
+  }
+  .cadran h3 {
+    font-size: 15px;
+  }
+  .cadran svg {
+    width: min(100%, max(280px, 34svh));
+    margin-top: 6px;
+  }
+  .cadran text {
+    font-size: 25px;
+  }
+  .annees ol {
+    margin-top: 10px;
+  }
+  .annees .barres {
+    gap: 1px;
+    height: clamp(120px, 24svh, 320px);
+  }
+  .pentes {
+    --rang: clamp(26px, 3.5svh, 48px);
+    grid-template-columns: auto minmax(28px, 1fr) auto;
+    gap: 4px 8px;
+    font-size: clamp(14px, 1.9vw, 18px);
+  }
+  .pentes li {
+    gap: 7px;
+  }
+  .pentes li svg {
+    display: none;
+  }
+  .rang > :not(h3) {
+    margin-top: clamp(8px, 1.6svh, 20px);
+    gap: 4px;
+    font-size: 18px;
+  }
+  .cartes h3 {
+    margin-bottom: 8px;
+  }
+  .cartes > :not(h3) {
+    min-height: clamp(44px, 6.2svh, 70px);
+    padding: 0 16px;
+    font-size: 16px;
+  }
+  .cartes > * + :not(h3) {
+    margin-top: 4px;
+  }
+  .orbite {
+    width: auto;
+    aspect-ratio: auto;
+    container-type: normal;
+  }
+  .orbite h3 {
+    display: block;
+    padding: 12px 18px;
+    border-radius: 14px;
+    font-size: 26px;
+  }
+  .orbite :is(h3, ul, li) {
+    position: static;
+  }
+  .orbite ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+  }
+  .orbite li {
+    width: auto;
+    height: auto;
+    padding: 7px 11px;
+    border: 1px solid var(--line);
+    border-radius: 30px;
+    font-size: 13px;
+    transform: none;
+  }
+  .orbite li::before {
+    content: none;
+  }
+  .orbite .gauche span {
+    transform: none;
+  }
+  .recit .orbite ul {
+    animation: none;
+  }
+  .nombre {
+    margin-top: 8px;
+    font-size: 16px;
+  }
+  .nombre strong {
+    font-size: 50px;
+  }
+  .mois li {
+    margin-top: clamp(7px, 1.1svh, 14px);
+    font-size: 14px;
+  }
+  .mois i {
+    height: clamp(9px, 1.4svh, 16px);
+  }
+  .image canvas {
+    height: min(35svh, 400px);
+  }
+  .bilan #partager {
+    border: 0;
+    padding: 0 8px;
+  }
+  .long {
+    display: none;
+  }
+  #commandes {
+    display: grid;
+    grid-template-columns: 1fr auto repeat(3, 44px);
+    align-content: start;
+    gap: 0 6px;
+    height: auto;
+    min-height: var(--bas);
+    padding-bottom: 10px;
+  }
+  .etapes {
+    grid-row: 1;
+    grid-column: 1/-1;
+    margin: 0 -3px;
+  }
+  .etapes a {
+    height: 26px;
+  }
+  .etapes span {
+    height: 4px;
+  }
+  #commandes .sommaire {
+    justify-self: start;
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+  }
+  .entete {
+    padding: 18px 10px 8px 20px;
+  }
+  .corps {
+    padding: 4px 20px 22px;
+  }
+}
+@media (max-width: 370px) {
+  .bilan .niveaux button {
+    gap: 7px;
+    padding: 0 9px;
+    font-size: 13px;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+  }
+  .mois h3 {
+    font-size: 15px;
+  }
+  .cle {
+    margin-left: 6px;
+  }
+}
+/* Téléphone peu haut : le bouton de la couverture doit rester visible. */
+@media (max-width: 760px) and (max-height: 720px) {
+  #couverture {
+    gap: 8px;
+  }
+  #couverture .traits {
+    width: 27svh;
+  }
+  #couverture h2 {
+    font-size: 46px;
+  }
+  .bilan #couverture .action {
+    margin-top: 10px;
+  }
+}
+
+@media print {
+  body.bilan[class] {
+    --fond: #ffffff;
+    --encre: #0e1530;
+    --faible: #4b66d6;
+    --annee: #173ca6;
+    --avant: #8d9fd8;
+    --bas: 0px;
+    print-color-adjust: exact;
+  }
+  .bilan .scene,
+  .bilan .scene[hidden] {
+    display: grid;
+    min-height: 0;
+    padding: 8mm 0;
+    break-inside: avoid;
+  }
+  .bilan .volets > [hidden] {
+    display: block;
+  }
+  .bilan .volets > * + * {
+    margin-top: 6mm;
+  }
+  #delais .volets {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5mm;
+  }
+  #delais .cadran {
+    margin-top: 0;
+    break-inside: avoid;
+  }
+  #delais .cadran svg {
+    width: 100%;
+  }
+  /* Une scène cachée rejoue son animation à l'impression : ses barres sortaient vides. */
+  body.bilan .scene * {
+    animation: none;
+  }
+  .bilan :is(.outils, .choix, .suite, .action, .image, #commandes, dialog) {
+    display: none;
+  }
+}
