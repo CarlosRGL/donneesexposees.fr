@@ -2,7 +2,7 @@
 
 Le code et les fiches de [donneesexposees.fr](https://donneesexposees.fr), un registre des fuites de données personnelles en France. Chaque fiche donne la date, les données citées, les gestes à faire et les sources.
 
-L'interface est adaptée de [brechas.es](https://brechas.es/), le registre espagnol de Miguel Ángel Durán (midudev).
+Le site est réalisé par [Carlos RGL](https://www.carlosrgl.com/fr). L'interface est adaptée de [brechas.es](https://brechas.es/), le registre espagnol de Miguel Ángel Durán (midudev).
 
 ## Lancer le site
 
