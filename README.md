@@ -41,7 +41,7 @@ Ouvrez un ticket ou une pull request sur `data/approved.json`, avec un lien vers
 
 Un incident entre au registre s'il touche des personnes en France et si l'organisme ou une autorité le confirme. La [méthode](https://donneesexposees.fr/methode/) détaille ces règles. N'envoyez jamais de fichier issu d'une fuite, ni de lien vers un tel fichier ou un forum de revente.
 
-Les fiches sont préparées par un agent d'intelligence artificielle à partir des sources citées, puis validées par Carlos RGL. Ce travail se fait dans un dépôt privé, recopié ici : une contribution acceptée y est reportée à la main, puis paraît sur le site.
+Les fiches sont préparées par un agent d'intelligence artificielle à partir des sources citées, puis validées par l'équipe de Données exposées. Ce travail se fait dans un dépôt privé, recopié ici : une contribution acceptée y est reportée à la main, puis paraît sur le site.
 
 ### Format d'une fiche
 

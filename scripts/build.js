@@ -29,6 +29,7 @@ import {
   received,
   offline,
   editor,
+  team,
 } from "./pages.js";
 import { review, traced, PATH as REVIEW, YEAR } from "./bilan.js";
 import { flaws, PATH as FLAWS } from "./failles.js";
@@ -550,7 +551,7 @@ Avant de citer le registre :
 - La date d’une fiche est en général celle où l’incident a été rendu public.
 - Une fiche ne prouve pas que les données d’une personne ont été touchées.
 - Les statistiques nationales comptent les notifications reçues par la CNIL. Un même incident peut en produire plusieurs.
-- Un agent d’intelligence artificielle prépare les fiches et les guides à partir des sources citées. ${editor.name} les valide avant leur publication.
+- Un agent d’intelligence artificielle prépare les fiches et les guides à partir des sources citées. ${team} les valide avant leur publication.
 
 ## Pages principales
 

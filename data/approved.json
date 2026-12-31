@@ -253,22 +253,28 @@
   {
     "id": "ccijp-2026",
     "name": "Commission de la carte de presse (CCIJP)",
-    "title": "Vol de données sur 156 839 comptes de la plateforme",
+    "title": "Données volées sur 156 839 comptes, puis publiées sur l’internet grand public",
     "date": "2026-12-21",
     "published": "2026-12-28",
     "sector": "Presse",
+    "entry": "compte",
     "tags": [
       "Identité",
+      "Date de naissance",
       "Adresse e-mail",
       "Adresse postale",
       "Téléphone",
-      "Photos"
+      "Photos",
+      "Données professionnelles"
     ],
     "urls": [
-      "https://www.dhnet.be/dernieres-depeches/2026/12/23/france-157000-personnes-concernees-par-la-cyberattaque-de-la-commission-carte-de-presse-WPBT354P7ZBVJE6FZJZUSGANLA/",
-      "https://www.generation-nt.com/actualites/donnees-carte-presse-journalistes-exposees-2086527"
+      "https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/",
+      "https://ccijp.fr/vol-de-donnees-precautions-et-consignes-de-securite/",
+      "https://ccijp.fr/vol-de-donnees-la-commission-de-la-carte-didentite-des-journalistes-salue-la-rapidite-des-investigations-et-renouvelle-son-appel-a-la-vigilance/",
+      "https://www.franceinfo.fr/internet/securite-sur-internet/on-merite-de-la-reconnaissance-les-donnees-personnelles-des-journalistes-publiees-sur-internet-par-un-groupe-qui-veut-se-faire-connaitre_8110703.html",
+      "https://www.franceinfo.fr/economie/medias/cela-me-met-en-danger-reel-pourquoi-le-vol-de-donnees-de-la-commission-de-la-carte-de-presse-inquiete-de-nombreux-journalistes_8341526.html"
     ],
-    "note": "Selon la Commission, **156 839 comptes** sont concernés : toutes les personnes disposant d’un espace personnel sur sa plateforme, titulaires ou non de la carte de presse, et des journalistes retraités.\n\nL’identité, les coordonnées personnelles et des photographies ont été dérobées, mais **pas les données bancaires**."
+    "note": "Selon la Commission, **156 839 comptes** sont concernés : toutes les personnes disposant d’un espace personnel sur sa plateforme, titulaires ou non de la carte de presse, et des journalistes retraités. Le pirate est entré par un profil piraté, puis une faille lui a ouvert les autres comptes.\n\nL’identité, les coordonnées personnelles et des photographies ont été dérobées, ainsi que les coordonnées professionnelles des comptes d’employeurs, mais **pas les données bancaires**. Franceinfo cite aussi la date de naissance.\n\n**Ces données sont sur l’internet grand public depuis le 30 décembre 2026**, rapporte franceinfo. Elles n’étaient jusque-là publiées que sur le darkweb.\n\nLes journalistes qui ont besoin d’une protection peuvent demander à leur rédaction de contacter la Commission. Les pigistes peuvent l’appeler directement. En cas de menace immédiate, elle demande de composer le 17 ou le 112.\n\nUn homme de 19 ans, soupçonné d’avoir diffusé la base le 21 décembre, est convoqué devant le tribunal de Paris le 11 février 2027."
   },
   {
     "id": "fulli-2026",
