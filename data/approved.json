@@ -13865,5 +13865,23 @@
       "https://www.cyberattaque.org/cyberattaque-des-ministeres-sociaux-les-donnees-des-francais-les-plus-precaires-compromises-sur-domifa/"
     ],
     "note": "Le cabinet de la ministre de la Santé a confirmé à franceinfo, le 11 décembre 2026, **une cyberattaque détectée le 6 décembre**. Elle touche une plateforme d’hébergement utilisée par quelques applications des deux ministères. Il n’a pas dit lesquelles.\n\nIl n’a pas répondu sur une éventuelle fuite. **Aucun vol n’avait été revendiqué** au 12 décembre, selon le ministère de la Santé, cité par l’AFP, et les services essentiels fonctionnaient. Une enquête menée avec l’Anssi doit identifier les données concernées.\n\nDomiFa, un service des mêmes ministères, a découvert un problème de sécurité le même jour et a sa propre fiche. Le lien entre les deux n’est pas confirmé officiellement, selon Cyberattaque.org."
+  },
+  {
+    "id": "ants-2026-12",
+    "name": "France Titres (ANTS)",
+    "title": "Intrusion dans le système des demandes de permis de conduire, service suspendu",
+    "date": "2026-12-31",
+    "published": "2026-12-31",
+    "recheck": "2027-01-06",
+    "sector": "Administration",
+    "tags": [
+      "Données non précisées"
+    ],
+    "urls": [
+      "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-traitement-des-permis-de-conduire-suspendu-apres-une-suspicion-de-cyberattaque_8351030.html",
+      "https://www.ici.fr/infos/faits-divers-justice/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-apres-une-intrusion-6626586",
+      "https://www.boursorama.com/actualite-economique/actualites/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nunez-9d9b084714e4bea19626417829207c2b"
+    ],
+    "note": "Le ministre de l’Intérieur, Laurent Nuñez, a annoncé le 31 décembre 2026 **une intrusion dans le système qui gère les demandes de permis de conduire**. Elle a été détectée dans la nuit du 29 au 30 décembre, selon ICI.\n\nLe service est suspendu depuis le 30 décembre au soir, le temps des vérifications. Elles doivent notamment dire si l’intrusion était malveillante. Aucune date de réouverture n’a été annoncée.\n\n**Aucun vol de données n’a été découvert** à ce stade, selon le ministre. La fuite d’avril, sur le portail de France Titres, a sa propre fiche."
   }
 ]
