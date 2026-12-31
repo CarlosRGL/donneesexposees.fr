@@ -25,7 +25,8 @@ Pendant que le serveur tourne, `npm test` vérifie les pages, le formulaire et l
 | `scripts/build.js` | Génère le site dans `dist/` et refuse une fiche invalide |
 | `scripts/server.js` | Sert le site, reçoit le formulaire de contact et lance la collecte |
 | `scripts/collect.py` | Relève les flux de presse et les données de la CNIL, de SansTrace et de la base européenne des vulnérabilités |
-| `scripts/pages.js`, `guides.js`, `bilan.js`, `failles.js`, `presse.js` | Les textes et les pages |
+| `scripts/mcp.js` | Le serveur MCP, à l'adresse `/mcp`, pour interroger le registre depuis un assistant |
+| `scripts/pages.js`, `guides.js`, `bilan.js`, `failles.js`, `presse.js`, `connecter.js` | Les textes et les pages |
 | `public/` | Le style, les scripts du navigateur, les polices et les images |
 
 Quelques éléments du site n'y sont pas :
@@ -73,7 +74,7 @@ Champs facultatifs :
 - `via` : à la place de `provider`, l'`id` de la fiche du prestataire.
 - `start` et `known` : le début de l'intrusion et le jour où l'organisme l'a découverte.
 - `entry` : par où le pirate est entré, `faille`, `compte`, `code` ou `tromperie`.
-- `recheck` : fiche « À confirmer », avec le jour de la prochaine vérification.
+- `recheck` : fiche « À confirmer », avec le jour où sa note sera reprise, même sans fait nouveau.
 - `noindex` : `true` si la note répète celle d'une autre fiche.
 
 ## Signaler une faille de sécurité
@@ -91,7 +92,7 @@ docker build -t registre .
 docker run -p 8080:8080 -v registre:/state -e SITE_URL=https://exemple.fr -e SITE_NAME="Mon registre" registre
 ```
 
-Placez le conteneur derrière un proxy qui gère HTTPS et ajoute l'adresse du visiteur à la fin de `X-Forwarded-For` : le formulaire s'en sert pour limiter les envois.
+Placez le conteneur derrière un proxy qui gère HTTPS et ajoute l'adresse du visiteur à la fin de `X-Forwarded-For` : le formulaire et le serveur MCP s'en servent pour limiter les envois.
 
 | Variable | Effet |
 |---|---|

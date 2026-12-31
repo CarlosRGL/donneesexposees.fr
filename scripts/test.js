@@ -1011,6 +1011,23 @@ try {
     });
     assert.equal(await p.locator("nav [aria-current]").count(), 1);
     await fit();
+    // Connecter votre IA : chaque bouton copie le texte de son cadre, et l'adresse est celle du serveur MCP.
+    await menu('nav a[href="/connecter/"]');
+    await p.waitForSelector(".connecter");
+    await fit();
+    await p.click(".adresse [data-copy] >> nth=0");
+    await said("Copié");
+    assert.equal(
+      await p.evaluate(() => navigator.clipboard.readText()),
+      new URL("/mcp", await p.locator('[rel="canonical"]').getAttribute("href"))
+        .href,
+    );
+    await p.click(".programme >> nth=0");
+    await p.click(".programme[open] [data-copy]");
+    await p.waitForFunction(async () =>
+      (await navigator.clipboard.readText()).startsWith("claude mcp add "),
+    );
+    await fit();
     await menu('nav a[href="/methode/"]');
     await p.waitForSelector("article");
     // Bilan : un trait par fiche de l'année, et les mêmes totaux dans la légende.
@@ -1222,6 +1239,7 @@ try {
       "/mentions-legales/",
       "/presse/",
       "/contact/",
+      "/connecter/",
       "/fuites/",
       "/hors-ligne/",
       "/fuites/" + slug(rows.find((r) => r.id === "alwaysdata-2026")) + "/",
@@ -1235,6 +1253,20 @@ try {
       });
       assert.deepEqual(await p.evaluate(faint), [], colorScheme + " " + path);
     }
+    // Tout le menu tient dans la fenêtre d'un ordinateur portable, bouton « Installer l'app » compris.
+    await p.setViewportSize({ width: 1280, height: 800 });
+    assert.ok(
+      await p.evaluate(() => {
+        const install = document.querySelector("#installer"),
+          header = document.querySelector("header");
+        install.hidden = false;
+        const fits = header.scrollHeight <= header.clientHeight;
+        install.hidden = true;
+        return fits;
+      }),
+      "menu à 1280 × 800",
+    );
+    await p.setViewportSize({ width: 1280, height: 720 });
     // Le bouton prend l'autre thème, sur toutes les pages, puis rend la main à l'appareil.
     const theme = () =>
         p.evaluate(() => ({
@@ -1317,6 +1349,16 @@ try {
   );
   await plain.goto("http://127.0.0.1:4321/failles/");
   await plain.click(".chiffres summary");
+  assert.ok(
+    await plain.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  );
+  // Les adresses à copier se lisent et se sélectionnent, sans bouton.
+  await plain.goto("http://127.0.0.1:4321/connecter/");
+  assert.equal(await plain.locator(".adresse pre:visible").count(), 3);
+  assert.equal(await plain.locator("[data-copy]:visible").count(), 0);
+  assert.deepEqual(await plain.evaluate(faint), []);
   assert.ok(
     await plain.evaluate(
       () => document.documentElement.scrollWidth <= innerWidth,

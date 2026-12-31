@@ -9,6 +9,7 @@ import { brotliCompress, constants, gzip } from "node:zlib";
 import { fill, prefill, purge, receive } from "./contact.js";
 import { flaws, PATH as FLAWS } from "./failles.js";
 import { schedule } from "./indexnow.js";
+import { mcp, PATH as MCP } from "./mcp.js";
 import { visit } from "./visites.js";
 const {
   HOST = "127.0.0.1",
@@ -177,6 +178,7 @@ const server = createServer(async (req, res) => {
   try {
     const url = new URL(req.url, "http://localhost");
     path = url.pathname;
+    if (path === MCP) return await mcp(req, res);
     if (req.method === "POST" && path === "/contact/")
       return await contact(req, res);
     if (req.method === "POST" && path === "/visite") {

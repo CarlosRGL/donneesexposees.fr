@@ -33,6 +33,8 @@ import {
 import { review, traced, PATH as REVIEW, YEAR } from "./bilan.js";
 import { flaws, PATH as FLAWS } from "./failles.js";
 import { press, csv, CSV } from "./presse.js";
+import { connect, PATH as CONNECT } from "./connecter.js";
+import { PATH as MCP } from "./mcp.js";
 import { footer } from "./pied.js";
 import { KEY } from "./indexnow.js";
 import { guides, guidesIndex, guidePage, matching, CHECKED } from "./guides.js";
@@ -80,7 +82,7 @@ if (loose.length)
   throw Error(
     "Champ via ou provider invalide : " + loose.map((x) => x.id).join(", "),
   );
-// `recheck`, le jour de la prochaine vérification, marque une fiche à confirmer : aucune donnée n'est établie.
+// `recheck`, le jour où reprendre la note, marque une fiche à confirmer : aucune donnée n'est établie.
 const unsure = rows.filter(
   ({ recheck, published, tags }) =>
     recheck !== undefined &&
@@ -409,6 +411,7 @@ page("/presse/", {
   ...branded(press(rows, json("cnil"), Buffer.byteLength(sheet))),
   modified: latest(rows),
 });
+page(CONNECT, branded(connect(base + MCP, base + CONNECT)));
 page("/contact/envoye/", branded(received));
 page("/hors-ligne/", branded(offline));
 // Le service worker garde la page « Connexion impossible » avec ses styles, ses polices et theme.js.
@@ -574,6 +577,7 @@ ${links(
 
 - [Flux RSS](${base}/rss.xml): toutes les fiches, de la plus récente à la plus ancienne.
 - [Plan du site](${base}/sitemap.xml): toutes les adresses, avec leur date de modification.
+- [Serveur MCP](${base}${CONNECT}): le registre à interroger depuis un assistant, à l’adresse ${base}${MCP} (Streamable HTTP, sans authentification).
 - [Tableau des fuites](${base}${CSV}): les fiches et leurs sources, au format CSV, sous licence CC BY 4.0.
 ${links(["/presse/", "/mentions-legales/", "/contact/"])}
 `,

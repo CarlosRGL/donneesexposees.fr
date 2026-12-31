@@ -1347,6 +1347,125 @@ article .secondaire:hover {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+/* Connecter votre IA, d'après la page de brechas.es (MIT). */
+.copie {
+  display: grid;
+  gap: 10px;
+  margin: 10px 0 14px;
+}
+.copie pre {
+  margin: 0;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--fond);
+  font:
+    400 14px/1.6 ui-monospace,
+    monospace;
+  letter-spacing: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.copie.message pre {
+  padding: 18px;
+  font: 400 15px/1.55 var(--sans);
+}
+.demande .copie {
+  margin-bottom: 0;
+}
+.copie button {
+  justify-self: start;
+  justify-content: center;
+}
+/* Sans JavaScript, rien ne copie. */
+:root:not([data-theme]) .copie button {
+  display: none;
+}
+.connecter code {
+  font:
+    400 0.92em ui-monospace,
+    monospace;
+}
+.assistant {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.connecter .etapes li:last-child {
+  margin-bottom: 0;
+}
+.programmes {
+  border-top: 1px solid var(--line);
+}
+article .programme {
+  padding: 0;
+  border-width: 0 0 1px;
+  border-radius: 0;
+  background: none;
+}
+.programme[open] {
+  padding-bottom: 16px;
+}
+.programme summary {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 60px;
+  color: var(--encre);
+  font-size: 16px;
+  list-style: none;
+}
+.programme summary::-webkit-details-marker {
+  display: none;
+}
+.programme summary::after {
+  content: "";
+  width: 19px;
+  height: 19px;
+  margin-left: auto;
+  background: var(--discret);
+  clip-path: polygon(22% 34%, 28% 28%, 50% 50%, 72% 28%, 78% 34%, 50% 62%);
+}
+.programme[open] summary::after {
+  rotate: 180deg;
+}
+.programme .marque {
+  width: 36px;
+  height: 36px;
+  padding: 7px;
+  border-radius: 9px;
+}
+.marque.neutre {
+  fill: none;
+  stroke: #19191b;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.programme p {
+  margin: 0;
+}
+article .questions {
+  display: grid;
+  justify-items: end;
+  gap: 10px;
+  margin: 20px 0;
+  padding: 0;
+  list-style: none;
+}
+.questions li {
+  margin: 0;
+  padding: 11px 18px;
+  border-radius: 18px 18px 4px;
+  background: var(--relief);
+  font: 400 16px/1.45 var(--sans);
+  letter-spacing: -0.01em;
+}
+@media (min-width: 601px) {
+  .adresse {
+    grid-template-columns: 1fr auto;
+  }
+}
 .sources li {
   margin-bottom: 6px;
 }

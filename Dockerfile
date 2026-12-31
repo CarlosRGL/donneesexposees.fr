@@ -3,8 +3,8 @@ RUN apk add --no-cache python3 ca-certificates
 WORKDIR /app
 COPY package.json ./
 COPY public/ public/
-COPY scripts/build.js scripts/pages.js scripts/guides.js scripts/bilan.js scripts/failles.js scripts/presse.js scripts/pied.js scripts/contact.js scripts/alerte.js scripts/visites.js scripts/indexnow.js scripts/server.js scripts/collect.py scripts/
-COPY data/approved.json data/organismes.json data/cnil.json data/cnil-stats.json data/sanctions.json data/failles.json data/failles-2026.json data/logiciels.json data/
+COPY scripts/build.js scripts/pages.js scripts/guides.js scripts/bilan.js scripts/failles.js scripts/presse.js scripts/pied.js scripts/contact.js scripts/alerte.js scripts/visites.js scripts/indexnow.js scripts/connecter.js scripts/mcp.js scripts/server.js scripts/collect.py scripts/
+COPY data/approved.json data/organismes.json data/cnil.json data/cnil-stats.json data/sanctions.json data/failles.json data/failles-2026.json data/logiciels.json data/assistants.json data/
 RUN mkdir -p /state /app/dist && chown node:node /state /app/dist
 USER node
 # SITE_URL est à donner au lancement : l'adresse du site, en https.

@@ -61,8 +61,8 @@ export function purge(dir, now = Date.now()) {
   save(dir, JSON.stringify(recent(load(dir), now), null, 1));
 }
 
-/** Les champs envoyés, ou `null` s'ils dépassent la taille admise. */
-export async function body(req, max = MAX_BODY) {
+/** Le texte envoyé, ou `null` s'il dépasse la taille admise. */
+export async function read(req, max) {
   const chunks = [];
   let size = 0;
   for await (const chunk of req) {
@@ -70,7 +70,12 @@ export async function body(req, max = MAX_BODY) {
     if (size > max) return null;
     chunks.push(chunk);
   }
-  return new URLSearchParams(Buffer.concat(chunks).toString());
+  return Buffer.concat(chunks).toString();
+}
+/** Les champs d'un formulaire, ou `null` s'ils dépassent la taille admise. */
+export async function body(req, max = MAX_BODY) {
+  const text = await read(req, max);
+  return text === null ? null : new URLSearchParams(text);
 }
 
 // Traefik ajoute l'adresse du visiteur en dernier.

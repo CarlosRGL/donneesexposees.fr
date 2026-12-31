@@ -13,7 +13,7 @@
   "homepage": "https://donneesexposees.fr",
   "license": "MIT",
   "scripts": {
-    "test": "node scripts/test_contact.js && node scripts/test_indexnow.js && node scripts/test_failles.js && node scripts/test.js",
+    "test": "node scripts/test_contact.js && node scripts/test_indexnow.js && node scripts/test_failles.js && node scripts/test_mcp.js && node scripts/test.js",
     "dev": "node scripts/server.js",
     "build": "node scripts/build.js",
     "collect": "python3 scripts/collect.py",

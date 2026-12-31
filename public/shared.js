@@ -86,7 +86,7 @@ export const labels = (x) =>
 export const pictogram = (name) =>
   `<svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-${name}"/></svg>`;
 // Une fiche « À confirmer » : l'attaque est établie, pas le vol de données. Son champ `recheck` donne le
-// jour de la prochaine vérification, pour la veille : il ne s'affiche pas. Elle ne compte dans aucun chiffre du registre.
+// jour où reprendre sa note, pour la veille : il ne s'affiche pas. Elle ne compte dans aucun chiffre du registre.
 export const confirmed = (x) => !x.recheck;
 /** Nombre de fiches confirmées, ou d'organismes qui en ont une. */
 export const count = (list) =>

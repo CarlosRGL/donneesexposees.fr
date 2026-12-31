@@ -84,19 +84,23 @@ document.addEventListener("click", (e) => {
 document.addEventListener("click", async (e) => {
   const b = e.target.closest("[data-copy]");
   if (!b) return;
-  const box = b.closest(".courrier"),
-    text = box.querySelector("pre");
+  // Un courrier, qui se déplie, ou une adresse et une commande de la page « Connecter votre IA ».
+  const box = b.closest(".courrier, .copie"),
+    text = box.querySelector("pre"),
+    folded = box.querySelector("details"),
+    done = folded ? "Courrier copié" : "Copié";
   // Gardé dans l'attribut : un second clic trouverait déjà « Courrier copié » dans le bouton.
   b.dataset.copy ||= b.textContent;
+  b.style.minWidth = b.offsetWidth + "px";
   try {
     await navigator.clipboard.writeText(text.textContent);
-    b.textContent = "✓ Courrier copié";
-    announce("Courrier copié");
+    b.textContent = "✓ " + done;
+    announce(done);
   } catch {
-    box.querySelector("details").open = true;
+    if (folded) folded.open = true;
     getSelection().selectAllChildren(text);
     b.textContent = "Texte sélectionné, à copier";
-    announce("La copie a échoué. Le texte du courrier est sélectionné.");
+    announce("La copie a échoué. Le texte est sélectionné.");
   }
   setTimeout(() => (b.textContent = b.dataset.copy), 3000);
 });

@@ -2,6 +2,7 @@
 // celles que le menu n'a pas.
 import { esc, link } from "../public/shared.js";
 import { PATH as REVIEW, YEAR } from "./bilan.js";
+import { PATH as CONNECT } from "./connecter.js";
 import { PATH as FLAWS } from "./failles.js";
 
 // Le dépôt public. Le menu (public/index.html) porte la même adresse.
@@ -27,6 +28,7 @@ export const sections = [
     [
       ["Guides", "/guides/"],
       ["Mes services", "/#suivi"],
+      ["Connecter votre IA", CONNECT],
       ["Flux RSS", "/rss.xml"],
     ],
   ],

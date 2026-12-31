@@ -10,6 +10,7 @@ La licence MIT du dépôt couvre le code. Les fichiers de ce dossier ont chacun 
 | `sanctions.json` | Extrait adapté de l'observatoire de [SansTrace](https://sanstrace.fr/observatoire/), d'après la CNIL et Légifrance | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr), SansTrace |
 | `failles.json`, `failles-2026.json` | Nombres tirés de la [base européenne des vulnérabilités](https://euvd.enisa.europa.eu/) | Réutilisation permise par l'[ENISA](https://www.enisa.europa.eu/about-enisa/legal-notice) si la source est citée |
 | `logiciels.json` | Noms de logiciels, recherches dans la base européenne et logos de [Simple Icons](https://simpleicons.org/) | CC0 pour les logos, MIT pour le reste |
+| `assistants.json` | Noms d'assistants et d'éditeurs de code, avec leurs logos de [Simple Icons](https://simpleicons.org/) | CC0 pour les logos, MIT pour le reste |
 
 ## Citer les fiches
 

@@ -13,9 +13,10 @@
     "urls": [
       "https://actu.orange.fr/france/le-site-de-l-assemblee-nationale-debranche-apres-une-cyberattaque-CNT000002ujPOj.html",
       "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-447444",
-      "https://www.cyberattaque.org/cyberattaque-assemblee-nationale-et-le-site-des-legislatives-a-leur-tour-pirates/"
+      "https://www.cyberattaque.org/cyberattaque-assemblee-nationale-et-le-site-des-legislatives-a-leur-tour-pirates/",
+      "https://fuitesinfos.fr/article/2026-12-30-assemblee-nationale"
     ],
-    "note": "Selon l’AFP, le site de l’Assemblée nationale a affiché **la page d’un pirate pendant plusieurs heures** dans la nuit du 29 au 30 décembre 2026, puis il a été mis en maintenance. Celui des élections législatives a subi la même attaque.\n\nUn pirate affirme avoir copié plusieurs bases de données de ces sites. Cyberattaque.org dit avoir vu des données de visiteurs et de comptes d’utilisateurs dans un extrait, sans pouvoir confirmer le volume annoncé.\n\nLe 30 décembre, LCP écrivait qu’**aucun vol de données personnelles** concernant les députés, leurs collaborateurs ou les agents **n’avait été confirmé**."
+    "note": "Selon l’AFP, le site de l’Assemblée nationale a affiché **la page d’un pirate pendant plusieurs heures** dans la nuit du 29 au 30 décembre 2026, puis il a été mis en maintenance. Celui des élections législatives a subi la même attaque.\n\nUn pirate a mis en vente des bases qu’il dit avoir copiées sur ces sites. Fuites Infos dit avoir vu, dans un extrait, des adresses e-mail de comptes avec leur mot de passe protégé, ainsi que l’identité et la date de naissance de visiteurs et d’invités.\n\n**L’Assemblée n’avait confirmé aucun vol de données** au 30 décembre. Selon sa présidente, ses services cherchent « l’origine, la nature et l’étendue » de l’attaque, et une plainte suivra. Le parquet de Paris a ouvert une enquête, confiée à l’Office anti-cybercriminalité."
   },
   {
     "id": "amendes-gouv-2026",
@@ -30,12 +31,13 @@
       "Historique de transactions"
     ],
     "urls": [
+      "https://www.bfmtv.com/tech/actualites/cybersecurite/aucune-donnee-personnelle-des-usagers-n-a-ete-compromise-le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-ses-portes-apres-une-suspicion-de-cyberattaque_AD-202612300375.html",
       "https://www.numerama.com/cyberguerre/2408395-pas-de-repit-pour-les-pv-malgre-le-piratage-du-site-des-amendes-et-limpossibilite-de-payer-en-ligne-la-majoration-court-toujours.html",
       "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/touche-par-une-cyberattaque-le-site-de-paiement-des-contraventions-est-a-l-arret_8344352.html",
       "https://www.ici.fr/infos/faits-divers-justice/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-l-acces-au-site-suspendu-5305568",
       "https://www.clubic.com/actualite-645763-le-paiement-en-ligne-des-amendes-est-suspendu-apres-la-fuite-de-2-7-millions-de-pv-et-le-delai-pour-payer-est-plus-court-de-15-jours-par-cheque.html"
     ],
-    "note": "Un pirate a publié le 24 décembre 2026 des fichiers attribués au site de paiement des amendes, suspendu depuis.\n\nSelon le parquet de Paris, l’ANSSI a confirmé la compromission. D’après le ministère de l’Intérieur, la fuite viendrait d’un prestataire de l’ANTAI et porte sur des références et montants d’amendes, des numéros de carte bancaire partiels et leur date d’expiration, mais sur **« aucune donnée personnelle »**.\n\nLe site FrenchBreaches a compté 2,7 millions d’amendes ; le nombre de personnes n’est pas connu."
+    "note": "Un pirate a publié le 24 décembre 2026 des fichiers attribués au site de paiement des amendes, aussitôt suspendu.\n\nSelon le parquet de Paris, l’ANSSI a confirmé la compromission. D’après le ministère de l’Intérieur, la fuite viendrait d’un prestataire de l’ANTAI et porte sur des références et montants d’amendes, des numéros de carte bancaire partiels et leur date d’expiration, mais sur **« aucune donnée personnelle »**.\n\nLe paiement en ligne a rouvert le 30 décembre. Selon le ministère, les informations touchées sont celles des quittances, sans nom, adresse, immatriculation ni numéro de carte complet. Les usagers dont l’échéance tombait pendant la coupure ont 12 jours de plus pour payer.\n\nLe site FrenchBreaches a compté 2,7 millions d’amendes ; le nombre de personnes n’est pas connu."
   },
   {
     "id": "heymondo-2026",
@@ -3796,13 +3798,17 @@
     "urls": [
       "https://bonjourlafuite.eu.org/#Les%20Saisies-2026-12-01",
       "https://bonjourlafuite.eu.org/#La%20Clusaz-2026-12-01",
-      "https://www.leto.legal/news/e-liberty-cyberattaque-sauvegarde-forfaits-ski-saisies-clusaz-contamines-2026"
+      "https://www.leto.legal/news/e-liberty-cyberattaque-sauvegarde-forfaits-ski-saisies-clusaz-contamines-2026",
+      "https://bonjourlafuite.eu.org/#Semval-2026-12-02",
+      "https://www.dpo-partage.fr/fuite-donnees-les-orres-e-liberty-que-faire/"
     ],
-    "note": "Dans leurs messages, reproduits par Bonjour la fuite, Les Saisies et La Clusaz signalent **une cyberattaque chez e-Liberty**, qui gère leur vente en ligne de forfaits, dans la nuit du 1er au 2 décembre 2026.\n\nNom, coordonnées, commandes et numéros de forfaits ont pu être copiés ; Les Saisies ajoute les dates de naissance. Selon Leto, Les Contamines-Montjoie ont aussi prévenu leurs clients, et les trois stations **écartent les données bancaires**.",
+    "note": "Dans leurs messages, reproduits par Bonjour la fuite, Les Saisies et La Clusaz signalent **une cyberattaque chez e-Liberty**, qui gère leur vente en ligne de forfaits, dans la nuit du 1er au 2 décembre 2026.\n\nNom, coordonnées, commandes et numéros de forfaits ont pu être copiés ; Les Saisies ajoute les dates de naissance. Les Contamines-Montjoie, selon Leto, et Les Orres, selon DPO Partage, ont aussi prévenu leurs clients.\n\nSemval, qui exploite le domaine de Valmeinier, décrit les mêmes faits sans nommer e-Liberty, dont le logo figure sur son site de vente. Toutes ces stations **écartent les données bancaires**.",
     "also": [
       "La Clusaz",
       "Les Contamines-Montjoie",
-      "Les Saisies"
+      "Les Orres",
+      "Les Saisies",
+      "Semval (Valmeinier)"
     ]
   },
   {
@@ -8617,19 +8623,25 @@
     "id": "ultra-premium-direct-2026-12",
     "name": "Ultra Premium Direct",
     "title": "E-mails de clients exposés après un accès à un outil interne",
-    "date": "2026-12-17",
+    "date": "2026-12-16",
     "known": "2026-12-07",
     "published": "2026-12-28",
     "sector": "Animaux",
     "tags": [
-      "Adresse e-mail"
+      "Adresse e-mail",
+      "Identité",
+      "Adresse postale",
+      "Téléphone",
+      "Date de naissance",
+      "IBAN"
     ],
     "urls": [
+      "https://help.ultrapremiumdirect.com/hc/fr/articles/41499846677789-Informations-concernant-un-incident-de-s%C3%A9curit%C3%A9",
       "https://bonjourlafuite.eu.org/#Ultra%20Premium%20Direct-2026-12-07",
       "https://www.leto.legal/news/ultra-premium-direct-deuxieme-fuite-donnees-clients-outil-interne-2026",
       "https://www.cyberattaque.org/ultra-premium-direct-deuxieme-fuite-de-donnees-clients-en-moins-de-quatre-mois/"
     ],
-    "note": "Dans un message à ses clients, reproduit par Bonjour la fuite, ce vendeur d’aliments pour chiens et chats signale **un accès non autorisé à un outil interne**, détecté le 7 décembre 2026.\n\nIl n’y mentionne que l’adresse e-mail du destinataire. D’après Cyberattaque.org, la liste pourrait varier selon les clients et inclure le nom, le téléphone, l’adresse, la date de naissance et, pour très peu d’entre eux, l’IBAN. La fuite d’août a sa propre fiche."
+    "note": "Dans un message à ses clients, reproduit par Bonjour la fuite, ce vendeur d’aliments pour chiens et chats signale **un accès non autorisé à un outil interne**, détecté le 7 décembre 2026.\n\nPour la grande majorité des clients, seul l’e-mail a été exposé, d’après son site d’aide. Pour d’autres, prévenus un par un, s’y ajoutent le nom, le téléphone, l’adresse postale ou la date de naissance et, pour très peu d’entre eux, l’IBAN. **Aucun mot de passe ni aucune carte bancaire** ne sont concernés, selon lui.\n\nLes fuites d’août et du 27 décembre ont leurs propres fiches."
   },
   {
     "id": "ultra-premium-direct-2026-08",
@@ -13153,6 +13165,7 @@
     "sector": "Sport",
     "tags": [
       "Identité",
+      "Civilité",
       "Date de naissance",
       "Adresse postale",
       "Adresse e-mail",
@@ -13164,10 +13177,11 @@
     ],
     "urls": [
       "https://www.neoness.fr/information-importante",
+      "https://bonjourlafuite.eu.org/#Neoness-2026-12-30",
       "https://www.bfmtv.com/tech/cybersecurite/numero-de-piece-d-identite-coordonnees-bancaires-les-donnees-des-adherents-neoness-exposees-apres-une-cyberattaque_AV-202612300281.html",
       "https://www.clubic.com/actualite-646219-cyberattaque-neoness-gravement-compromise-avec-la-fuite-d-informations-bancaires-et-de-pieces-d-identite.html"
     ],
-    "note": "La chaîne de salles de sport annonce sur son site **une cyberattaque contre sa base de données clients**.\n\nSon courriel aux adhérents, cité par BFM, mentionne :\n- nom\n- date de naissance\n- numéro de pièce d’identité\n- RIB et IBAN\n- numéro d’adhérent\n- identifiants de l’application mobile\n\nClubic ajoute les coordonnées et le mandat de prélèvement. **Aucun mot de passe, aucune carte bancaire et aucune donnée de santé** ne sont concernés, selon Neoness, qui ne dit pas combien d’adhérents le sont.\n\nKeepcool, du même groupe, a sa propre fiche."
+    "note": "La chaîne de salles de sport annonce sur son site **une cyberattaque contre sa base de données clients**.\n\nSon message aux adhérents, reproduit par Bonjour la fuite, mentionne :\n- identité, date de naissance et coordonnées\n- numéro de pièce d’identité\n- RIB, IBAN et mandat de prélèvement\n- club, numéro d’adhérent et rythme de facturation\n- identifiants liés à l’application mobile ou aux partenaires\n- dates de création et de dernière connexion du compte\n- remise ou non du certificat médical\n\n**Aucun mot de passe, aucune carte bancaire et aucune donnée de santé** ne sont concernés, selon Neoness, qui ne dit pas combien d’adhérents le sont.\n\nKeepcool, du même groupe, a sa propre fiche."
   },
   {
     "id": "keepcool-2026",
@@ -13190,10 +13204,11 @@
     ],
     "urls": [
       "https://www.keepcool.fr/information-importante",
+      "https://bonjourlafuite.eu.org/#Keepcool-2026-12-30",
       "https://www.cyberattaque.org/keepcool-les-adherents-exposes-apres-une-cyberattaque/",
       "https://www.dpo-partage.fr/keepcool-cyberattaque-confirmee-iban-adherents-verifications-entreprises/"
     ],
-    "note": "Ce réseau de salles de sport annonce sur son site **une cyberattaque contre sa base de données clients**.\n\nDans un message aux adhérents, lu par Cyberattaque.org, il cite **l’état civil, la date de naissance, les coordonnées et le numéro de pièce d’identité**. DPO Partage, qui reprend la notification publiée par FrenchBreaches, y ajoute le RIB, l’IBAN et le mandat de prélèvement.\n\nL’enseigne signale aussi **un faux site à son nom, keepcool.live**, et demande de ne rien y saisir.\n\nLe nombre d’adhérents touchés n’est pas donné. Neoness, du même groupe, a sa propre fiche."
+    "note": "Ce réseau de salles de sport annonce sur son site **une cyberattaque contre sa base de données clients**. Il a prévenu la CNIL et va porter plainte.\n\nSon message aux adhérents, reproduit par Bonjour la fuite, mentionne :\n- identité, date de naissance et coordonnées\n- numéro de pièce d’identité\n- RIB, IBAN et mandat de prélèvement\n- club, numéro d’adhérent et rythme de facturation\n- identifiants liés à l’application mobile ou aux partenaires\n- dates de création et de dernière connexion du compte\n- remise ou non du certificat médical\n\n**Ni mot de passe, ni carte bancaire, ni donnée de santé** ne sont concernés, selon lui.\n\nL’enseigne signale aussi **un faux site à son nom, keepcool.live**, et demande de ne rien y saisir.\n\nLe nombre d’adhérents touchés n’est pas donné. Neoness, du même groupe, a sa propre fiche."
   },
   {
     "id": "libertic-2026",
@@ -13342,5 +13357,238 @@
       "https://www.cyberattaque.org/cyberattaque-chez-abo-online-les-abonnes-de-magazines-jeunesse-exposes/"
     ],
     "note": "Fin décembre 2026, ce site a écrit à ses clients qu’**une cyberattaque l’avait visé à la mi-octobre**. Le message, reproduit par Bonjour la fuite, ne relève **aucune preuve d’extraction de données** mais ne l’écarte pas.\n\nIl cite le nom, les coordonnées, l’historique des commandes, les documents envoyés par le formulaire de contact et, pour certains paiements, les quatre derniers chiffres de la carte. **Les mots de passe**, qui ne sont pas stockés en clair, **devront être changés**.\n\nCyberattaque.org rapproche ce message de celui de Burda Style, du même éditeur, qui a sa propre fiche."
+  },
+  {
+    "id": "ardian-2026",
+    "name": "Ardian (capital-investissement)",
+    "short": "Ardian",
+    "title": "Contacts professionnels et e-mails peut-être consultés dans un outil interne",
+    "date": "2026-12-17",
+    "known": "2026-12-17",
+    "published": "2026-12-30",
+    "sector": "Banque",
+    "tags": [
+      "Identité",
+      "Adresse e-mail",
+      "Données professionnelles",
+      "Messages / communications"
+    ],
+    "urls": [
+      "https://www.ardian.com/gaeinjeongbo-yuchul-ganeungseongeul-annaedeulibnida",
+      "https://live.euronext.com/en/financial-news/french-investment-manager-ardian-hit-major-cybersecurity-incident",
+      "https://fr.news.yahoo.com/demande-ran%C3%A7on-enqu%C3%AAte-ouverte-l-171514189.html"
+    ],
+    "note": "Cette société d’investissement parisienne a annoncé le 17 décembre 2026 **un incident de cybersécurité « majeur »**. Trustview, sa plateforme pour les investisseurs, est devenue indisponible.\n\nDans un avis destiné aux personnes établies en Corée du Sud, elle signale un accès non autorisé à son outil de gestion de la relation client, constaté le même jour. Elle cite le nom, la fonction, les coordonnées professionnelles et des échanges par e-mail, **sans savoir encore quelles données sont touchées**.\n\nLe parquet de Paris a ouvert une enquête. Reuters n’a pas pu vérifier les volumes annoncés par les pirates, qui réclament une rançon."
+  },
+  {
+    "id": "caisse-epargne-2026",
+    "name": "Caisse d’Épargne (facturation électronique)",
+    "short": "Caisse d’Épargne",
+    "title": "Raison sociale et IBAN de clients professionnels peut-être exposés",
+    "date": "2026-12-29",
+    "published": "2026-12-30",
+    "sector": "Banque",
+    "entry": "faille",
+    "tags": [
+      "Données professionnelles",
+      "IBAN"
+    ],
+    "urls": [
+      "https://bonjourlafuite.eu.org/#Caisse%20d%E2%80%99%C3%89pargne-2026-12-29",
+      "https://www.cyberattaque.org/caisse-depargne-les-iban-de-clients-professionnels-menaces-apres-une-cyberattaque/",
+      "https://fuitesinfos.fr/article/2026-12-30-ipaidthat"
+    ],
+    "note": "Dans un message à ses clients professionnels, reproduit par Bonjour la fuite, la banque signale **un incident de sécurité** survenu le 25 décembre 2026 sur sa plateforme de facturation électronique. Le service est géré par iPaidThat, une filiale du même groupe, BPCE.\n\nLa raison sociale et l’IBAN ont potentiellement été exposés. **Identifiants, mots de passe, cartes, soldes, factures et documents comptables ne l’ont pas été**, selon la banque.\n\niPaidThat a corrigé une faille et une plainte a été déposée. D’après Cyberattaque.org, la plateforme sert aussi aux clients des Banques Populaires, et rien ne dit s’ils sont touchés."
+  },
+  {
+    "id": "ultra-premium-direct-2026-12-30",
+    "name": "Ultra Premium Direct",
+    "title": "Identité, commandes et chiffres partiels de carte bancaire copiés",
+    "date": "2026-12-30",
+    "start": "2026-12-27",
+    "published": "2026-12-30",
+    "sector": "Animaux",
+    "tags": [
+      "Identité",
+      "Civilité",
+      "Date de naissance",
+      "Adresse postale",
+      "Adresse e-mail",
+      "Téléphone",
+      "Commandes / réservations",
+      "Historique de transactions",
+      "Données bancaires"
+    ],
+    "urls": [
+      "https://bonjourlafuite.eu.org/#Ultra%20Premium%20Direct-2026-12-27",
+      "https://fuitesinfos.fr/article/2026-12-30-ultra-premium-direct"
+    ],
+    "note": "Dans un message à ses clients, reproduit par Bonjour la fuite, ce vendeur d’aliments pour chiens et chats indique qu’**une personne non autorisée a copié des données** le 27 décembre 2026, depuis son système d’administration. L’accès a été bloqué le lendemain.\n\nSont concernés :\n- nom, genre et date de naissance\n- e-mail, téléphone et adresses\n- compte, abonnement, commandes et livraisons\n- commentaires du service client\n- dates, montants et références des paiements\n- pour un paiement par carte, la banque, le type de carte, les premiers et derniers chiffres et la date d’expiration\n\n**Ni les mots de passe ni les codes de sécurité des cartes ne sont touchés**, selon l’entreprise. Elle avait déjà signalé une fuite en août et une autre plus tôt en décembre, qui ont chacune leur fiche."
+  },
+  {
+    "id": "auto-planning-2026",
+    "name": "Auto-Planning (rendez-vous de contrôle technique)",
+    "short": "Auto-Planning",
+    "title": "Rendez-vous de contrôle technique exposés, avec la plaque du véhicule",
+    "date": "2026-10-30",
+    "start": "2026-10-28",
+    "published": "2026-12-30",
+    "sector": "Automobile",
+    "provider": true,
+    "tags": [
+      "Identité",
+      "Adresse e-mail",
+      "Téléphone",
+      "Commandes / réservations"
+    ],
+    "urls": [
+      "https://bonjourlafuite.eu.org/#Autoplanning-2026-10-28",
+      "https://www.bfmtv.com/tech/cybersecurite/14-millions-de-plaques-d-immatriculation-derobees-lors-d-une-cyberattaque-que-risquent-les-automobilistes-concernes_AV-202610300758.html",
+      "https://wegeek.fr/fuite-donnees-auto-planning-plaques/"
+    ],
+    "note": "Cet éditeur gère la prise de rendez-vous en ligne de centres de contrôle technique, plus de 450 selon WeGeek. Il a confirmé **un piratage** à BFM le 30 octobre 2026 et la CNIL a été prévenue.\n\nDans un message aux clients d’un centre de l’Hérault, reproduit par Bonjour la fuite, il date l’accès du 28 octobre et cite le nom, l’e-mail, le téléphone, la date et l’heure du rendez-vous et la plaque d’immatriculation. **Les données de paiement ne sont pas concernées**, selon lui.\n\nIl n’a pas confirmé les volumes annoncés par les pirates. Le nombre d’automobilistes et de centres touchés n’est pas connu."
+  },
+  {
+    "id": "ekobutiks-2026",
+    "name": "Ekobutiks",
+    "title": "Comptes clients, achats et mots de passe protégés copiés",
+    "date": "2026-12-30",
+    "start": "2026-12-21",
+    "known": "2026-12-30",
+    "published": "2026-12-30",
+    "sector": "Distribution",
+    "tags": [
+      "Identité",
+      "Adresse postale",
+      "Adresse e-mail",
+      "Téléphone",
+      "Commandes / réservations",
+      "Messages / communications",
+      "Mot de passe"
+    ],
+    "urls": [
+      "https://bonjourlafuite.eu.org/#Ekobutiks-2026-12-21"
+    ],
+    "note": "Dans un message du 30 décembre 2026 à ses clients, reproduit par Bonjour la fuite, cette boutique en ligne de jouets signale **un accès non autorisé et une copie de données** le 21 décembre. Son hébergeur l’a prévenue le 30.\n\nSont surtout concernés :\n- nom\n- e-mail\n- coordonnées postales ou téléphoniques\n- historique d’achats\n- échanges avec le service client\n- mot de passe, « sous une forme protégée dont la méthode reste à confirmer »\n\nLa boutique **ne conserve pas les numéros de carte complets**, seulement les derniers chiffres. Elle conseille de changer ce mot de passe s’il sert ailleurs."
+  },
+  {
+    "id": "neoteem-2026",
+    "name": "Neoteem (logiciel Lojii pour syndics et agences)",
+    "short": "Neoteem (Lojii)",
+    "title": "Adresses e-mail de clients de syndics et d’agences immobilières extraites",
+    "date": "2026-12-28",
+    "start": "2026-12-21",
+    "known": "2026-12-22",
+    "published": "2026-12-30",
+    "sector": "Immobilier",
+    "provider": true,
+    "tags": [
+      "Adresse e-mail"
+    ],
+    "urls": [
+      "https://bonjourlafuite.eu.org/#Thierry%20immobilier-2026-12-21",
+      "https://bonjourlafuite.eu.org/#B2C%20immobilier-2026-12-21",
+      "https://bonjourlafuite.eu.org/#Bras%20immobilier-2026-12-22",
+      "https://fuitesinfos.fr/article/2026-12-28-neoteem",
+      "https://www.dpo-partage.fr/bras-immobilier-adresses-email-copiees-extranet-verifications/"
+    ],
+    "note": "Dans un message à ses clients, reproduit par Bonjour la fuite, Thierry Immobilier signale **un incident chez cet éditeur de logiciels** dans la nuit du 21 au 22 décembre 2026. Un tiers a pu extraire l’adresse e-mail des personnes qui s’étaient connectées au moins une fois à leur espace client.\n\nB2C Immobilier, qui situe la découverte le 22 décembre, et Bras Immobilier décrivent les mêmes faits sans nommer Neoteem. Leurs espaces clients sont hébergés sur son domaine.\n\n**Ni contrat, ni pièce d’identité, ni coordonnée bancaire n’a été extrait** à ce stade, selon Thierry Immobilier. Un cabinet client signale de faux messages qui demandent de payer un loyer ou des charges sur un nouveau RIB, sans établir de lien avec la fuite, d’après Fuites Infos.",
+    "also": [
+      "B2C Immobilier",
+      "Bras Immobilier",
+      "Thierry Immobilier"
+    ]
+  },
+  {
+    "id": "latroupe-2026",
+    "name": "Latroupe (auberges)",
+    "short": "Latroupe",
+    "title": "Réservations d’auberges peut-être touchées par l’attaque d’un prestataire",
+    "date": "2026-12-29",
+    "published": "2026-12-30",
+    "sector": "Tourisme",
+    "provider": "inconnu",
+    "tags": [
+      "Identité",
+      "Adresse e-mail",
+      "Téléphone",
+      "Commandes / réservations"
+    ],
+    "urls": [
+      "https://bonjourlafuite.eu.org/#Latroupe-2026-12-29"
+    ],
+    "note": "Dans un message à ses clients, reproduit par Bonjour la fuite, cette chaîne d’auberges signale **une cyberattaque contre un serveur de l’un de ses prestataires**, qu’elle ne nomme pas.\n\nLe nom, l’e-mail, le téléphone et d’autres coordonnées ont pu être touchés, avec le numéro de réservation, les dates et le lieu du séjour. **Des clients ont déjà reçu de faux messages sur WhatsApp**, qui citent leur réservation et demandent un paiement ou des coordonnées bancaires.\n\nLe prestataire a bloqué l’accès au serveur dès la détection, selon Latroupe."
+  },
+  {
+    "id": "ministere-interieur-2026",
+    "name": "Ministère de l’Intérieur",
+    "title": "Connexions malveillantes vers la messagerie mobile des agents",
+    "date": "2026-12-24",
+    "published": "2026-12-30",
+    "recheck": "2027-01-06",
+    "sector": "Administration",
+    "tags": [
+      "Données non précisées"
+    ],
+    "urls": [
+      "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion",
+      "https://www.sudradio.fr/societe/un-systeme-de-messagerie-du-ministere-de-linterieur-vise-par-une-cyberattaque",
+      "https://www.clubic.com/actualite-645754-ministere-interieur-hesperis-cyberattaque-emails-telephones-agents-dgsi.html"
+    ],
+    "note": "Le 24 décembre 2026, le ministère a annoncé **des connexions malveillantes vers Hesperis**, le système qui gère les téléphones professionnels de ses agents et leur donne accès à leurs e-mails. Il l’a coupé et a informé la CNIL.\n\nSelon son premier bilan, moins de 20 comptes sur 15 000 ont été touchés. Hesperis **ne donne accès à aucun fichier du ministère**, dit-il, et les moyens opérationnels des policiers et des gendarmes ne sont pas concernés.\n\nLe ministère cherche encore quelles données ont pu être consultées. Le parquet de Paris a confié l’enquête à la DGSI. Elle porte sur une possible attaque « dans le but de servir les intérêts d’une puissance étrangère ». Aucun pays n’est cité à ce stade, selon Clubic."
+  },
+  {
+    "id": "suez-eau-france-2026-12",
+    "name": "Suez Eau France",
+    "title": "Site et application « Tout sur mon eau » coupés après une cyberattaque",
+    "date": "2026-12-24",
+    "published": "2026-12-30",
+    "recheck": "2027-01-06",
+    "sector": "Eau et énergie",
+    "tags": [
+      "Données non précisées"
+    ],
+    "urls": [
+      "https://www.toutsurmoneau.fr/",
+      "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+      "https://www.mediaterranee.com/2552026-suez-suspend-son-site-de-factures-deau-apres-une-cyberattaque.html"
+    ],
+    "note": "Suez a fermé son site et son application « Tout sur mon eau » le 24 décembre 2026, après **une cyberattaque survenue le 22 décembre**, selon le message affiché sur son portail. Au moins 24 portails d’eau et d’assainissement ont été suspendus, rapporte Le Monde Informatique.\n\nD’après l’entreprise, l’attaque se limite au site et à l’application, et **la distribution de l’eau n’est pas touchée**.\n\nAu 28 décembre, Suez ne disait pas si des données d’abonnés avaient été volées, selon Méditerranée. Le portail était toujours fermé le 30 décembre. La fuite d’août a sa propre fiche."
+  },
+  {
+    "id": "cegid-2026",
+    "name": "Cegid",
+    "title": "Deux plateformes d’échanges bancaires coupées après une cyberattaque",
+    "date": "2026-12-22",
+    "published": "2026-12-30",
+    "recheck": "2027-01-06",
+    "sector": "Services numériques",
+    "tags": [
+      "Données non précisées"
+    ],
+    "urls": [
+      "https://www.lyonmag.com/article/155589/le-geant-lyonnais-du-logiciel-cegid-frappe-par-une-cyberattaque",
+      "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+      "https://www.guideit.fr/cyberattaque-cegid-crb-csb-ebics/"
+    ],
+    "note": "L’éditeur de logiciels a confirmé le 22 décembre 2026 **une attaque contre CRB et CSB**, survenue deux jours plus tôt, rapporte LyonMag. Ces deux plateformes transmettent les relevés et les ordres de paiement entre les banques et les logiciels comptables. Cegid les a mises hors ligne et enquête avec des spécialistes externes.\n\nQonto, qui passe par Cegid, a coupé cette liaison pour environ 22 000 clients. La banque en ligne a repéré des tentatives de test de faible montant sur un nombre « très limité » de comptes. **Ses propres systèmes n’ont pas été compromis**, dit-elle.\n\nAu 28 décembre, aucune fuite de données n’était établie, selon Guide IT, et la nature des données consultées n’avait pas été communiquée."
+  },
+  {
+    "id": "darrois-2026",
+    "name": "Darrois Villey Maillot Brochier",
+    "title": "Un cabinet d’avocats parisien confirme une cyberattaque",
+    "date": "2026-12-26",
+    "published": "2026-12-30",
+    "recheck": "2027-01-06",
+    "sector": "Services juridiques",
+    "tags": [
+      "Données non précisées"
+    ],
+    "urls": [
+      "https://www.clubic.com/actualite-645823-darrois-cabinet-avocats-cyberattaque-anubis-plainte.html",
+      "https://www.dpo-partage.fr/cyberattaque-darrois-villey-maillot-brochier-anubis-decembre-2026-rgpd/",
+      "https://meduza.io/en/news/2026/12/29/hackers-begin-leaking-data-from-french-law-firm-that-defended-telegram-founder-pavel-durov-and-former-president-nicolas-sarkozy"
+    ],
+    "note": "Le cabinet d’avocats d’affaires a confirmé à l’AFP, le 26 décembre 2026, **un « incident de cybersécurité »**. Il a déposé plainte et dit informer directement ses clients. Il n’a pas dit si des documents avaient été volés.\n\nLe groupe de pirates Anubis affirme détenir des dossiers judiciaires et des contrats du cabinet. D’après SecurityLab, cité par Meduza le 29 décembre, il a commencé à les publier. **L’authenticité de ces fichiers n’a pas été vérifiée.**\n\nLe cabinet prévient aussi sur son site que des tiers se font passer pour ses associés afin d’obtenir des documents ou des signatures, selon DPO Partage."
   }
 ]
